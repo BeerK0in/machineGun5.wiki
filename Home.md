@@ -1,3 +1,4 @@
-Welcome to the machineGun5 wiki!
+# Welcome to the machineGun5 wiki!
 
-WIP
+This page is still WIP.
+
