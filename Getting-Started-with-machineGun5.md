@@ -1,5 +1,3 @@
-# Getting Started with machineGun5
-
 ## Obtaining a machineGun5 Licence
 For now we have a manual process.
 
