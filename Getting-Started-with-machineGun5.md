@@ -1,4 +1,4 @@
-# Obtaining a machineGun5 Licence
+## Obtaining a machineGun5 Licence
 For now we have a manual process.
 
 To get started with machineGun5, you first need to obtain a licence. Follow these steps to secure your licence:
@@ -18,7 +18,7 @@ To get started with machineGun5, you first need to obtain a licence. Follow thes
 
 4. **Using Your Licence**: Once your licence is active, you will have lifetime access to machineGun5.
 
-# Setting Up machineGun5
+## Setting Up machineGun5
 Once you have your licence active, setting up machineGun5 involves a few straightforward steps:
 
 1. **Enable Autoconfig**: Navigate to "AutoConfig" in the Gunbot user interface and make sure you have enabled `Use AutoConfig`. 
