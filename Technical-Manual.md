@@ -108,7 +108,7 @@ They're mainly for us while developing but we thought all the data should be in 
 Also, just a quick note on closing. Sometimes stepGridHybrid will generate another category below the end of our UI. It's not labelled and just has random information in it about internal settings. You can ignore it as it comes and goes.
 
 
-## [- Understanding Stage & Phase Logic -]
+## Understanding Stage & Phase Logic
 
  This is an extremely important section! This is critical to understanding how machineGun utilizes your Investment Level.
 
