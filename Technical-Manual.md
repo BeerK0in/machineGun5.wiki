@@ -1,6 +1,4 @@
-# [- machineGun v5.2 Technical Manual -] [v1.0]
-
-## [- Introduction -]
+## Introduction
 
 Welcome to machineGun v5.2!
 
@@ -29,7 +27,7 @@ Over the years this project has grown with such vigor that it at times makes me 
 Welcome to machineGun v5.2! Keep calm & Gunbot!
 
 
-## [- Understanding the User Interface -]
+## Understanding the User Interface
 
 machineGun's custom user interface is split into two parts. The chart screen overlay and the right-side pullout menu.
 
@@ -285,7 +283,7 @@ Also, just a quick note on closing. Sometimes stepGridHybrid will generate anoth
  Now before I end this section, I want to point out, there is even more going on past this that will determine your final Trading Limit value. Though this is how we interact with it up to this point in the logic.
 
 
-## [- Understanding Risk Reward Scenarios -]
+## Understanding Risk Reward Scenarios
 
 machineGun v5.2 comes with six preset scenarios that let you know roughly, in our opinion, where your investment current lands on the risk : reward ratio scale.
 
@@ -343,7 +341,7 @@ Also inside the Risk Management section is a "Custom Risk" setting where you can
 It's not a setting for casual users but alot of fun to play around with in simulator mode if you have access to it. 99% of users will not need to ever use this option and can simple stick with the automatic system between initial placement and modification via Automatic Aggression.
 
 
-## [- Understanding Operation Modes -]
+## Understanding Operation Modes
 
  machineGun v5.2 comes with three different Operational Modes and one Mode Override, that change overall behaivor of the bot.
 
