@@ -1,6 +1,36 @@
+## Introduction
+
+Welcome to machineGun v5.2!
+
+A subpercentage trading strategy that focuses on constant accumulation to lower overall Unit Cost. Here in v5 we have over 30 protection mechanisms that help us determine the best times to invest in and exit from markets.
+
+Compared to previous versions, this is a monumental leap, and v5 considers a plethora of market data before it does anything. At times it might not buy or sell, because all the conditions for either of these situations hasn’t been met. 
+
+You can breathe easy knowing it is constantly analyzing the markets across multiple time frames and changing its behavior, expectations, and risk tolerances with every update from your exchange.
+
+Here in v5 we automatically manage 139 settings inside Gunbot for you. 94 of those being unique to machineGun. We have spent countless hours back testing & improving the defaults and feel 99% of users should never need to change a thing.
+
+Though if you’re one that loves to tinker then prepare for joy, all of these are completely open to you, for you to change and customize as you see fit!
+
+One of the major features in this version is the One & Done Automatic Setup!
+
+The only thing a user needs to do before they can start trading is go to the settings menu, click Automatic Management, and input how much they’d like to invest, in totality, on the pair inside the “Investment Level” box.
+
+That’s it, you’re done!! Instant high end subpercentage trading that has spent years in development is now ready and at your fingertips! Save your changes and press start trading! 
+
+Now when you pull up your charts screen, you’ll see our new overlay and if you pull out the right-side menu, you’ll see our entire v5 Custom UI. It contains every bit of information you need to know to determine exactly what the bot is thinking and how your investment is doing.
+
+We literally could not make it any easier for people to operate machineGun v5. Thank you for coming along in this journey with us! I really hope you enjoy the dichotomy between the effortless setup and ease of use compared to the extensive complexity of our algorithm. 
+
+Over the years this project has grown with such vigor that it at times makes me step back in awe over how it’s changed my life. I hope our endless hours invested in this project changes your life like it has ours. Welcome guidance, wealth, & success into your life!
+
+Welcome to machineGun v5! Keep calm & Gunbot!
+
+***
+
+
 ## Table Of Contents
 
-1. Introduction
 1. Understanding the User Interface
 1. Understanding Stage & Phase Logic
 1. Understanding Risk Reward Scenarios
@@ -34,37 +64,6 @@
 1. Windows Administrator: O&O ShutUp10++
 1. Windows Administrator: System Updates
 1. Windows Administrator: Independent DNS
-
-***
-
-
-## Introduction
-
-Welcome to machineGun v5.2!
-
-A subpercentage trading strategy that focuses on constant accumulation to lower overall Unit Cost. Here in v5 we have over 30 protection mechanisms that help us determine the best times to invest in and exit from markets.
-
-Compared to previous versions, this is a monumental leap, and v5 considers a plethora of market data before it does anything. At times it might not buy or sell, because all the conditions for either of these situations hasn’t been met. 
-
-You can breathe easy knowing it is constantly analyzing the markets across multiple time frames and changing its behavior, expectations, and risk tolerances with every update from your exchange.
-
-Here in v5 we automatically manage 139 settings inside Gunbot for you. 94 of those being unique to machineGun. We have spent countless hours back testing & improving the defaults and feel 99% of users should never need to change a thing.
-
-Though if you’re one that loves to tinker then prepare for joy, all of these are completely open to you, for you to change and customize as you see fit!
-
-One of the major features in this version is the One & Done Automatic Setup!
-
-The only thing a user needs to do before they can start trading is go to the settings menu, click Automatic Management, and input how much they’d like to invest, in totality, on the pair inside the “Investment Level” box.
-
-That’s it, you’re done!! Instant high end subpercentage trading that has spent years in development is now ready and at your fingertips! Save your changes and press start trading! 
-
-Now when you pull up your charts screen, you’ll see our new overlay and if you pull out the right-side menu, you’ll see our entire v5 Custom UI. It contains every bit of information you need to know to determine exactly what the bot is thinking and how your investment is doing.
-
-We literally could not make it any easier for people to operate machineGun v5. Thank you for coming along in this journey with us! I really hope you enjoy the dichotomy between the effortless setup and ease of use compared to the extensive complexity of our algorithm. 
-
-Over the years this project has grown with such vigor that it at times makes me step back in awe over how it’s changed my life. I hope our endless hours invested in this project changes your life like it has ours. Welcome guidance, wealth, & success into your life!
-
-Welcome to machineGun v5! Keep calm & Gunbot!
 
 ***
 
