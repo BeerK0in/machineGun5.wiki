@@ -1,39 +1,39 @@
 ## Table Of Contents
 
-* 01.) Introduction
-* 02.) Understanding the User Interface
-* 03.) Understanding Stage & Phase Logic
-* 04.) Understanding Risk Reward Scenarios
-* 05.) Understanding Operation Modes
-* 06.) Understanding Buy Chain Logic
-* 07.) Understanding Sell Chain Logic
-* 08.) Understanding Minimum Volume to Sell
-* 09.) Understanding the Settings Menu
-* 10.) Settings: Automatic Management
-* 11.) Settings: General Management
-* 12.) Settings: Risk Management
-* 13.) Settings: Mode Management
-* 14.) Settings: Artillery Management
-* 15.) Settings: Sniper Management
-* 16.) Settings: Flood Management
-* 17.) Settings: Waterfall Management
-* 18.) Settings: River Management
-* 19.) Settings: Climb Management
-* 20.) Settings: Freefall Management
-* 21.) Settings: Unit Cost Management
-* 22.) Settings: Oscillator Management
-* 23.) Settings: MVTS Management
-* 24.) Settings: Automated Internals
-* 25.) Extra Notes: Close Mode Fuck Up Trades
-* 26.) Extra Notes: Exchange Fees & Changing Them
-* 27.) Extra Notes: Withdrawals & Deposits
-* 28.) Extra Notes: Manual Config.js Interactions
-* 29.) Windows Administrator: NetTime
-* 30.) Windows Administrator: Process Lasso
-* 31.) Windows Administrator: Task Scheduler
-* 32.) Windows Administrator: O&O ShutUp10++
-* 33.) Windows Administrator: System Updates
-* 34.) Windows Administrator: Independent DNS
+1. Introduction
+1. Understanding the User Interface
+1. Understanding Stage & Phase Logic
+1. Understanding Risk Reward Scenarios
+1. Understanding Operation Modes
+1. Understanding Buy Chain Logic
+1. Understanding Sell Chain Logic
+1. Understanding Minimum Volume to Sell
+1. Understanding the Settings Menu
+1. Settings: Automatic Management
+1. Settings: General Management
+1. Settings: Risk Management
+1. Settings: Mode Management
+1. Settings: Artillery Management
+1. Settings: Sniper Management
+1. Settings: Flood Management
+1. Settings: Waterfall Management
+1. Settings: River Management
+1. Settings: Climb Management
+1. Settings: Freefall Management
+1. Settings: Unit Cost Management
+1. Settings: Oscillator Management
+1. Settings: MVTS Management
+1. Settings: Automated Internals
+1. Extra Notes: Close Mode Fuck Up Trades
+1. Extra Notes: Exchange Fees & Changing Them
+1. Extra Notes: Withdrawals & Deposits
+1. Extra Notes: Manual Config.js Interactions
+1. Windows Administrator: NetTime
+1. Windows Administrator: Process Lasso
+1. Windows Administrator: Task Scheduler
+1. Windows Administrator: O&O ShutUp10++
+1. Windows Administrator: System Updates
+1. Windows Administrator: Independent DNS
 
 ***
 
