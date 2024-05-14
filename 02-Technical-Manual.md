@@ -1,14 +1,52 @@
+## Table Of Contents
+
+01.) Introduction
+02.) Understanding the User Interface
+03.) Understanding Stage & Phase Logic
+04.) Understanding Risk Reward Scenarios
+05.) Understanding Operation Modes
+06.) Understanding Buy Chain Logic
+07.) Understanding Sell Chain Logic
+08.) Understanding Minimum Volume to Sell
+09.) Understanding the Settings Menu
+10.) Settings: Automatic Management
+11.) Settings: General Management
+12.) Settings: Risk Management
+13.) Settings: Mode Management
+14.) Settings: Artillery Management
+15.) Settings: Sniper Management
+16.) Settings: Flood Management
+17.) Settings: Waterfall Management
+18.) Settings: River Management
+19.) Settings: Climb Management
+20.) Settings: Freefall Management
+21.) Settings: Unit Cost Management
+22.) Settings: Oscillator Management
+23.) Settings: MVTS Management
+24.) Settings: Automated Internals
+25.) Extra Notes: Close Mode Fuck Up Trades
+26.) Extra Notes: Exchange Fees & Changing Them
+27.) Extra Notes: Withdrawals & Deposits
+28.) Extra Notes: Manual Config.js Interactions
+29.) Windows Administrator: NetTime
+30.) Windows Administrator: Process Lasso
+31.) Windows Administrator: Task Scheduler
+32.) Windows Administrator: O&O ShutUp10++
+33.) Windows Administrator: System Updates
+34.) Windows Administrator: Independent DNS
+
+
 ## Introduction
 
 Welcome to machineGun v5.2!
 
-machineGun is a subpercentage trading strategy that focuses on constant accumulation to lower overall Unit Cost. Here in v5.2 we have over 30 protection mechanisms that help us determine the best times to invest in and exit from markets.
+A subpercentage trading strategy that focuses on constant accumulation to lower overall Unit Cost. Here in v5 we have over 30 protection mechanisms that help us determine the best times to invest in and exit from markets.
 
-Compared to previous versions, this is a monumental leap, and v5.2 considers a plethora of market data before it does anything. At times it might not buy or sell, because all the conditions for either of these situations hasn’t been met. 
+Compared to previous versions, this is a monumental leap, and v5 considers a plethora of market data before it does anything. At times it might not buy or sell, because all the conditions for either of these situations hasn’t been met. 
 
 You can breathe easy knowing it is constantly analyzing the markets across multiple time frames and changing its behavior, expectations, and risk tolerances with every update from your exchange.
 
-Here in v5.2 we automatically manage 139 settings inside Gunbot for you. 94 of those being unique to machineGun. We have spent countless hours back testing & improving the defaults and feel 99% of users should never need to change a thing.
+Here in v5 we automatically manage 139 settings inside Gunbot for you. 94 of those being unique to machineGun. We have spent countless hours back testing & improving the defaults and feel 99% of users should never need to change a thing.
 
 Though if you’re one that loves to tinker then prepare for joy, all of these are completely open to you, for you to change and customize as you see fit!
 
@@ -18,13 +56,13 @@ The only thing a user needs to do before they can start trading is go to the set
 
 That’s it, you’re done!! Instant high end subpercentage trading that has spent years in development is now ready and at your fingertips! Save your changes and press start trading! 
 
-Now when you pull up your charts screen, you’ll see our new overlay and if you pull out the right-side menu, you’ll see our entire v5.2 Custom UI. It contains every bit of information you need to know to determine exactly what the bot is thinking and how your investment is doing.
+Now when you pull up your charts screen, you’ll see our new overlay and if you pull out the right-side menu, you’ll see our entire v5 Custom UI. It contains every bit of information you need to know to determine exactly what the bot is thinking and how your investment is doing.
 
-We literally could not make it any easier for people to operate machineGun v5.2. Thank you for coming along in this journey with us! I really hope you enjoy the dichotomy between the effortless setup and ease of use compared to the extensive complexity of our algorithm. 
+We literally could not make it any easier for people to operate machineGun v5. Thank you for coming along in this journey with us! I really hope you enjoy the dichotomy between the effortless setup and ease of use compared to the extensive complexity of our algorithm. 
 
 Over the years this project has grown with such vigor that it at times makes me step back in awe over how it’s changed my life. I hope our endless hours invested in this project changes your life like it has ours. Welcome guidance, wealth, & success into your life!
 
-Welcome to machineGun v5.2! Keep calm & Gunbot!
+Welcome to machineGun v5! Keep calm & Gunbot!
 
 
 ## Understanding the User Interface
@@ -57,7 +95,7 @@ You can use this information in many different ways, as we do throughout the str
 
 The green line you see on your screen marks Unit Cost, this is very important to understand because this is the line at which when you add everything you've purchased together, including trading fees, that you'd cross into profits.
 
-Another line you'll occassionally see is the "River Avg" line, this is a form of technical analyst we do to detect short term bear markets. If you see the charts cross this line, it's going to stop accumulating until it's back above it. This helps ride markets down until it's safe to invest again.
+Another line you'll occasionally see is the "River Avg" line, this is a form of technical analyst we do to detect short term bear markets. If you see the charts cross this line, it's going to stop accumulating until it's back above it. This helps ride markets down until it's safe to invest again.
 
 Then, a much more extreme version of this, "Freefall Avg" is another line you might come across in your journeys as a trader. This detects when the market is crashing and halts accumulation upon crossing. This is a much more rapid response protection compared to the above and the two work well together.
 
@@ -83,7 +121,7 @@ You can also see when it's transitioning between Modes as Forever Bags will some
 
 Below this, we have another section, labelled in white, "Buy Conditions". Now this is very important, below this are nine different conditions that need to be met before BUY_ENABLED can be set true.
 
-These include the: KVO, SMIIO Signal, SMIIO, Waterfall, Flood, River, Freefall, UnitCost, & Cash Protection mechanisms.
+These include the: KVO, SMIIO Signal, SMIIO/SMIEO, Waterfall, Flood, River, Freefall, UnitCost, & Cash Protection mechanisms.
 
 If you see a "Green Light", then the live markets are currently passing this form of technical analysis. 
 
@@ -95,7 +133,7 @@ To make this drop dead simple, you can look at this section of the UI, and if it
 
 Below this, once again labelled in white, "Sell Conditions". These work exactly the same as the above, just for exiting the market.
 
-These include the: SMIIO, KVO, UnitCost, Waterfall, Flood, Bull Artillery, & Wick Sniper Protection mechanisms.
+These include the: SMIIO/SMIEO, KVO, UnitCost, Waterfall, Flood, Bull Artillery, & Wick Sniper Protection mechanisms.
 
 The only difference this time being a special case for the Wick Sniper feature. When it turns on, SELL_ENABLED will be true regardless of the other six protections.
 
@@ -121,15 +159,17 @@ Also, just a quick note on closing. Sometimes stepGridHybrid will generate anoth
  Meanwhile if you had $1100 of Base invested into Quote, then your Quote Stage would be 3 because you're holding 22% of your Investment Level as a bag.
 
  Capital Stage is determined by whichever of these two stages is highest or equal. Meaning:
+
 ```
  if Base Stage = 4 and Quote Stage = 7, Capital Stage = 7.
  if Base Stage = 9 and Quote Stage = 8, Capital Stage = 9.
 ```
+
  This allows for the system to adapt live to withdrawals and deposits. If you need to take Base funds out of the trading account temporarily you can do this, machineGun will adapt by assigning you a new Base Stage as soon as the funds leave the account. Get things straightened out? When you deposit the funds back into the account, it will once again adjust accordingly by changing your Base Stage.
 
  This works the same way with Quote Stage outside of the fact that the bot will see and react accordingly to manual sells if you were to make them. Meaning the only thing we're really discussing here is if you were to withdrawal quote by transferring it out while the bot is live.
 
- The same thing will happen with your Quote Stage automatically changing, though the underlying PNL system inside Gunbot will be very confused. If you can transfer it back and forth rather quickly, it's possible to do this without cooking your books, but as a whole, this practice should be avoided at all costs. 
+ The same thing will happen with your Quote Stage automatically changing, machineGun can handle this. Though the underlying PNL system inside Gunbot will become very confused. You absolutely do not want to mess up your orderbooks inside Gunbot. So overall this practice should be avoided at all costs.
 
  Moving Base currency around while live trading is not a problem, but moving Quote around can lead to plenty of them. Be advised!
 
@@ -278,16 +318,16 @@ Also, just a quick note on closing. Sometimes stepGridHybrid will generate anoth
 
  This is another feature that allows us to drag down Unit Cost like never before! Light accumulation into a dip? You're always spending the most money at the very bottom, which drags Unit Cost down so fast compared to before.
 
- It's in this manner that machineGun V5.2 handles your Investment Level. Capital Stage + Phase + Chande Momentum Oscillator + SMI Ergodic Indicator = Current Risk Acceptance & Trading Limit. Updated every 5 seconds.
+ It's in this manner that machineGun v5 handles your Investment Level. Capital Stage + Phase + Chande Momentum Oscillator + SMI Ergodic Indicator = Current Risk Acceptance & Trading Limit. Updated every 5 seconds.
 
  Now before I end this section, I want to point out, there is even more going on past this that will determine your final Trading Limit value. Though this is how we interact with it up to this point in the logic.
 
 
 ## Understanding Risk Reward Scenarios
 
-machineGun v5.2 comes with six preset scenarios that let you know roughly, in our opinion, where your investment current lands on the risk : reward ratio scale.
+machineGun v5 comes with six preset scenarios that let you know roughly, in our opinion, where your investment current lands on the risk : reward ratio scale.
 
-These are measured via Max Buy Count (steps) and you can check to see what you're currently running by placing your cursor over the "Risk Scenario" section of the right side pull out menu interface. The tool tip that pops up will contain this value.
+These are measured via Max Buy Count (steps) and you can check to see what you're currently running by placing your cursor over the "Risk Scenario" section of the right-side pull-out menu interface. The tool tip that pops up will contain this value.
 ```
 [- Max Buy Count -]   [- Risk Scenario -]
 
@@ -302,7 +342,7 @@ These are measured via Max Buy Count (steps) and you can check to see what you'r
 
 Investment Level / Minimum Volume to Sell = Max Buy Count (max steps)
 
-As titled, we recommend people generally stay around 2000-3000. If you have less then 2000 steps possible with your particular match of; exchange, pair, and investment level, then you are moving into increasingly risky behavior from the bot that's not typically advised. 
+As titled, we recommend people generally stay around 2000-3000. If you have less than 2000 steps possible with your particular match of; exchange, pair, and investment level, then you are moving into increasingly risky behavior from the bot that's not typically advised. 
 
 What does this mean in a practical sense? This means that you're going to spend your investment level much faster and more aggressively. Because of this, profits in the short term will be higher because you're swinging much larger trades.
 
@@ -312,42 +352,42 @@ Think about it like your ability to catch longer term market dips, if the market
 
 Then when the markets pop back up, you'll have heavy bags for big profits, and be so much closer to unit cost then you were at the beginning of your accumulation.
 
-To do this, you need larger step counts, meaning not trying to make casino money every day is actually the key to better long term profits as you'll be able to capitalize on longer term market opportunities and trends. 
+To do this, you need larger step counts, meaning not trying to make casino money every day is actually the key to better long-term profits as you'll be able to capitalize on longer term market opportunities and trends. 
 
 If you're trying to trade in anything but the day to day, super high risk, super high reward mindset, then lowering your risk will almost always yield better sustained profits.
 
-So unless there's a reason you want to gamble, like it's easier to do this then go to a casino for you, it's important you listen to what we're saying with these risk reward scenario settings.
+So, unless there's a reason you want to gamble, like it's easier to do this then go to a casino for you, it's important you listen to what we're saying with these risk reward scenario settings.
 
 If you are a whale, you're still going to see returns that blow your mind, while running conservative+ risk scenarios.
 
-Because of the size of your investment level, the amount you're throwing down at any given time is enough to more then surpass any traditional investment vehicle while accepting amongst the lowest risks you could ask of the day trading crypto industry.
+Because of the size of your investment level, the amount you're throwing down at any given time is enough to more than surpass any traditional investment vehicle while accepting amongst the lowest risks you could ask of the day trading crypto industry.
 
 Though if you're a traditional investor, like myself, who works another job, and doesn't have six figures to drop on trading, then we've got you covered too. This is exactly why we automatically place the user in the lowest possible risk they can handle between their; exchange, pair, and investment level.
 
 The idea being, if you turn on a new pair and have say a Max Buy Count (steps) of 1350, then that's the best possible place you can be right now. Is it 2000-3000 as recommended? No, but working with what we have, this is how we can protect you the most while also keeping profits rolling in.
 
-Overtime, with it's earnings, you can build the pair up by letting it reinvest profits until you're at a much safer risk level. After that you can either continue to lower risk, take profits, or open another market by starting an additional pair.
+Overtime, with its earnings, you can build the pair up by letting it reinvest profits until you're at a much safer risk level. After that you can either continue to lower risk, take profits, or open another market by starting an additional pair.
 
 There are two settings in the Risk Management part of the settings menu. One is Automated Aggression with a default of 100. This is percentage based and anything over 100 can be entered to increase how aggressive and risky the bot is.
 
 If you have a Max Buy Count (steps) of 5500 and wanted more reward by raising your risk acceptance, then you could put Automated Aggression at 200. Now you would have a Max Buy Count of 2750. You moved from a Risk Scenario of Conservative 2 to Recommended.
 
-Is this the right move? That's up to you personally and how you feel about investing. Any lower then that, I personally am not comfortable with, even though you could set it at 300 and get a Max Buy Count (steps) of 1833, I wouldn't do it.
+Is this the right move? That's up to you personally and how you feel about investing. Any lower than that, I personally am not comfortable with, even though you could set it at 300 and get a Max Buy Count (steps) of 1833, I wouldn't do it.
 
 But that's the beauty of machineGun, it's fully customizable and you can trade with whatever Risk level you're comfortable with.
 
-Also inside the Risk Management section is a "Custom Risk" setting where you can enter in the exact amount of Max Buy Count (steps) you're looking for. This is done so if you run the math yourself and know exactly what tolerance you have to risk, you can have machineGun respect it.
+Also, inside the Risk Management section is a "Custom Risk" setting where you can enter in the exact amount of Max Buy Count (steps) you're looking for. This is done so if you run the math yourself and know exactly what tolerance you have to risk, you can have machineGun respect it.
 
-It's not a setting for casual users but alot of fun to play around with in simulator mode if you have access to it. 99% of users will not need to ever use this option and can simple stick with the automatic system between initial placement and modification via Automatic Aggression.
+It's not a setting for casual users but a lot of fun to play around with in simulator mode if you have access to it. 99% of users will not need to ever use this option and can simply stick with the automatic system between initial placement and modification via Automatic Aggression.
 
 
 ## Understanding Operation Modes
 
- machineGun v5.2 comes with three different Operational Modes and one Mode Override, that change overall behaivor of the bot.
+ machineGun v5 comes with three different Operational Modes and one Mode Override, that change overall behavior of the bot.
 
  These include: Moon Mode, DCA Mode, Flipper Mode, & Close Mode Override
 
- Each fully configurable with it's own settings, including the ability to turn modes on and off.
+ Each fully configurable with its own settings, including the ability to turn modes on and off.
 
  By default, the bot changes Mode depending on which Capital Stage it's currently in.
 ```
@@ -355,14 +395,14 @@ It's not a setting for casual users but alot of fun to play around with in simul
  [Capital Stages 3 - 5]  = DCA Mode
  [Capital Stages 6 - 10] = Flipper Mode
 ```
- The only difference is the Override, Close Mode. This occures whenever we're not in Moon Mode & within X distance of Unit Cost.
+ The only difference is the Override, Close Mode. This occurs whenever we're not in Moon Mode & within X distance of Unit Cost.
 ```
     [Moon Mode] = UnitCost Protections: True    Forever Bags: True    Partial Exits: True
      [DCA Mode] = UnitCost Protections: True    Forever Bags: False   Partial Exits: False
  [Flipper Mode] = UnitCost Protections: False   Forever Bags: True    Partial Exits: True
    [Close Mode] = UnitCost Protections: True    Forever Bags: False   Partial Exits: False
 ```
- Each Mode has it's own Gain & Risk Tuning settings so you can further modify behaivor based on your needs.
+ Each Mode has its own Gain & Risk Tuning settings so you can further modify behavior based on your needs.
 ```
     [Moon Mode] = Gain: 0.5    Risk Tuning Above: 1.0   Risk Tuning Below: 2  
      [DCA Mode] = Gain: 0.5    Risk Tuning Above: 0.5   Risk Tuning Below: 2 
@@ -371,11 +411,11 @@ It's not a setting for casual users but alot of fun to play around with in simul
 ```
  As you move in and out of positions, your Operational Mode will change accordingly.
 
- The overall objective is for Moon Mode to ride Unit Cost. Making large and risky investments while exiting at technical moons for maximum profits. If we've lost track of Unit Cost or are in slow markets, we'll transition ito Dollar Cost Average (DCA) Mode.
+ The overall objective is for Moon Mode to ride Unit Cost. Making large and risky investments while exiting at technical moons for maximum profits. If we've lost track of Unit Cost or are in slow markets, we'll transition into Dollar Cost Average (DCA) Mode.
 
- Here we tweak our spending via lowering our risk tuning and stop looking for large gains via moon hunting. Since we're no longer riding Unit Cost, we'd like to take our bags and exit our entire position at once when given the next oppurtunity. 
+ Here we tweak our spending via lowering our risk tuning and stop looking for large gains via moon hunting. Since we're no longer riding Unit Cost, we'd like to take our bags and exit our entire position at once when given the next opportunity. 
 
- This works not only as a way to reset the hand and get our entire investment back, but as a method for reseting distance from Unit Cost. Given you'll close out in entirity, with the lowest units covering the out of position units, you'll start fresh riding Unit Cost in Moon Mode again as soon as you close.
+ This works not only as a way to reset the hand and get our entire investment back, but as a method for resetting distance from Unit Cost. Given you'll close out in entirety, with the lowest units covering the out of position units, you'll start fresh riding Unit Cost in Moon Mode again as soon as you close.
 
  In the case that a market has continued to drop and you've not been able to make a traditional exit within the first 50% of your Investment Level, then you transition into Flipper Mode. Here we turn off Unit Cost Protections which are looking over the entire investment. We also turn back on Forever Bags and Partial Exits.
 
@@ -383,7 +423,7 @@ It's not a setting for casual users but alot of fun to play around with in simul
 
  Meaning your investment is now split into two sections. The first 50%, where you're always buying down and constantly lowering overall Unit Cost, then the second 50% which you're only concern is keeping profits rolling in nonstop until the markets come back allowing for an exit of the first 50%. 
 
- Anything you purchase in the second 50% will be calculated into the first 50%'s Unit Cost. Meaning any distance you travel downwards in the markets is extremely valueable because of the extra weight orders will now hold against the previous overall Unit Cost.
+ Anything you purchase in the second 50% will be calculated into the first 50%'s Unit Cost. Meaning any distance you travel downwards in the markets is extremely valuable because of the extra weight orders will now hold against the previous overall Unit Cost.
 
  This is why we make this transition at 50% of your Investment Level, so that it still has plenty of time and resources left in the market for making good profits whenever possible and for still being able to help dig out the first 50%.
 
@@ -391,19 +431,19 @@ It's not a setting for casual users but alot of fun to play around with in simul
 
  We do this on purpose because we want to utilize your Investment Level as best as we can, and always with rapid returns. Meaning you're either in Moon riding Unit Cost printing big returns, attempting to dig out a Moon Mode that's off gone off target, or in Flipper printing consistent but smaller returns.
 
- It's the strategies ability to go in and out of these modes at all times and flucuate with the markets that keeps machineGun in the money and making returns across the entire distance of your Investment Level.
+ It's the strategies’ ability to go in and out of these modes at all times and fluctuate with the markets that keeps machineGun in the money and making returns across the entire distance of your Investment Level.
 
- In this fashion, it's extremely hard to become 100% bagged while running machineGun v5.2. You may work an existing position down over a prolonged period of time, but you're actively making money while doing it.
+ In this fashion, it's extremely hard to become 100% bagged while running machineGun v5. You may work an existing position down over a prolonged period of time, but you're actively making money while doing it.
 
- You can look at this as a subpercentage strategies ability to ride longer market trends that exist over days, weeks, and months, while still making money in the fast paced one minute time frame catching every up and down. Literally riding the wave 24/7/365.
+ You can look at this as a subpercentage strategies ability to ride longer market trends that exist over days, weeks, and months, while still making money in the fast paced one-minute time frame catching every up and down. Literally riding the wave 24/7/365.
 
  Now the only thing I've not spoken about in detail is the Override, Close Mode. This is a dynamic mode that will override DCA or Flipper Mode, if it's within 1% of Unit Cost for the entire investment. 
 
- Here it's only concern is closing the entire hand out and as listed above, you can control it's Gain level indepent of any other Mode.
+ Here its only concern is closing the entire hand out and as listed above, you can control it's Gain level independent of any other Mode.
 
  This is done so that if you're in Flipper Mode making quick bucks and the markets start coming back, you'll transition away from wanting to make small profits, and get back into large profits.
 
- Once the Mode specific Gain setting has been satsified, as well all the other forms of technical analysis we do, Close Mode will exit the entire position in one transaction.
+ Once the Mode specific Gain setting has been satisfied, as well all the other forms of technical analysis we do, Close Mode will exit the entire position in one transaction.
 
  This does the exact same thing as DCA mode, it returns your entire investment at profit, and it resets Unit Cost, returning you to Moon Mode.
 
@@ -413,8 +453,110 @@ It's not a setting for casual users but alot of fun to play around with in simul
 
  Yes. I said it. The big bad Fuck Up. When you close a prolonged position that has travelled increasingly long distances across the markets, you're going to have positions you acquired way at the top and some way at the bottom. 
 
- Now you're never going to close at a loss, we don't do that, but the way your Dashboard and trade logs will show this is actually pretty interesting. You'll see mutliple trades will be listed, all from the same exact second and transaction.
+ Now you're never going to close at a loss, we don't do that, but the way your Dashboard and trade logs will show this is actually pretty interesting. You'll see multiple trades will be listed, all from the same exact second and transaction.
 
  Here it'll show all the trades that closed in profit and all the trades that closed out of position at a loss. Add it up and the profit will always outweigh the loss or we wouldn't have done it.
 
- This is the power of Unit Cost, we can work a position down until we're returning our entire investment at profit. Though in your stats screen, you will now see a Fuck Up trade listed for the sum of the out of position units just traded during the return.
+ This is the power of Unit Cost; we can work a position down until we're returning our entire investment at profit. Though in your stats screen, you will now see a Fuck Up trade listed for the sum of the out of position units just traded during the return.
+
+
+## Understanding Buy Chain Logic
+
+So, let's talk about the Buy Chain Logic found here in v5. Up to this point in the manual, your current logic chain has been:
+
+```
+ [Capital Stage] -> [MVTS] -> [Risk Scenario] -> [Phase] -> [Phase CMO] -> [Phase SMIE] -> [Mode] = 7 Logic Steps to Market.
+```
+
+ Now let's add on to that, first with a [Stop After Sell] check. This is a simple one to check if the user has enabled this feature. If it is and we are not currently in a position, then we disable buys, properly closing out the pair.
+
+ Next, we're going to do a [Bull Artillery] check. If we detect that we're in fact inside a Bull, then we skip all the rest of the BUY_ENABLED protections and go right into determining how much to spend on the next order. Though this is a very rare occasion. 
+
+ Given it's not detecting a Bull we're going to continue our technical analysis with [KVO] or, the Klinger Volume Oscillator. This is an important as it helps us identify long-term trends in money flow while remaining sensitive enough to detect short-term fluctuations that machineGun loves to eat up.
+
+ Though sometimes, this can be misleading and a pair will get stuck in a single direction while the markets go through a slow extended money flow. This will be 100% dependent on your exchange you trade on. You can have the same exact pair on two different exchanges see each of them going through this at completely different times.
+
+ Because of this we do another form of technical analysis, this time across our own results. This is called Antilag, and we make sure that we're actually getting the results we expected from our previous logic. [KVO Antilag]
+
+ If we find situations like the example above, then we correct them and the indicator in our right-side pullout menu will change from Green to Orange. This lets you know machineGun has decided to override the original results as it was later able to prove them incorrect with extended review. 
+
+ Next, we're going to do two different forms of analysis using the SMI Ergodic Oscillator. At first, we use it for predicting upcoming reversals, [SMIIO]. Second, we look at the data differently and use it for identifying if markets have entered into a short-term recovery or not, [SIGNAL].
+
+ So, to catch the logic chain up we're currently at:
+
+```
+ [Capital Stage] -> [MVTS] -> [Risk Scenario] -> [Phase] -> [Phase CMO] -> [Phase SMIE] -> [Mode] -> [Stop After Sell] -> [Bull Artillery] -> [KVO] -> [KVO Antilag] -> [SMIIO] -> [SIGNAL] = 13 Logic Steps to Market.
+```
+
+ Next, we'll look at the current overall [Unit Cost] situation and make a simple check to see which side of the market we're on.
+
+ Though much like [KVO] this can at times be misleading, a great example of this is if the price stabilizes above Unit Cost but below your required gains. Because of this we bring in another round of Antilag, this time making sure our previous Unit Cost evaluation is valid. 
+
+[Unit Cost Antilag] is another situation in which your indicator light in the user interface can change from Green to Orange letting you know Antilag is active and overriding the original decision. 
+
+ Next, we check to see if the market is currently inside a short term drop via [Waterfall]. If not then we make sure we're not currently experiencing a short term run with [Flood]. This is one of those funny moments where we use exit related protections to also double check accumulation related functions.
+
+ If you remember the Introduction to v5.1 video, there was moments where it would buy at the very peak, actually buying on wicks instead of selling. It was through checking Flood status while inside accumulation instead of just during exits that we ended up preventing erroneous purchases like those.
+
+ Next, we're going to check if the markets are currently going through a slow downward trending bear pattern with [River]. Followed by checking if we're currently experiencing a market crash via [Freefall]. 
+
+ Making the logic chain to this point:
+
+```
+ [Capital Stage] -> [MVTS] -> [Risk Scenario] -> [Phase] -> [Phase CMO] -> [Phase SMIE] -> [Mode] -> [Stop After Sell] -> [Bull Artillery] -> [KVO] -> [KVO Antilag] -> [SMIIO] -> [SIGNAL] -> [Unit Cost] -> [Unit Cost Antilag] -> [Waterfall] -> [Flood] -> [River] -> [Freefall] = 19 Logic Steps to Market.
+```
+
+ Now we're going to change from BUY_ENABLED related protections to modifying TRADING_LIMIT via [Phase] manipulation. 
+
+ First, we'll check if we're inside a [Bull Artillery], if previously in the logic chain the answer to this was yes, then you'd arrive here having skipped the previous ten steps. By default, we modify the currently selected [Phase] via 10x when a Bull has been detected. Meaning a Phase 1 order would turn into a Phase 10 order.
+
+ Then we check to see if we're currently inside a [Short Range Dip] or [Long Range Dip] Artillery. These are two different modes for detecting dips both doing different technical analyst using the Moving Average Convergence Divergence indicator. 
+
+ If a Short Range is detected, we multiple the [Phase] by 5x. If a Long Range is detected, we multiple by 10x. If both systems detect the same dip, we always use Long Range multiplication over Short Range.
+
+ These last three Logic Steps also come with an additional setting we don't have enabled by default. You can also pass them through a SMI Ergodic Indicator, Market Recovery protection as well. This means, these features will not function unless the market it's trading in is currently inside a detected Recovery.
+
+ This can be great for making sure you always hit the very bottom with these large-scale orders but often becomes too restrictive for us to recommend by default. Meaning, the profits are higher having them fire whenever detected, not just when inside a Recovery.
+
+ Meaning as related to the chain: we can add [SR Dip SMIE], [LR Dip SMIE], & [Bull SMIE] to the list of checks & outcomes.
+
+ Next, we review the recent history of the market and draw an average across its closing prices. This is [Risk Tuning] and allows us to change a [Phases] TRADING_LIMIT via an above and below multiplier for when you're currently over or under historical value.
+
+ Leaving us with a final TRADING_LIMIT value for this round of technical analysis. What we do next is a [Cash] protection. Which looks over all the previous math with final sanity checks.
+
+ It also makes sure you have enough funds left in the account for the trade and if the increase to position size would exceed the max allowed investment for your given [Capital Stage] & [Investment Level]. 
+
+ Meaning the final BUY_ENABLED Logic Chain comes out to be:
+
+```
+ [Capital Stage] -> [MVTS] -> [Risk Scenario] -> [Phase] -> [Phase CMO] -> [Phase SMIE] -> [Mode] -> [Stop After Sell] -> [Bull Artillery] -> [KVO] -> [KVO Antilag] -> [SMIIO] -> [SIGNAL] -> [Unit Cost] -> [Unit Cost Antilag] -> [Waterfall] -> [Flood] -> [River] -> [Freefall] -> [Bull Artillery] -> [Bull SMIE] -> [Short Range Dip] -> [SR Dip SMIE] -> [Long Range Dip] -> [LR Dip SMIE] -> [Risk Tuning] -> [Cash] = 27 Logic Steps to Market.
+```
+
+## Understanding Sell Chain Logic
+## Understanding Minimum Volume to Sell
+## Understanding the Settings Menu
+## Settings: Automatic Management
+## Settings: General Management
+## Settings: Risk Management
+## Settings: Mode Management
+## Settings: Artillery Management
+## Settings: Sniper Management
+## Settings: Flood Management
+## Settings: Waterfall Management
+## Settings: River Management
+## Settings: Climb Management
+## Settings: Freefall Management
+## Settings: Unit Cost Management
+## Settings: Oscillator Management
+## Settings: MVTS Management
+## Settings: Automated Internals
+## Extra Notes: Close Mode Fuck Up Trades
+## Extra Notes: Exchange Fees & Changing Them
+## Extra Notes: Withdrawals & Deposits
+## Extra Notes: Manual Config.js Interactions
+## Windows Administrator: NetTime
+## Windows Administrator: Process Lasso
+## Windows Administrator: Task Scheduler
+## Windows Administrator: O&O ShutUp10++
+## Windows Administrator: System Updates
+## Windows Administrator: Independent DNS
