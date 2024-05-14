@@ -1,4 +1,4 @@
-## Crowd Funding Supporters
+# Crowd Funding Supporters
 
 * @T_K_O_2021
 * @JVicenteAmo
@@ -31,7 +31,7 @@
 * @lebowski_09
 * @Synecd0che
 
-## 2024 Gunbot Community Cup Supporters
+# 2024 Gunbot Community Cup Supporters
 
 * @KKUBICEK
 * @sirfoxey
