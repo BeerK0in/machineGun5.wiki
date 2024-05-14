@@ -1,4 +1,4 @@
-## Welcome to the machineGun5 Wiki
+## Welcome to the machineGun v5 Wiki
 
 ## [Getting Started](https://github.com/BeerK0in/machineGun5/wiki/Getting-Started-with-machineGun5)
 1. [Obtaining License](https://github.com/BeerK0in/machineGun5/wiki/Obtaining-License)
