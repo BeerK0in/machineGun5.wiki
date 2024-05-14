@@ -1,6 +1,6 @@
-## Obtaining a machineGun5 License
+## Obtaining License
 
-To get started with machineGun5, you first need to obtain a license. For now we have a manual process.
+To get started, you'll first need to obtain a license. At the moment we have a manual process.
 
 Follow these steps to secure your license:
 
