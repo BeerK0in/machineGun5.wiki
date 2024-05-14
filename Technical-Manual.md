@@ -579,20 +579,12 @@ While looking at our custom UI inside the right-side pull-out bar, you will see 
 
 Once you enter back into Moon or DCA mode and this protection will become active again. The UI will now change the indicator back to the Green Light / Crossed Out Red Circle system.
 
-
-Which brings our logic chain too:
-
-```
-[Wick Sniper] -> [Bull Artillery] -> [SMIIO] -> [KVO] -> [Waterfall] -> [Flood] -> [Trends Module] -> [Mode] -> [Gain] -> [Unit Cost]  -> [Forever Bags] -> [Partial Exits] = 12 Logic Steps to Market.
-```
-
-Now we do a [Climb] mode check, seeing if we have any active Gain Multiplications. Finally, in the spirit of [Cash] protection on the buy side, we sanity check all the data, and make sure the exit will not interfere with any set [Keep Quote] values.
-
+Finally, while looking for short term bull markets, we do a [Climb] check seeing if we have any active Gain Multiplications in place.
 
 Meaning the final SELL_ENABLED Logic Chain comes out to be:
 
 ```
-[Wick Sniper] -> [Bull Artillery] -> [SMIIO] -> [KVO] -> [Waterfall] -> [Flood] -> [Trends Module] -> [Mode] -> [Gain] -> [Unit Cost] -> [Forever Bags] -> [Partial Exits] -> [Climb] -> [Keep Quote] = 14 Logic Steps to Market.
+[Wick Sniper] -> [Bull Artillery] -> [SMIIO] -> [KVO] -> [Waterfall] -> [Flood] -> [Trends Module] -> [Mode] -> [Gain] -> [Unit Cost] -> [Forever Bags] -> [Partial Exits] -> [Climb] = 13 Logic Steps to Market.
 ```
 
 ***
