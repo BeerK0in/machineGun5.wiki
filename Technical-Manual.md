@@ -555,7 +555,9 @@ If that's not happening, we move on with a [Bull Artillery] check. Because if we
 
 Next, we're going use [SMIIO] or the SMI Ergodic Oscillator, to help predict the beginning and end of runs. This allows us to better time exits as well wait out small drops in the markets during overall larger movements. 
 
-We continue our technical analysis with [KVO] or the Klinger Volume Oscillator. This is an important as it helps us identify long-term trends in money flow while remaining sensitive enough to detect short-term fluctuations. This helps us make sure that we're not exiting the market to early and allows a run time to mature.
+We continue our technical analysis with [KVO] or the Klinger Volume Oscillator. This is an important as it helps us identify long-term trends in money flow while remaining sensitive enough to detect short-term fluctuations.
+
+This helps us make sure that we're not exiting the market to early and allows a run time to mature. This at times can cause it to miss short term opportunities, though as rigorously tested, it always makes better money in the long run to work with money flow instead of trading against it.
 
 Next, we check to see if the market is currently inside a short term drop via [Waterfall]. Just like above where we used exit logic to protect accumulation, here we're using buy logic to protect market exits. Which afterwards we make sure we're also not currently experiencing a short term run with [Flood]. 
 
