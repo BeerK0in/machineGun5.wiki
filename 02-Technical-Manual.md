@@ -20,11 +20,9 @@ That’s it, you’re done!! Instant high end subpercentage trading that has spe
 
 Now when you pull up your charts screen, you’ll see our new overlay and if you pull out the right-side menu, you’ll see our entire v5 Custom UI. It contains every bit of information you need to know to determine exactly what the bot is thinking and how your investment is doing.
 
-We literally could not make it any easier for people to operate machineGun v5. Thank you for coming along in this journey with us! I really hope you enjoy the dichotomy between the effortless setup and ease of use compared to the extensive complexity of our algorithm. 
+We literally could not make it any easier for people to operate machineGun v5. Thank you for coming along in this journey with us! We really hope you enjoy the dichotomy of the effortless setup and it's ease of use when compared to the extensive complexity of the underlying algorithm. 
 
-Over the years this project has grown with such vigor that it at times makes me step back in awe over how it’s changed my life. I hope our endless hours invested in this project changes your life like it has ours. Welcome guidance, wealth, & success into your life!
-
-Welcome to machineGun v5! Keep calm & Gunbot!
+Here's to guidance, wealth, & success! Welcome to machineGun v5! Keep calm & Gunbot!
 
 ***
 
