@@ -546,6 +546,55 @@ So, let's talk about the Buy Chain Logic found here in v5. Up to this point in t
 
 ## Understanding Sell Chain Logic
 
+So, let's talk about the Sell Chain Logic found here in v5. With the above buy logic chain ending with 27 steps to market, I think you'll find our Sell side much simpler.
+
+First, we're going to start with a [Wick Sniper] check. This targets those multiple percentage tall wick runs you occasionally see in crypto markets.
+
+If it finds ones, then it skips the next five logic steps, freeing the bot to start attempting exits in the middle of this volatility spike / liquidity pinch.
+
+If that's not happening, we move on with a [Bull Artillery] check. Because if we're detecting bull levels of upward trends there is no reason we should be selling anything.
+
+Next, we're going use [SMIIO] or the SMI Ergodic Oscillator, to help predict the beginning and end of runs. This allows us to better time exits as well wait out small drops in the markets during overall larger movements. 
+
+We continue our technical analysis with [KVO] or the Klinger Volume Oscillator. This is an important as it helps us identify long-term trends in money flow while remaining sensitive enough to detect short-term fluctuations. This helps us make sure that we're not exiting the market to early and allows a run time to mature.
+
+Next, we check to see if the market is currently inside a short term drop via [Waterfall]. Just like above where we used exit logic to protect accumulation, here we're using buy logic to protect market exits. Which afterwards we make sure we're also not currently experiencing a short term run with [Flood]. 
+
+Finally, we're going to let stepGridHybrid flex its v2 [Trends Module] and do its own entire sequence of built in technical analyst. Like if you were just using SGH as the native strategy by itself. 
+
+
+This brings our logic chain we're currently at up too:
+
+```
+[Wick Sniper] -> [Bull Artillery] -> [SMIIO] -> [KVO] -> [Waterfall] -> [Flood] -> [Trends Module] = 7 Logic Steps to Market.
+```
+
+Now things get more interesting as we do a [Mode] check to determine how much [Gain] we're currently looking for.
+
+Also, if we respect: [Unit Cost] protections, [Forever Bags], & [Partial Exits].
+
+It's important to note that [Flipper Mode] does not follow Unit Cost protections as its now making money separate of your original investment.
+
+While looking at our custom UI inside the right-side pull-out bar, you will see this protection now labelled with "---" showing it's currently disabled.
+
+Once you enter back into Moon or DCA mode and this protection will become active again. The UI will now change the indicator back to the Green Light / Crossed Out Red Circle system.
+
+
+Which brings our logic chain too:
+
+```
+[Wick Sniper] -> [Bull Artillery] -> [SMIIO] -> [KVO] -> [Waterfall] -> [Flood] -> [Trends Module] -> [Mode] -> [Gain] -> [Unit Cost]  -> [Forever Bags] -> [Partial Exits] = 12 Logic Steps to Market.
+```
+
+Now we do a [Climb] mode check, seeing if we have any active Gain Multiplications. Finally, in the spirit of [Cash] protection on the buy side, we sanity check all the data, and make sure the exit will not interfere with any set [Keep Quote] values.
+
+
+Meaning the final SELL_ENABLED Logic Chain comes out to be:
+
+```
+[Wick Sniper] -> [Bull Artillery] -> [SMIIO] -> [KVO] -> [Waterfall] -> [Flood] -> [Trends Module] -> [Mode] -> [Gain] -> [Unit Cost] -> [Forever Bags] -> [Partial Exits] -> [Climb] -> [Keep Quote] = 14 Logic Steps to Market.
+```
+
 ***
 
 
