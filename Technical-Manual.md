@@ -8,7 +8,7 @@ Compared to previous versions, this is a monumental leap, and v5 considers a ple
 
 You can breathe easy knowing it is constantly analyzing the markets across multiple time frames and changing its behavior, expectations, and risk tolerances with every update from your exchange.
 
-Here in v5 we automatically manage 139 settings inside Gunbot for you. 94 of those being unique to machineGun. We have spent countless hours back testing & improving the defaults and feel 99% of users should never need to change a thing.
+Here in v5 we automatically manage 142 settings inside Gunbot for you. 94 of those being unique to machineGun. We have spent countless hours back testing & improving the defaults and feel 99% of users should never need to change a thing.
 
 Though if you’re one that loves to tinker then prepare for joy, all of these are completely open to you, for you to change and customize as you see fit!
 
@@ -673,6 +673,7 @@ Please use caution when doing such.
 *  "__TIME__": "0",
 *  "STOP_AFTER_SELL": false,
 *  "IGNORE_TRADES_BEFORE": 0,
+*  "KEEP_QUOTE": 0,
 *  "FOREVER_BAGS": false,
 *  "BUY_ENABLED": false,
 *  "SELL_ENABLED": false,
