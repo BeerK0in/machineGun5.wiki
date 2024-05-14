@@ -53,7 +53,6 @@ Here's to guidance, wealth, & success! Welcome to machineGun v5! Keep calm & Gun
 1. [Settings: Automated Internals](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#settings-automated-internals)
 1. [Extra Notes: Close Mode Fuck Up Trades](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#extra-notes-close-mode-fuck-up-trades)
 1. [Extra Notes: Exchange Fees & Changing Them](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#extra-notes-exchange-fees--changing-them)
-1. [Extra Notes: Withdrawals & Deposits](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#extra-notes-manual-configjs-interactions)
 1. [Extra Notes: Manual Config.js Interactions](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#extra-notes-manual-configjs-interactions)
 1. [Windows Administrator: NetTime](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-nettime)
 1. [Windows Administrator: Process Lasso](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-process-lasso)
@@ -1548,15 +1547,13 @@ Meaning the final SELL_ENABLED Logic Chain comes out to be:
 
 ***
 
+
 ## Extra Notes: Close Mode Fuck Up Trades
 
 ***
 
+
 ## Extra Notes: Exchange Fees & Changing Them
-
-***
-
-## Extra Notes: Withdrawals & Deposits
 
 ***
 
@@ -1721,20 +1718,25 @@ Please use caution when doing such.
 
 ***
 
+
 ## Windows Administrator: Process Lasso
 
 ***
+
 
 ## Windows Administrator: Task Scheduler
 
 ***
 
+
 ## Windows Administrator: O&O ShutUp10++
 
 ***
 
+
 ## Windows Administrator: System Updates
 
 ***
+
 
 ## Windows Administrator: Independent DNS
