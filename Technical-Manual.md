@@ -655,7 +655,6 @@ So, let's talk about the Buy Chain Logic found here in v5. Up to this point in t
           "inputType": "boolean",
           "defaultValue": true
         },
-        "separator": {},
         "MG_GAIN_MOON_MODE": {
           "label": "Moon Gain",
           "tooltip": "Sets Gain during Mood Mode",
@@ -680,7 +679,6 @@ So, let's talk about the Buy Chain Logic found here in v5. Up to this point in t
           "inputType": "string",
           "defaultValue": "1"
         },
-        "separator1": {},
         "MG_RISK_TUNING_MOON_ABOVE_AVERAGE_MULTIPLIER": {
           "label": "Moon Above Average",
           "tooltip": "Sets multiplier for orders above Risk Average in Moon Mode.",
@@ -717,7 +715,6 @@ So, let's talk about the Buy Chain Logic found here in v5. Up to this point in t
           "inputType": "string",
           "defaultValue": "1"
         },
-        "separator2": {},
         "MG_RISK_TUNING_AVERAGE_OFFSET": {
           "label": "Risk Average Offset",
           "tooltip": "Sets how many candles back in history to ignore before Risk average starts.",
@@ -774,7 +771,6 @@ So, let's talk about the Buy Chain Logic found here in v5. Up to this point in t
           "inputType": "string",
           "defaultValue": "20"
         },
-        "separator": {},
         "MG_DIP_ARTILLERY": {
           "label": "Dip Artillery",
           "tooltip": "Multiple orders when Dip conditions are satisfied.",
@@ -1168,7 +1164,6 @@ So, let's talk about the Buy Chain Logic found here in v5. Up to this point in t
           "inputType": "string",
           "defaultValue": "5"
         },
-        "separator": {},
         "MG_KVO_BUY_PROTECTION_MIN_CAPITAL_STAGE": {
           "label": "KVO Buy Protection Min Stage",
           "tooltip": "Sets minimum Capital Stage required for activation of KVO Buy Protection.",
@@ -1217,7 +1212,6 @@ So, let's talk about the Buy Chain Logic found here in v5. Up to this point in t
           "inputType": "string",
           "defaultValue": "39"
         },
-        "separator1": {},
         "MG_CMO_LENGTH": {
           "label": "CMO Length",
           "tooltip": "Chande Momentum Oscillator Length value.",
