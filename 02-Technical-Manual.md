@@ -1,39 +1,41 @@
 ## Table Of Contents
 
-01.) Introduction
-02.) Understanding the User Interface
-03.) Understanding Stage & Phase Logic
-04.) Understanding Risk Reward Scenarios
-05.) Understanding Operation Modes
-06.) Understanding Buy Chain Logic
-07.) Understanding Sell Chain Logic
-08.) Understanding Minimum Volume to Sell
-09.) Understanding the Settings Menu
-10.) Settings: Automatic Management
-11.) Settings: General Management
-12.) Settings: Risk Management
-13.) Settings: Mode Management
-14.) Settings: Artillery Management
-15.) Settings: Sniper Management
-16.) Settings: Flood Management
-17.) Settings: Waterfall Management
-18.) Settings: River Management
-19.) Settings: Climb Management
-20.) Settings: Freefall Management
-21.) Settings: Unit Cost Management
-22.) Settings: Oscillator Management
-23.) Settings: MVTS Management
-24.) Settings: Automated Internals
-25.) Extra Notes: Close Mode Fuck Up Trades
-26.) Extra Notes: Exchange Fees & Changing Them
-27.) Extra Notes: Withdrawals & Deposits
-28.) Extra Notes: Manual Config.js Interactions
-29.) Windows Administrator: NetTime
-30.) Windows Administrator: Process Lasso
-31.) Windows Administrator: Task Scheduler
-32.) Windows Administrator: O&O ShutUp10++
-33.) Windows Administrator: System Updates
-34.) Windows Administrator: Independent DNS
+* 01.) Introduction
+* 02.) Understanding the User Interface
+* 03.) Understanding Stage & Phase Logic
+* 04.) Understanding Risk Reward Scenarios
+* 05.) Understanding Operation Modes
+* 06.) Understanding Buy Chain Logic
+* 07.) Understanding Sell Chain Logic
+* 08.) Understanding Minimum Volume to Sell
+* 09.) Understanding the Settings Menu
+* 10.) Settings: Automatic Management
+* 11.) Settings: General Management
+* 12.) Settings: Risk Management
+* 13.) Settings: Mode Management
+* 14.) Settings: Artillery Management
+* 15.) Settings: Sniper Management
+* 16.) Settings: Flood Management
+* 17.) Settings: Waterfall Management
+* 18.) Settings: River Management
+* 19.) Settings: Climb Management
+* 20.) Settings: Freefall Management
+* 21.) Settings: Unit Cost Management
+* 22.) Settings: Oscillator Management
+* 23.) Settings: MVTS Management
+* 24.) Settings: Automated Internals
+* 25.) Extra Notes: Close Mode Fuck Up Trades
+* 26.) Extra Notes: Exchange Fees & Changing Them
+* 27.) Extra Notes: Withdrawals & Deposits
+* 28.) Extra Notes: Manual Config.js Interactions
+* 29.) Windows Administrator: NetTime
+* 30.) Windows Administrator: Process Lasso
+* 31.) Windows Administrator: Task Scheduler
+* 32.) Windows Administrator: O&O ShutUp10++
+* 33.) Windows Administrator: System Updates
+* 34.) Windows Administrator: Independent DNS
+
+***
 
 
 ## Introduction
@@ -63,6 +65,8 @@ We literally could not make it any easier for people to operate machineGun v5. T
 Over the years this project has grown with such vigor that it at times makes me step back in awe over how it’s changed my life. I hope our endless hours invested in this project changes your life like it has ours. Welcome guidance, wealth, & success into your life!
 
 Welcome to machineGun v5! Keep calm & Gunbot!
+
+***
 
 
 ## Understanding the User Interface
@@ -144,6 +148,8 @@ Below this, the final section, as always, marked in white text, "Indicators". Th
 They're mainly for us while developing but we thought all the data should be in the hands of the user. So, we've included them at the bottom in case anyone wants to investigate bot behavior on their own.
 
 Also, just a quick note on closing. Sometimes stepGridHybrid will generate another category below the end of our UI. It's not labelled and just has random information in it about internal settings. You can ignore it as it comes and goes.
+
+***
 
 
 ## Understanding Stage & Phase Logic
@@ -322,6 +328,8 @@ Also, just a quick note on closing. Sometimes stepGridHybrid will generate anoth
 
  Now before I end this section, I want to point out, there is even more going on past this that will determine your final Trading Limit value. Though this is how we interact with it up to this point in the logic.
 
+***
+
 
 ## Understanding Risk Reward Scenarios
 
@@ -379,6 +387,8 @@ But that's the beauty of machineGun, it's fully customizable and you can trade w
 Also, inside the Risk Management section is a "Custom Risk" setting where you can enter in the exact amount of Max Buy Count (steps) you're looking for. This is done so if you run the math yourself and know exactly what tolerance you have to risk, you can have machineGun respect it.
 
 It's not a setting for casual users but a lot of fun to play around with in simulator mode if you have access to it. 99% of users will not need to ever use this option and can simply stick with the automatic system between initial placement and modification via Automatic Aggression.
+
+***
 
 
 ## Understanding Operation Modes
@@ -459,6 +469,8 @@ It's not a setting for casual users but a lot of fun to play around with in simu
 
  This is the power of Unit Cost; we can work a position down until we're returning our entire investment at profit. Though in your stats screen, you will now see a Fuck Up trade listed for the sum of the out of position units just traded during the return.
 
+***
+
 
 ## Understanding Buy Chain Logic
 
@@ -531,6 +543,9 @@ So, let's talk about the Buy Chain Logic found here in v5. Up to this point in t
 ```
  [Capital Stage] -> [MVTS] -> [Risk Scenario] -> [Phase] -> [Phase CMO] -> [Phase SMIE] -> [Mode] -> [Stop After Sell] -> [Bull Artillery] -> [KVO] -> [KVO Antilag] -> [SMIIO] -> [SIGNAL] -> [Unit Cost] -> [Unit Cost Antilag] -> [Waterfall] -> [Flood] -> [River] -> [Freefall] -> [Bull Artillery] -> [Bull SMIE] -> [Short Range Dip] -> [SR Dip SMIE] -> [Long Range Dip] -> [LR Dip SMIE] -> [Risk Tuning] -> [Cash] = 27 Logic Steps to Market.
 ```
+
+***
+
 
 ## Understanding Sell Chain Logic
 ## Understanding Minimum Volume to Sell
