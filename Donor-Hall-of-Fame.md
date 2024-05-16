@@ -81,3 +81,5 @@
 * @davebeauty
 * @Savoury0
 * @benstanley
+* @JMcLaw
+* ChainWorks Industries
