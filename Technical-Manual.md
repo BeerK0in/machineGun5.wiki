@@ -1566,7 +1566,7 @@ To help get around this, you should split your pairs up across multiple instance
 
 Dial it back down by a client once you've found the limit and after that add additional pairs to each of those clients. Spread them out evenly making sure each gets two pairs before any gets three pairs, etc.
 
-This is the fastest you can possible run Gunbot / machineGun on your exchange with multiple pairs. Hopefully web sockets will help this a lot once it's completely integrated into Gunbot. Though for the time being, this is how trading multiple pairs is properly done.
+This is the fastest you can possible run Gunbot / machineGun on your exchange with multiple pairs. Hopefully web sockets will help this a lot once it's completely integrated into Gunbot. Though for the time being, this is how you should go about trading multiple pairs.
 
 
 ***
