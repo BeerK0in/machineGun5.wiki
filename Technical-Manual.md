@@ -598,13 +598,13 @@ Meaning the final SELL_ENABLED Logic Chain comes out to be:
  This is a complex topic so I hope this section helps more people understand why some pairs (like BTC) are very expensive to trade while others are literally just the exchanges minimum in base. Let's use KuCoin as an example.
 
 
-**KuCoin has a MVTS of:**
+KuCoin has a MVTS of:
 
-,,,
+```
 a) 0.1 USDT 
 AND 
 b) 0.01 SOL
-,,,
+```
 
 If you were trying to trade SOL and it's price was 145 USDT (for 1 SOL), the MVTS in USDT is $1.45 because of **b)**.
 
@@ -618,16 +618,16 @@ Now each exchange allows a different number of digits to send in an order for ea
 
 Since Gunbot works with Base, the Trading Limit needs to be converted from USDT to SOL. Because of rounding issues by divisions and dynamic prices, we could end up at a SOL order size lower than the allowed 0.01 SOL.
 
-**Example:**
+Example:
 
-,,,
+```
 Trading Limit is set to $1.45
 SOL price is $147
 
 Order size would be 1.45 / 147 = $0.0098
 
 GB truncates the order size to 2 digits: $0.00
-,,,
+```
 
 **That order would be rejected.**
 
@@ -638,20 +638,20 @@ mG5 finds a TL which will always result in an allowed order size for any given 5
 This situation hits hard if a Quote has only a few (1 to 2) allowed digits on your exchange.
 
 
-**Example:**
+Example:
 
-,,,
+```
 An order of 0.01 SOL will cost you $1.45 USDT.
 The next possible order size is 0.02 SOL. That will cost you $2.9 USDT.
 
 That means your Trading Limit has doubled and your Max Buy Count has been halved.
-,,,
+```
 
 This also hits hard if the value of your asset is extremely high, like BTC.
 
-**Example:**
+Example:
 
-,,,
+```
 If your MVTS = $8.66
 
 Then for every 1000 Max Buy Count (steps) you'd require $8,660 in Investment Level.
@@ -659,7 +659,7 @@ Then for every 1000 Max Buy Count (steps) you'd require $8,660 in Investment Lev
 If you wanted to run right in the middle of the "Recommended" Risk Reward Scenario, then you'd need:
 
 $8.66 x 2500 = $21,650 Investment Level
-,,,
+```
 
 This means that some users might accidently run machineGun at extremely high risk scenarios without realizing it, simply because the pair they're trying to trade has a high MVTS on their exchange.
 
