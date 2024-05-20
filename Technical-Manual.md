@@ -595,6 +595,76 @@ Meaning the final SELL_ENABLED Logic Chain comes out to be:
 
 ## Understanding Minimum Volume to Sell
 
+ This is a complex topic so I hope this section helps more people understand why some pairs (like BTC) are very expensive to trade while others are literally just the exchanges minimum in base. Let's use KuCoin as an example.
+
+
+**KuCoin has a MVTS of:**
+
+,,,
+a) 0.1 USDT 
+AND 
+b) 0.01 SOL
+,,,
+
+If you were trying to trade SOL and it's price was 145 USDT (for 1 SOL), the MVTS in USDT is $1.45 because of **b)**.
+
+If you wanted to invest $1000 into this pair, it would give you a Max Buy Count of $1000 / $1.45 = 689. This places you in what we consider a very aggressive, high risk scenario. That just isn't enough steps for proper not insane operation.
+
+But there is another problem. The size of an order is given in Quote, not Base.
+
+So while Gunbot uses Base as the way to define the Trading Limit, the orders have to contain the Trading Limit in Quote.
+
+Now each exchange allows a different number of digits to send in an order for each coin. For USDT-SOL, KuCoin allows 2 digits. That means the lowest possible order size is 0.01 SOL.
+
+Since Gunbot works with Base, the Trading Limit needs to be converted from USDT to SOL. Because of rounding issues by divisions and dynamic prices, we could end up at a SOL order size lower than the allowed 0.01 SOL.
+
+**Example:**
+
+,,,
+Trading Limit is set to $1.45
+SOL price is $147
+
+Order size would be 1.45 / 147 = $0.0098
+
+GB truncates the order size to 2 digits: $0.00
+,,,
+
+**That order would be rejected.**
+
+To address this issue we have to increase the Trading Limit (in Base). The entire Minimum Trading Limit Calculation is done in price ranges, we do this as to not constantly change the Trading Limit and the rest of the underlying depending values every 5 seconds as the script runs.
+
+mG5 finds a TL which will always result in an allowed order size for any given 50% price range. If the value of the asset goes beyond this, it will be recalculated.
+
+This situation hits hard if a Quote has only a few (1 to 2) allowed digits on your exchange.
+
+
+**Example:**
+
+,,,
+An order of 0.01 SOL will cost you $1.45 USDT.
+The next possible order size is 0.02 SOL. That will cost you $2.9 USDT.
+
+That means your Trading Limit has doubled and your Max Buy Count has been halved.
+,,,
+
+This also hits hard if the value of your asset is extremely high, like BTC.
+
+**Example:**
+
+,,,
+If your MVTS = $8.66
+
+Then for every 1000 Max Buy Count (steps) you'd require $8,660 in Investment Level.
+
+If you wanted to run right in the middle of the "Recommended" Risk Reward Scenario, then you'd need:
+
+$8.66 x 2500 = $21,650 Investment Level
+,,,
+
+This means that some users might accidently run machineGun at extremely high risk scenarios without realizing it, simply because the pair they're trying to trade has a high MVTS on their exchange.
+
+MVTS is extremely important to how machineGun v5 works as we base so much of our logic around it. It's important you read the [Understanding Risk Reward Scenarios](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-risk-reward-scenarios) chapter of the manual and combine it's knowledge with what you've learned here.
+
 ***
 
 
