@@ -1572,6 +1572,10 @@ This is the fastest you can possible run Gunbot / machineGun on your exchange wi
 ***
 
 
+## Extra Notes: UI Buy/Sell Notifications Spam
+
+***
+
 
 ## Extra Notes: Close Mode Fuck Up Trades
 
