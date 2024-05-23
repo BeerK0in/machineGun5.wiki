@@ -595,7 +595,7 @@ Meaning the final SELL_ENABLED Logic Chain comes out to be:
 
 ## Understanding Minimum Volume to Sell
 
- This is a complex topic so I hope this section helps more people understand why some pairs (like BTC) are very expensive to trade while others are literally just above the exchanges minimums. Let's use KuCoin as an example.
+ This is a complex topic so I hope this section helps more people understand why some pairs are expensive to trade while others are literally just above the exchanges minimums. Let's use KuCoin as an example.
 
 
 KuCoin has a MVTS of:
@@ -647,7 +647,7 @@ The next possible order size is 0.02 SOL. That will cost you $2.9 USDT.
 That means your Trading Limit has doubled and your Max Buy Count has been halved.
 ```
 
-This also hits hard if the value of your asset is extremely high, like BTC.
+This also hits hard if the value of your asset is extremely high.
 
 Example:
 
