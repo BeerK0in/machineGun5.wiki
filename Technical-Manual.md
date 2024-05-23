@@ -406,8 +406,8 @@ It's not a setting for casual users but a lot of fun to play around with in simu
  The only difference is the Override, Close Mode. This occurs whenever we're not in Moon Mode & within X distance of Unit Cost.
 ```
     [Moon Mode] = UnitCost Protections: True    Forever Bags: True    Partial Exits: True
-     [DCA Mode] = UnitCost Protections: True    Forever Bags: False   Partial Exits: False
- [Flipper Mode] = UnitCost Protections: False   Forever Bags: True    Partial Exits: True
+     [DCA Mode] = UnitCost Protections: True    Forever Bags: False   Partial Exits: True
+ [Flipper Mode] = UnitCost Protections: False   Forever Bags: False   Partial Exits: True
    [Close Mode] = UnitCost Protections: True    Forever Bags: False   Partial Exits: False
 ```
  Each Mode has its own Gain & Risk Tuning settings so you can further modify behavior based on your needs.
