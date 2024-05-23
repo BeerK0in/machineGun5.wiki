@@ -670,6 +670,46 @@ MVTS is extremely important to how machineGun v5 works as we base so much of our
 
 ## Understanding the Settings Menu
 
+ The settings menu can be accessed at any time by clicking "Trade Settings" at the top of the Gunbot UI. 
+
+ Here you can add and remove pairs, as well adjust their individual settings. Once you have a pair, you'll be able to press the "edit" button on the right side of the screen to access our unique settings menu.
+
+ Everything machineGun does is separated out into 15 different categories.
+
+
+ These include, top to bottom:
+
+```
+  Automatic Management - "The one & done setup! Recommended settings at the click of a button."
+    General Management - "Basic settings used for general operation & pair management." 
+       Risk Management - "Risk controls & automatic management for investment level."
+       Mode Management - "Individual mode settings & transition timings."
+  Artillery Management - "Dip & Bull detection resulting in order multiplications."
+     Sniper Management - "On the spot run detection & wick sniping engagement."
+      Flood Management - "On the spot run detection & exit protection."
+  Waterfall Management - "On the spot drop detection & accumulation protection."
+      River Management - "Short term bear market detection & accumulation protection."
+      Climb Management - "Short term bull market detection & gain multiplication."
+   Freefall Management - "Market crash detection & accumulation protection."
+  Unit Cost Management - "Interactions with unit cost on both sides of the market."
+ Oscillator Management - "Extended technical analyst & expansion of protection mechanisms."
+       MVTS Management - "Override the Automatic MVTS."
+   Automated Internals - "Internal settings automatically managed."
+```
+
+ There are only three that most users will ever need to interact with. The first, Automatic Management. Here you'll be able to set your "Investment Level" which dictates how much in base total you want machineGun to utilize while trading.
+
+ Then, occasionally a user might need a setting in the second category, General Management. This would be things like if you're planning on exiting a pair once this hand is returned or if you needed to ignore previous trades when returning to a market. 
+
+ The last, Risk Management, would be for users who want to change the default automatic aggression & risk reward ratio of a pair. We've made this very user friendly and modification requires zero understanding of underlying mechanics.
+
+ The remaining 12 sections never really need to be touched by the end user unless they're looking to customize / alter behaviors. The settings in the last section "Automated Internals", all get dynamically changed throughout normal operation. Meaning even if you changed these, they would get altered again as soon as the bot cycled.
+
+ Best practice for making changes is to stop the bot from trading beforehand. Make sure it has stopped cycling completely, then make settings changes. Don't forget to save them before starting the bot again, there is not an autosave function, you need to manually click save.
+
+ Once you see the screen reload with a message saying your settings were saved, resume trading.
+
+
 ***
 
 
