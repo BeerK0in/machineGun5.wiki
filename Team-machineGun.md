@@ -1,13 +1,13 @@
 
 ## Table Of Contents
 
-1. [Staff Members]()
+1. [Team Members]()
 1. [Official Website]()
 1. [Telegram Group]()
 1. [Gunbot Resellers]()
 
 
-## Team machineGun Staff
+## Team Members
 
 
 ***
