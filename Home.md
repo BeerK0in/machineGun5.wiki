@@ -31,17 +31,27 @@
 1. [Settings: Oscillator Management](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#settings-oscillator-management)
 1. [Settings: MVTS Management](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#settings-mvts-management)
 1. [Settings: Automated Internals](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#settings-automated-internals)
-1. [Extra Notes: Pair Cycling Times](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#extra-notes-pair-cycling-times)
-1. [Extra Notes: UI Buy/Sell Notifications Spam](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#extra-notes-ui-buysell-notifications-spam)
-1. [Extra Notes: Close Mode Fuck Up Trades](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#extra-notes-close-mode-fuck-up-trades)
-1. [Extra Notes: Exchange Fees & Changing Them](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#extra-notes-exchange-fees--changing-them)
-1. [Extra Notes: Manual Config.js Interactions](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#extra-notes-manual-configjs-interactions)
-1. [Windows Administrator: NetTime](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-nettime)
-1. [Windows Administrator: Process Lasso](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-process-lasso)
-1. [Windows Administrator: Task Scheduler](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-task-scheduler)
-1. [Windows Administrator: O&O ShutUp10++](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-oo-shutup10)
-1. [Windows Administrator: System Updates](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-system-updates)
-1. [Windows Administrator: Independent DNS](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-independent-dns)
+
+
+## [Extra Notes](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes)
+1. [Pair Cycling Times](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#pair-cycling-times)
+1. [UI Buy/Sell Notifications Spam](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#ui-buysell-notifications-spam)
+1. [Close Mode Fuck Up Trades](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#close-mode-fuck-up-trades)
+1. [Exchange Fees & Changing Them](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#exchange-fees--changing-them)
+1. [Manual Config.js Interactions](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#manual-configjs-interactions)
+
+
+## [Windows Administrator](https://github.com/BeerK0in/machineGun5/wiki/Windows-Administrator)
+1. [NetTime](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-nettime)
+1. [Process Lasso](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-process-lasso)
+1. [Task Scheduler](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-task-scheduler)
+1. [O&O ShutUp10++](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-oo-shutup10)
+1. [System Updates](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-system-updates)
+1. [Independent DNS](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-independent-dns)
+
+
+## [Linux Administrator](https://github.com/BeerK0in/machineGun5/wiki/Linux-Administrator)
+1. [Need Authors]
 
 
 ## [Donor Hall Of Fame](https://github.com/BeerK0in/machineGun5/wiki/Donor-Hall-of-Fame)
