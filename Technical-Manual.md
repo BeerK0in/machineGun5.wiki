@@ -4,7 +4,7 @@ Welcome to machineGun v5.2!
 
 A subpercentage trading strategy that focuses on constant accumulation to lower overall Unit Cost. Here in v5 we have over 30 protection mechanisms that help us determine the best times to invest in and exit from markets.
 
-Compared to previous versions, this is a monumental leap, and v5 considers a plethora of market data before it does anything. At times it might not buy or sell, because all the conditions for either of these situations hasn’t been met. 
+Compared to previous versions, this is a monumental leap, and v5 considers a plethora of market data before it does anything. At times it might not buy or sell, because all the conditions for either of these situations haven't been met.
 
 You can breathe easy knowing it is constantly analyzing the markets across multiple time frames and changing its behavior, expectations, and risk tolerances with every update from your exchange.
 
