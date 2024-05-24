@@ -76,7 +76,7 @@ Buying | Selling | Artillery (active bull or dip)
 
 Most the time these will read a "Red X" meaning No. That's okay, the bot is constantly doing analyst, it's not always buying or selling if conditions aren't perfect. Though when that happens, you'll see a "Green Checkmark" meaning Yes! And that means it's in the process of actively trying to trade.
 
-Then every once in a while, you'll see that checkmark light up for Artillery meaning it's detecting a Dip or a Bullrun situation. In either case you'll see your Trading Limit (to the left) change accordingly depending on which out of three scenarios its detected.
+Then every once in a while, you'll see that checkmark light up for Artillery meaning it's detecting a Dip or a Bull run situation. In either case you'll see your Trading Limit (to the left) change accordingly depending on which out of three scenarios its detected.
 
 Don't panic if it's making exceedingly large trades during these rare times, it's picking up really good profit while it can.
 
