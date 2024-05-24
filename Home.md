@@ -42,12 +42,12 @@
 
 
 ## [Windows Administrator](https://github.com/BeerK0in/machineGun5/wiki/Windows-Administrator)
-1. [NetTime](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-nettime)
-1. [Process Lasso](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-process-lasso)
-1. [Task Scheduler](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-task-scheduler)
-1. [O&O ShutUp10++](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-oo-shutup10)
-1. [System Updates](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-system-updates)
-1. [Independent DNS](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#windows-administrator-independent-dns)
+1. [NetTime](https://github.com/BeerK0in/machineGun5/wiki/Windows-Administrator#nettime)
+1. [Process Lasso](https://github.com/BeerK0in/machineGun5/wiki/Windows-Administrator#process-lasso)
+1. [Task Scheduler](https://github.com/BeerK0in/machineGun5/wiki/Windows-Administrator#task-scheduler)
+1. [O&O ShutUp10++](https://github.com/BeerK0in/machineGun5/wiki/Windows-Administrator#oo-shutup10)
+1. [System Updates](https://github.com/BeerK0in/machineGun5/wiki/Windows-Administrator#system-updates)
+1. [Independent DNS](https://github.com/BeerK0in/machineGun5/wiki/Windows-Administrator#independent-dns)
 
 
 ## [Linux Administrator](https://github.com/BeerK0in/machineGun5/wiki/Linux-Administrator)
