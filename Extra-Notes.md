@@ -4,7 +4,7 @@
 1. [Pair Cycling Times](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#pair-cycling-times)
 1. [UI Buy/Sell Notifications Spam](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#ui-buysell-notifications-spam)
 1. [Close Mode Fuck Up Trades](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#close-mode-fuck-up-trades)
-1. [Changing Exchange Fees](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#exchange-fees--changing-them)
+1. [Changing Exchange Fees](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#changing-exchange-fees)
 1. [Manual Config.js Interactions](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#manual-configjs-interactions)
 
 
