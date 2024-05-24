@@ -51,7 +51,7 @@
 
 
 ## [Linux Administrator](https://github.com/BeerK0in/machineGun5/wiki/Linux-Administrator)
-1. [Need Authors]
+1. [Need Authors](https://github.com/BeerK0in/machineGun5/wiki/Linux-Administrator)
 
 
 ## [Donor Hall Of Fame](https://github.com/BeerK0in/machineGun5/wiki/Donor-Hall-of-Fame)
