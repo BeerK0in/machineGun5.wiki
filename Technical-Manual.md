@@ -704,61 +704,80 @@ MVTS is extremely important to how machineGun v5 works as we base so much of our
 
 ## Settings: Automatic Management
 
-      "description": "The one & done setup! Recommended settings at the click of a button.",
-      "parameters": {
+ These are the settings for our "One & Done" automatic setup. First is "MG_AUTO_STRATEGY_SETTINGS", a togglable option that's on by default. What this does is have machineGun automatically manage all of the required settings for operation. We highly suggest you leave this enabled.
+
+ If you want to customize any stepGridHybrid setting from our "Automated Internals" section of the settings menu, then you will need to turn this off.
+
+ If you want to customize any machineGun setting from inside the settings menu, except "Automated Internals", then you can leave this enabled. We do not change your machineGun configuration settings, those are for you to use for tweaking & personalizing the strategy. 
+
+ Second is "MG_INVESTMENT_LEVEL", which is the only required input by the user to run all of machineGun. This represents the total amount of money, as measured in your pair's Base, that you want machineGun to have access to while trading. 
+
+ The rest is done for you! After entering this and saving the changes, you can start trading immediately. 
+
+```
         "MG_AUTO_STRATEGY_SETTINGS": {
           "label": "Auto Setup",
           "tooltip": "Automatic Setup, only Investment Level is required for operation.",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "MG_INVESTMENT_LEVEL": {
           "label": "Investment Level",
           "tooltip": "Enter the total amount you want to invest in this pair.",
           "inputType": "string"
+```
 
 ***
 
 
 ## Settings: General Management
 
-      "description": "Basic settings used for general operation & pair management.",
-      "parameters": {
+ These are the settings one occasionally needs for pair management. The first "STOP_AFTER_SELL", is a togglable option that will halt trading of the pair once it's returned it's entire hand back at profit. This does not mean it will stop buying and selling.
+
+ The second, "IGNORE_TRADES_BEFORE", is a timestamp in milliseconds, that represents the cutoff point for Gunbot going back and adding trade history. This is the information you see in your dashboard screen and directly impacts your PNL calculations. 
+
+ If you've traded a pair before and are returning to the market, then use www.currentmillis.com to generate the proper timestamp. Make sure it's right before you start trading with machineGun so you can see all the correct information across the user interface.
+
+ Lastly is "KEEP_QUOTE", which is used incase you have previous holdings of a coin that you don't want machineGun to be able to touch. Example, if you put in 4, machineGun will always leave 4 quote in your account. This can be used in conjunction with "IGNORE_TRADES_BEFORE" to run machineGun on top of markets you have both previous history in and current holdings. 
+
+```
         "STOP_AFTER_SELL": {
           "label": "Stop After Next Sell",
           "tooltip": "Stop trading after completely exiting current position.",
           "inputType": "boolean"
-        },
+
+
         "IGNORE_TRADES_BEFORE": {
           "label": "Ignore Trades Before",
           "tooltip": "Force mG to not consider any trades before the set timestamp. Use www.currentmillis.com to convert human readable time to unix timestamps, make sure to use the timestamp in milliseconds.",
           "inputType": "string"
-        },
+
+
         "KEEP_QUOTE": {
           "label": "Keep Quote",
           "tooltip": "Sets the amount of Quote to be held back from ever being sold.",
           "inputType": "string"
-
+```
 
 ***
 
 
 ## Settings: Risk Management
 
-      "description": "Risk controls & automatic management for investment level.",
-      "parameters": {
+
+```
         "MG_RISK_SCENARIO_AGGRESSION_PERCENTAGE": {
           "label": "Automatic Aggression",
           "tooltip": "Automatic Aggression Management. As measured by percentage. 100% being normal. Can only be above 100%.",
           "inputType": "string",
           "defaultValue": "100"
-        },
+
         "MG_RISK_SCENARIO_CUSTOM_MAX_BUY_COUNT": {
           "label": "Custom Risk Setting",
           "tooltip": "Manually define your risk tolerance via maximum step count.",
           "inputType": "string",
           "defaultValue": "0"
-
+```
 
 ***
 
