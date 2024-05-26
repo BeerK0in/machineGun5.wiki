@@ -764,6 +764,17 @@ MVTS is extremely important to how machineGun v5 works as we base so much of our
 
 ## Settings: Risk Management
 
+ These settings allow the user to interact with how aggressive machineGun is being by increasing the risk side of the Risk Reward Scenario. This lowers MAX_BUY_COUNT / Max Step Count meaning you're spending more of your MG_INVESTMENT_LEVEL across every buy / step. 
+
+ After the automatic setup were we place you in the lowest possible Risk Reward Scenario your combination of; Investment Level, Exchange, & Pair MVTS can afford, we have two ways for the user to further control their Risk Reward Scenario. 
+
+ First "MG_RISK_SCENARIO_AGGRESSION_PERCENTAGE", a 100% value representing normal machineGun aggression and behavior. This can be increased to any number over 100% and machineGun will respond accordingly. Meaning if you set it at 200%, machineGun will be twice as risky.
+
+ Your current Risk Reward Scenario as automatically assigned will be divided in half. This means if you had a default setting of 4500 steps, you would now have a setting of 2250. This moved you from the Conservative 1 Risk Reward Scenario to the Recommended Scenario. 
+
+ Second "MG_RISK_SCENARIO_CUSTOM_MAX_BUY_COUNT", this allows you to set exactly the number of steps (MAX_BUY_COUNT) you want machineGun to assign across your "MG_INVESTMENT_LEVEL". For instance, if you get automatically set with 10,000 steps by default and you're at a Conservative 3 Scenario, then instead of trying to use the Automatic Aggression setting to dial in your steps, you can simply type in 3500, or whatever value you like.
+
+ This allows a quick and easy way for the user to set the Risk Reward Scenario they're most comfortable with. Entering in your own custom step count will override anything entered into the previous Automatic Aggression setting. Meaning you can use one or the other to modify your Risk Reward Scenario but not both.
 
 ```
         "MG_RISK_SCENARIO_AGGRESSION_PERCENTAGE": {
@@ -785,232 +796,275 @@ MVTS is extremely important to how machineGun v5 works as we base so much of our
 ## Settings: Mode Management
 
 
-      "description": "Individual mode settings & transition timings.",
-      "parameters": {
+ These settings allow customization across the Operational Modes: including transition timings & the ability to turn them on and off. Here with the first two settings we see what the minimum required Capital Stage is for both DCA and Flipper Mode. If you set them at 1 they will turn on right away when a pair first starts and if you set them at 11 they will never turn on and be disabled.
+
+```
         "MG_DCA_MODE_MIN_CAPITAL_STAGE": {
           "label": "DCA Min Stage",
           "tooltip": "Sets minimum Capital Stage required for transition from Moon Mode to DCA Mode.",
           "inputType": "string",
           "defaultValue": "3"
-        },
+
         "MG_FLIPPER_MODE_MIN_CAPITAL_STAGE": {
           "label": "Flipper Min Stage",
           "tooltip": "Sets minimum Capital Stage required for transition from Moon or DCA Mode to Flipper Mode.",
           "inputType": "string",
           "defaultValue": "6"
-        },
+```
+
+The above is also true for the Close Mode Override. It can be controlled via minimum Capital Stage, but it also needs to know how far away from Unit Cost it needs to be for the transition out of a previous mode and into Close mode to be activated. Finally for testing purposes, you can actually disable the stepGridHybrid Unit Cost exit calculation while inside Close Mode.
+
+This would change the exit logic from Unit Cost to Break Even Target. The difference being this would now look for the price at which remaining quote must be sold to cover the cost of fees for the whole order group, including profits made on partial sell orders. This aims to get positive profit on a full trade group, but not on each individual order. We don't recommend you change this.
+
+```
         "MG_CLOSE_MODE_OVERRIDE_MIN_CAPITAL_STAGE": {
           "label": "Close Min Stage",
           "tooltip": "Sets minimum Capital Stage required for Close ModeOverride to be possible.\n\nKeep in mind, both Close Min Stage & Close Min Distance must be satisfied.",
           "inputType": "string",
           "defaultValue": "3"
-        },
+
         "MG_CLOSE_MODE_OVERRIDE_MIN_ROE": {
           "label": "Close Min Distance",
           "tooltip": "Sets minimum distance required from Unit Cost for Close ModeOverride to be possible.\n\nKeep in mind, both Close Min Stage & Close Min Distance must be satisfied.",
           "inputType": "string",
           "defaultValue": "-1"
-        },
+
         "MG_CLOSE_MODE_OVERRIDE_BASED_ON_UNIT_COST": {
           "label": "Close Mode Based on Unit Cost",
           "tooltip": "Switches Close Mode exit logic.\n\nOn: exits based on Unit Cost Target\nOff: exits based on Break Even Target.",
           "inputType": "boolean",
           "defaultValue": true
-        },
+```
+
+ Next, pretty simple settings here, these control each individual modes Gain requirements before an exit can be made.
+
+```
         "MG_GAIN_MOON_MODE": {
           "label": "Moon Gain",
           "tooltip": "Sets Gain during Mood Mode",
           "inputType": "string",
           "defaultValue": "0.5"
-        },
+
         "MG_GAIN_DCA_MODE": {
           "label": "DCA Gain",
           "tooltip": "Sets Gain during DCA Mode",
           "inputType": "string",
           "defaultValue": "0.5"
-        },
+
         "MG_GAIN_FLIPPER_MODE": {
           "label": "Flipper Gain",
           "tooltip": "Sets Gain during Flipper Mode",
           "inputType": "string",
           "defaultValue": "0.25"
-        },
+
         "MG_GAIN_CLOSE_MODE_OVERRIDE": {
           "label": "Close Gain",
           "tooltip": "Sets Gain during Close ModeOverride",
           "inputType": "string",
           "defaultValue": "1"
-        },
+```
+
+ The following settings control the Risk Tuning system, not just in itself but it's individual ABOVE / BELOW settings for each Mode. You can think of this system as a good deal bad deal indicator. What we do here is draw an average of the closing prices then compare the current price to it.
+
+ You can see this has it's own line on the charts via our custom UI. If it's above this line, then we're not valuing it as a particularly good deal, because on average, it's not. It doesn't mean we're not interested in continuing the purchase, it just changes how much we're looking to invest.
+
+ On the other side of this, if it's below the line, well then that's historically a pretty good deal. Now the same as before, we adjust how much we're willing to spend. These amounts change depending on which mode of operation you're currently in. The values represent multipliers. 
+
+
+```
         "MG_RISK_TUNING_MOON_ABOVE_AVERAGE_MULTIPLIER": {
           "label": "Moon Above Average",
           "tooltip": "Sets multiplier for orders above Risk Average in Moon Mode.",
           "inputType": "string",
           "defaultValue": "1"
-        },
+
         "MG_RISK_TUNING_MOON_BELOW_AVERAGE_MULTIPLIER": {
           "label": "Moon Below Average",
           "tooltip": "Sets multiplier for orders below Risk Average in Moon Mode.",
           "inputType": "string",
           "defaultValue": "2"
-        },
+
         "MG_RISK_TUNING_DCA_ABOVE_AVERAGE_MULTIPLIER": {
           "label": "DCA Above Average",
           "tooltip": "Sets multiplier for orders above Risk Average in DCA Mode.",
           "inputType": "string",
           "defaultValue": "0.5"
-        },
+
         "MG_RISK_TUNING_DCA_BELOW_AVERAGE_MULTIPLIER": {
           "label": "DCA Below Average",
           "tooltip": "Sets multiplier for orders below Risk Average in DCA Mode.",
           "inputType": "string",
           "defaultValue": "2"
-        },
+
         "MG_RISK_TUNING_FLIPPER_ABOVE_AVERAGE_MULTIPLIER": {
           "label": "Flipper Above Average",
           "tooltip": "Sets multiplier for orders above Risk Average in Flipper Mode.",
           "inputType": "string",
           "defaultValue": "0.5"
-        },
+
         "MG_RISK_TUNING_FLIPPER_BELOW_AVERAGE_MULTIPLIER": {
           "label": "Flipper Below Average",
           "tooltip": "Sets multiplier for orders below Risk Average in Flipper Mode.",
           "inputType": "string",
           "defaultValue": "1"
-        },
+
         "MG_RISK_TUNING_AVERAGE_OFFSET": {
           "label": "Risk Average Offset",
           "tooltip": "Sets how many candles back in history to ignore before Risk average starts.",
           "inputType": "string",
           "defaultValue": "1"
-        },
+
         "MG_RISK_TUNING_AVERAGE_LENGTH": {
           "label": "Risk Average Period",
           "tooltip": "Sets how many candles are used in the average calculation to determine Risk.",
           "inputType": "string",
           "defaultValue": "90"
+```
+
 
 ***
 
 
 ## Settings: Artillery Management
 
+ Now here's a rather long section but it's how we manage large scale order multiplication while inside dips and bull runs. 
 
-      "description": "Dip & Bull detection resulting in order multiplications.",
-      "parameters": {
+ First let's start with the toggleable "MG_BULL_ARTILLERY" & "MG_DIP_ARTILLERY" switches. They turn on and off the feature. 
+
+```
         "MG_BULL_ARTILLERY": {
           "label": "Bull Artillery",
           "tooltip": "Multiple orders when Bull Runs conditions are satisfied.",
           "inputType": "boolean",
           "defaultValue": true
-        },
-        "MG_BULL_ARTILLERY_TL_MULTIPLIER": {
-          "label": "Bull Run Multiplier",
-          "tooltip": "Order multiplier for when a Bull Run is detected.",
-          "inputType": "string",
-          "defaultValue": "10"
-        },
-        "MG_BULL_ARTILLERY_RSI_LENGTH": {
-          "label": "Bull Length",
-          "tooltip": "Represents RSI Length value",
-          "inputType": "string",
-          "defaultValue": "10"
-        },
-        "MG_BULL_ARTILLERY_RSI_SIGNAL_LENGTH": {
-          "label": "Bull Signal Length",
-          "tooltip": "Represents RSI Signal Length value",
-          "inputType": "string",
-          "defaultValue": "10"
-        },
-        "MG_BULL_ARTILLERY_RSI_UPPER_LIMIT": {
-          "label": "Bull Upper Limit",
-          "tooltip": "Represents RSI Upper Limit value",
-          "inputType": "string",
-          "defaultValue": "45"
-        },
-        "MG_BULL_ARTILLERY_RSI_SIGNAL_UPPER_LIMIT": {
-          "label": "Bull Signal Upper Limit",
-          "tooltip": "Represents RSI Signal Upper Limit value",
-          "inputType": "string",
-          "defaultValue": "20"
-        },
+
         "MG_DIP_ARTILLERY": {
           "label": "Dip Artillery",
           "tooltip": "Multiple orders when Dip conditions are satisfied.",
           "inputType": "boolean",
           "defaultValue": true
-        },
+```
+
+Next we have the order multipliers: first for when Bulls are detected, default of 10x. Next for when Short Range & Long Range Dips have been detected, with defaults of 5x and 10x.
+
+```
+        "MG_BULL_ARTILLERY_TL_MULTIPLIER": {
+          "label": "Bull Run Multiplier",
+          "tooltip": "Order multiplier for when a Bull Run is detected.",
+          "inputType": "string",
+          "defaultValue": "10"
+
         "MG_DIP_ARTILLERY_TL_MULTIPLIER": {
           "label": "Short Range Multiplier",
           "tooltip": "Order multiplier for when a Dip is detected within Short Range of Unit Cost.",
           "inputType": "string",
           "defaultValue": "5"
-        },
+
         "MG_DIP_ARTILLERY_MACD_TRIGGER_LOCK_TL_MULTIPLIER": {
           "label": "Long Range Multiplier",
           "tooltip": "Order multiplier for when a Dip is detected within Long Range of Unit Cost.",
           "inputType": "string",
           "defaultValue": "10"
-        },
+```
+
+The difference between Short Range & Long Range dip detections is that they're controlled by difference forms of technical analyst. Short Range is done using "HISTOGRAM" and when inside the required distance from Unit Cost via it's Trigger Lock setting.
+
+Long Range detection isn't hardcoded and the user can choose if they want it done via our MACD, HISTOGRAM, or VIX systems. By default we do Long Range detection via MACD. 
+
+The next two settings control how often you trigger these order multiplications by comparing the live market vs historical averages. Once the market crosses the set multiplier this feature is activated.
+
+We do not recommend changing these values as they're both very good at finding different types of dips as configured by default. 
+
+```
         "MG_DIP_ARTILLERY_MODE": {
           "label": "Long Range System",
           "tooltip": "Sets algorithm used for Long Range Dip Detection: MACD, HISTOGRAM, or VIX.",
           "inputType": "string",
           "defaultValue": "MACD"
-        },
+
         "MG_DIP_ARTILLERY_MACD_TRIGGER_LOCK_MAX_ROE": {
           "label": "Long Range Distance",
           "tooltip": "Sets maximum distance required from Unit Cost for transition between Short Range to Long Range Dip Detection.",
           "inputType": "string",
           "defaultValue": "-2"
-        },
-        "MG_DIP_ARTILLERY_MACD_AVERAGE_DOWN_OFFSET": {
-          "label": "Dip Average Offset",
-          "tooltip": "Sets how many candles back in history to ignore before Dip average starts.",
-          "inputType": "string",
-          "defaultValue": "10"
-        },
-        "MG_DIP_ARTILLERY_MACD_AVERAGE_DOWN_LENGTH": {
-          "label": "Dip Average Period",
-          "tooltip": "Sets how many candles are used in the average calculation to determine Dips.",
-          "inputType": "string",
-          "defaultValue": "90"
-        },
+
         "MG_DIP_ARTILLERY_MACD_AVERAGE_DOWN_HISTOGRAM_MULTIPLIER": {
           "label": "Short Range Requirement",
           "tooltip": "Sets multiplier for determination of required distance from average for Short Range Dip Detection.",
           "inputType": "string",
           "defaultValue": "12"
-        },
+
         "MG_DIP_ARTILLERY_MACD_AVERAGE_DOWN_MACD_MULTIPLIER": {
           "label": "Long Range Requirement",
           "tooltip": "Sets multiplier for determination of required distance from average for Short Range Dip Detection.",
           "inputType": "string",
           "defaultValue": "18"
-        },
+
+```
+
+The following are the underlying settings we use for the dip & bull detection calculations. These generally do not need altered and I'd recommend users keep them at their default values.
+
+```
+        "MG_BULL_ARTILLERY_RSI_LENGTH": {
+          "label": "Bull Length",
+          "tooltip": "Represents RSI Length value",
+          "inputType": "string",
+          "defaultValue": "10"
+
+        "MG_BULL_ARTILLERY_RSI_SIGNAL_LENGTH": {
+          "label": "Bull Signal Length",
+          "tooltip": "Represents RSI Signal Length value",
+          "inputType": "string",
+          "defaultValue": "10"
+
+        "MG_BULL_ARTILLERY_RSI_UPPER_LIMIT": {
+          "label": "Bull Upper Limit",
+          "tooltip": "Represents RSI Upper Limit value",
+          "inputType": "string",
+          "defaultValue": "45"
+
+        "MG_BULL_ARTILLERY_RSI_SIGNAL_UPPER_LIMIT": {
+          "label": "Bull Signal Upper Limit",
+          "tooltip": "Represents RSI Signal Upper Limit value",
+          "inputType": "string",
+          "defaultValue": "20"
+
+        "MG_DIP_ARTILLERY_MACD_AVERAGE_DOWN_OFFSET": {
+          "label": "Dip Average Offset",
+          "tooltip": "Sets how many candles back in history to ignore before Dip average starts.",
+          "inputType": "string",
+          "defaultValue": "10"
+
+        "MG_DIP_ARTILLERY_MACD_AVERAGE_DOWN_LENGTH": {
+          "label": "Dip Average Period",
+          "tooltip": "Sets how many candles are used in the average calculation to determine Dips.",
+          "inputType": "string",
+          "defaultValue": "90"
+
         "MG_DIP_ARTILLERY_MACD_FAST_LENGTH": {
           "label": "Dip Fast Length",
           "tooltip": "Represents MACD Fast Length value",
           "inputType": "string",
           "defaultValue": "12"
-        },
+
         "MG_DIP_ARTILLERY_MACD_SLOW_LENGTH": {
           "label": "Dip Slow Length",
           "tooltip": "Represents MACD Slow Length value",
           "inputType": "string",
           "defaultValue": "26"
-        },
+
         "MG_DIP_ARTILLERY_MACD_SIGNAL_LENGTH": {
           "label": "Dip Signal Length",
           "tooltip": "Represents MACD Signal Length value",
           "inputType": "string",
           "defaultValue": "9"
-        },
+
         "MG_DIP_ARTILLERY_VIX_LOWEST_LENGTH": {
           "label": "Dip VIX Lowest Length",
           "tooltip": "Represents VIX Lowest Length value",
           "inputType": "string",
           "defaultValue": "100"
-
+```
 
 ***
 
