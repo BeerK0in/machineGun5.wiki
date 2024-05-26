@@ -1100,6 +1100,13 @@ The following are the underlying settings we use for the dip & bull detection ca
 
 ## Settings: Flood Management
 
+ This is a short term bull detector that looks for trending movement upwards in the market and temporarily disables exits. 
+
+ The first setting is a simple toggle that enables the feature. The next is how many candles backwards we compare against to run the calculation for trigger via meeting the last two settings requirements. 
+
+ Here we do another form of technical analysis and change our expectations depending on if the market is or isn't currently testing stabilization.
+
+ The first value representing distance while the markets are running and the second representing distance while testing for stabilization.
 
 ```
         "MG_FLOOD_PROTECTION": {
@@ -1131,6 +1138,14 @@ The following are the underlying settings we use for the dip & bull detection ca
 
 ## Settings: Waterfall Management
 
+ This is a drop detector that looks for instantaneous downward movement in the market and temporarily disables accumulation. 
+
+ The first setting is a simple toggle that enables the feature. The next is how many candles backwards we compare against to run the calculation for trigger via meeting the last two settings requirements. 
+
+ Here we do another form of technical analysis and change our expectations depending on if the market is or isn't currently in a state of recovery.
+
+ The first value representing distance while the markets are dropping and the second representing distance while they are attempting to recover.
+
 ```
         "MG_WATERFALL_PROTECTION": {
           "label": "Waterfall Protection",
@@ -1161,6 +1176,13 @@ The following are the underlying settings we use for the dip & bull detection ca
 
 ## Settings: River Management
 
+ This is a short term bear market detector that looks for slow downward trending markets and temporarily disables accumulation. 
+
+ The first setting is a simple toggle that enables the feature. The next is how many candles backwards we compare against to run the calculation.
+
+ The third is an offset that determines how many candles back from live the calculation uses as a starting point.
+
+ Finally ending with the trigger via meeting the last settings requirements.
 
 ```
         "MG_RIVER_BUY_PROTECTION": {
@@ -1191,6 +1213,14 @@ The following are the underlying settings we use for the dip & bull detection ca
 ***
 
 ## Settings: Climb Management
+
+ This is a short term bull market detector that looks for upward trending markets and temporarily multiplies the required Gain for exit.
+
+ The first setting is a simple toggle that enables the feature. The next is how many candles backwards we compare against to run the calculation.
+
+ The third is an offset that determines how many candles back from live the calculation uses as a starting point.
+
+ Finally ending with the trigger via meeting the last settings requirements.
 
 ```
         "MG_CLIMB_GAIN_MODIFIER": {
@@ -1229,6 +1259,15 @@ The following are the underlying settings we use for the dip & bull detection ca
 
 ## Settings: Freefall Management
 
+ This is a market crash detector that looks for quick, fast falling markets, and temporarily disables accumulation with an additional lockout time period. 
+
+ The first setting is a simple toggle that enables the feature. The next is how many candles backwards we compare against to run the calculation.
+
+ The third is an offset that determines how many candles back from live the calculation uses as a starting point. The fourth is the requirement trigger.
+
+ Ending with the last setting, which controls the lockout time. The live value needs to be below the required minimum percentage for activation before accumulation can resume.
+
+ Meaning once detected, accumulation cannot continue until a market recovery and stabilization has occurred. 
 
 ```
         "MG_FREEFALL_BUY_PROTECTION": {
