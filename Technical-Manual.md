@@ -1071,327 +1071,322 @@ The following are the underlying settings we use for the dip & bull detection ca
 
 ## Settings: Sniper Management
 
-      "description": "On the spot run detection & wick sniping engagement.",
-      "parameters": {
+ These settings let you control when to activate the Wick Sniper feature that attempts to exit positions during massive candle wick runs. This picks up where Flood Protection leaves off, transitioning from an exit protection into an exit detector. 
+
+ The first setting is a simple toggle that enables the feature. The next is how many candles backwards we compare against to run the calculation for trigger via meeting the last settings requirements. 
+
+```
         "MG_WICK_SNIPER": {
           "label": "Wick Sniper",
           "tooltip": "Detects extreme candle movement & enables exits.",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "MG_WICK_SNIPER_CANDLE_DISTANCE": {
           "label": "Wick Sniper Distance",
           "tooltip": "Sets how many candles back to measure against for Wick Sniper.",
           "inputType": "string",
           "defaultValue": "1"
-        },
+
         "MG_WICK_SNIPER_PERCENTAGE": {
           "label": "Snipe Sensitivity",
           "tooltip": "Percentage required as measured from \"Wick Sniper Distance\" for exit activation while markets are soaring.",
           "inputType": "string",
           "defaultValue": "1"
+```
+
 
 ***
 
 ## Settings: Flood Management
 
-      "description": "On the spot run detection & exit protection.",
-      "parameters": {
+
+```
         "MG_FLOOD_PROTECTION": {
           "label": "Flood Protection",
           "tooltip": "Detects runs & suspends exits until stabilization.",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "MG_FLOOD_CANDLE_DISTANCE": {
           "label": "Flood Distance",
           "tooltip": "Sets how many candles back to measure against for Flood Detection",
           "inputType": "string",
           "defaultValue": "1"
-        },
+
         "MG_FLOOD_PERCENTAGE_SMIIO_RISING": {
           "label": "Run Sensitivity",
           "tooltip": "Percentage required as measured from \"Flood Distance\" for protection activation while markets are stabilizing.",
           "inputType": "string",
           "defaultValue": "0.5"
-        },
+
         "MG_FLOOD_PERCENTAGE_SMIIO_FALLING": {
           "label": "Stabilization Sensitivity",
           "tooltip": "Percentage required as measured from \"Flood Distance\" for protection activation while markets are running.",
           "inputType": "string",
           "defaultValue": "1"
-
+```
 
 ***
 
 ## Settings: Waterfall Management
 
-      "description": "On the spot drop detection & accumulation protection.",
-      "parameters": {
+```
         "MG_WATERFALL_PROTECTION": {
           "label": "Waterfall Protection",
           "tooltip": "Detects drops & suspends accumulation until recovery.",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "MG_WATERFALL_CANDLE_DISTANCE": {
           "label": "Waterfall Distance",
           "tooltip": "Sets how many candles back to measure against for Waterfall Detection",
           "inputType": "string",
           "defaultValue": "1"
-        },
+
         "MG_WATERFALL_PERCENTAGE_SMIIO_FALLING": {
           "label": "Drop Sensitivity",
           "tooltip": "Percentage required as measured from \"Waterfall Distance\" for protection activation while markets are dropping.",
           "inputType": "string",
           "defaultValue": "0.1"
-        },
+
         "MG_WATERFALL_PERCENTAGE_SMIIO_RISING": {
           "label": "Recovery Sensitivity",
           "tooltip": "Percentage required as measured from \"Waterfall Distance\" for protection activation while markets are recovering.",
           "inputType": "string",
           "defaultValue": "1"
-
+```
 
 ***
 
 ## Settings: River Management
 
-      "description": "Short term bear market detection & accumulation protection.",
-      "parameters": {
+
+```
         "MG_RIVER_BUY_PROTECTION": {
           "label": "River Protection",
           "tooltip": "Detects short term bear markets & suspends accumulation until recovery.",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "MG_RIVER_BUY_PROTECTION_LENGTH": {
           "label": "River Average Period",
           "tooltip": "Sets how many candles are used in the average calculation to determine Rivers.",
           "inputType": "string",
           "defaultValue": "10"
-        },
+
         "MG_RIVER_BUY_PROTECTION_OFFSET": {
           "label": "River Average Offset",
           "tooltip": "Sets how many candles back in history to ignore before River average starts.",
           "inputType": "string",
           "defaultValue": "80"
-        },
+
         "MG_RIVER_BUY_PROTECTION_TRIGGER": {
           "label": "River Distance",
           "tooltip": "Percentage required as measured from average for protection activation in bear markets.",
           "inputType": "string",
           "defaultValue": "-1.5"
-
+```
 
 ***
 
 ## Settings: Climb Management
 
-      "description": "Short term bull market detection & gain multiplication.",
-      "parameters": {
+```
         "MG_CLIMB_GAIN_MODIFIER": {
           "label": "Climb Protection",
           "tooltip": "Detects short term bull markets & multiplies gain.",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "MG_CLIMB_GAIN_MODIFIER_LENGTH": {
           "label": "Climb Average Period",
           "tooltip": "Sets how many candles are used in the average calculation to determine Climbs.",
           "inputType": "string",
           "defaultValue": "10"
-        },
+
         "MG_CLIMB_GAIN_MODIFIER_OFFSET": {
           "label": "Climb Average Offset",
           "tooltip": "Sets how many candles back in history to ignore before Climb average starts.",
           "inputType": "string",
           "defaultValue": "80"
-        },
+
         "MG_CLIMB_GAIN_MODIFIER_TRIGGER": {
           "label": "Climb Distance",
           "tooltip": "Percentage required as measured from average for gain multiplication in bull markets.",
           "inputType": "string",
           "defaultValue": "1.5"
-        },
+
         "MG_CLIMB_GAIN_MODIFIER_MULTIPLIER": {
           "label": "Climb Multiplier",
           "tooltip": "Gain multiplier when Climb Protection is active.",
           "inputType": "string",
           "defaultValue": "2"
+```
+
 
 ***
 
 ## Settings: Freefall Management
 
-      "description": "Market crash detection & accumulation protection.",
-      "parameters": {
+
+```
         "MG_FREEFALL_BUY_PROTECTION": {
           "label": "Freefall Protection",
           "tooltip": "Detects market crashes & suspends accumulation until recovery.",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "MG_FREEFALL_BUY_PROTECTION_LENGTH": {
           "label": "Freefall Average Period",
           "tooltip": "Sets how many candles are used in the calculation to determine Freefalls.",
           "inputType": "string",
           "defaultValue": "60"
-        },
+
         "MG_FREEFALL_BUY_PROTECTION_OFFSET": {
           "label": "Freefall Average Offset",
           "tooltip": "Sets how many candles back in history to ignore before Freefall calculation starts.",
           "inputType": "string",
           "defaultValue": "1"
-        },
+
         "MG_FREEFALL_BUY_PROTECTION_TRIGGER": {
           "label": "Freefall Distance",
           "tooltip": "Percentage required as measured from average for consideration as a freefalling market.",
           "inputType": "string",
           "defaultValue": "-1.5"
-        },
+
         "MG_FREEFALL_BUY_PROTECTION_MIN_PERCENT": {
           "label": "Freefall Requirement",
           "tooltip": "Percentage required of \"Average Period\" time spent in Freefall before protection activation.",
           "inputType": "string",
           "defaultValue": "5"
-        }
+```
 
 
 ***
 
 ## Settings: Unit Cost Management
 
-      "description": "Interactions with unit cost on both sides of the market.",
-      "parameters": {
+
+```
         "MG_UNIT_COST_BUY_PROTECTION_MAX_ROE": {
           "label": "Unit Cost Buy Protection Distance",
           "tooltip": "Sets maximum distance from Unit Cost required before accumulation can be activated.",
           "inputType": "string",
           "defaultValue": "0"
-        },
+
         "MG_UNIT_COST_SELL_PROTECTION_MIN_ROE": {
           "label": "Unit Cost Sell Protection Distance",
           "tooltip": "Sets minimum distance from Unit Cost required before exits can be activated.",
           "inputType": "string",
           "defaultValue": "0"
-        },
+```
+
+```
         "MG_UNIT_COST_BUY_PROTECTION_MAX_CAPITAL_STAGE": {
           "label": "Unit Cost Max Buy Protection Stage",
           "tooltip": "Sets Maximum Capital Stage allowed for Unit Cost Buy Protection.",
           "inputType": "string",
           "defaultValue": "10"
-        },
+
         "MG_UNIT_COST_SELL_PROTECTION_MAX_CAPITAL_STAGE": {
           "label": "Unit Cost Max Sell Protection Stage",
           "tooltip": "Sets Maximum Capital Stage allowed for Unit Cost Sell Protection.",
           "inputType": "string",
           "defaultValue": "5"
-        },
+```
+
+```
         "MG_UNIT_COST_ANTILAG_LENGTH": {
           "label": "Unit Cost Antilag Period",
           "tooltip": "Sets how many candles are used in the Antilag calculation.",
           "inputType": "string",
           "defaultValue": "30"
-        },
+
         "MG_UNIT_COST_ANTILAG_OFFSET": {
           "label": "Unit Cost Antilag Offset",
           "tooltip": "Sets how many candles back in history to ignore before Antilag calculation starts.",
           "inputType": "string",
           "defaultValue": "1"
-        },
+
         "MG_UNIT_COST_ANTILAG_MIN_PERCENT": {
           "label": "Unit Cost Antilag Requirement",
           "tooltip": "Required amount of \"Antilag Period\" time spent above Unit Cost before neutralizing Unit Cost Buy Protection.",
           "inputType": "string",
           "defaultValue": "100"
-        }
+```
 
 
 ***
 
 ## Settings: Oscillator Management
 
-     "description": "Extended technical analyst & expansion of protection mechanisms.",
-      "parameters": {
+
+```
         "MG_SMIIO_BUY_PROTECTION": {
           "label": "SMIIO Buy Protection",
           "tooltip": "Disables accumulation until favorable via SMIIO Protection.",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "MG_SMIIO_SELL_PROTECTION": {
           "label": "SMIIO Sell Protection",
           "tooltip": "Disables exits until favorable via SMIIO Protection.",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "MG_SMIIO_PHASE_PROTECTION": {
           "label": "SMIIO Phase Protection",
           "tooltip": "Locks out top three Phases until inside a market recovery.",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "MG_SMIIO_BULL_PROTECTION": {
           "label": "SMIIO Bull Protection",
           "tooltip": "Disables Bull Artillery until inside a market recovery.",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "MG_SMIIO_DIP_PROTECTION": {
           "label": "SMIIO Dip Protection",
           "tooltip": "Disables Dip Artillery until inside a market recovery.",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "MG_SMIIO_WATERFALL_PROTECTION": {
           "label": "SMIIO Waterfall Unlock",
           "tooltip": "Disables Waterfall Protection during market recovery.",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "MG_SMIIO_FLOOD_PROTECTION": {
           "label": "SMIIO Flood Unlock",
           "tooltip": "Disables Flood Protection during market stabilization.",
           "inputType": "boolean",
           "defaultValue": true
-        },
+```
+
+```
         "MG_SMIIO_SIGNAL_BUY_PROTECTION_MIN_CAPITAL_STAGE": {
           "label": "SMIIO Signal Buy Protection Min Stage",
           "tooltip": "Sets minimum Capital Stage required for activation of SMIIO Signal Buy Protection.",
           "inputType": "string",
           "defaultValue": "1"
-        },
-        "MG_SMIIO_FAST_LENGTH": {
-          "label": "SMIIO Fast Length",
-          "tooltip": "SMI Ergodic Indicator & Oscillator Fast Length value.",
-          "inputType": "string",
-          "defaultValue": "5"
-        },
-        "MG_SMIIO_SLOW_LENGTH": {
-          "label": "SMIIO Slow Length",
-          "tooltip": "SMI Ergodic Indicator & Oscillator Slow Length value.",
-          "inputType": "string",
-          "defaultValue": "20"
-        },
-        "MG_SMIIO_SIGNAL_LENGTH": {
-          "label": "SMIIO Signal Length",
-          "tooltip": "SMI Ergodic Indicator & Oscillator Signal Length value.",
-          "inputType": "string",
-          "defaultValue": "5"
-        },
+
         "MG_KVO_BUY_PROTECTION_MIN_CAPITAL_STAGE": {
           "label": "KVO Buy Protection Min Stage",
           "tooltip": "Sets minimum Capital Stage required for activation of KVO Buy Protection.",
           "inputType": "string",
           "defaultValue": "1"
-        },
+
         "MG_KVO_SELL_PROTECTION_MIN_CAPITAL_STAGE": {
           "label": "KVO Sell Protection Min Stage",
           "tooltip": "Sets minimum Capital Stage required for activation of KVO Sell Protection.",
           "inputType": "string",
           "defaultValue": "1"
-        },
+```
+
+```
         "MG_KVO_ANTILAG_LENGTH": {
           "label": "KVO Antilag Length",
           "tooltip": "Sets how many candles are used in the Antilag calculation.",
@@ -1410,315 +1405,336 @@ The following are the underlying settings we use for the dip & bull detection ca
           "inputType": "string",
           "defaultValue": "100"
         },
+```
+
+```
+        "MG_SMIIO_FAST_LENGTH": {
+          "label": "SMIIO Fast Length",
+          "tooltip": "SMI Ergodic Indicator & Oscillator Fast Length value.",
+          "inputType": "string",
+          "defaultValue": "5"
+
+        "MG_SMIIO_SLOW_LENGTH": {
+          "label": "SMIIO Slow Length",
+          "tooltip": "SMI Ergodic Indicator & Oscillator Slow Length value.",
+          "inputType": "string",
+          "defaultValue": "20"
+
+        "MG_SMIIO_SIGNAL_LENGTH": {
+          "label": "SMIIO Signal Length",
+          "tooltip": "SMI Ergodic Indicator & Oscillator Signal Length value.",
+          "inputType": "string",
+          "defaultValue": "5"
+
         "MG_KVO_FAST_LENGTH": {
           "label": "KVO Fast Length",
           "tooltip": "Klinger Oscillator Fast Length value.",
           "inputType": "string",
           "defaultValue": "34"
-        },
+
         "MG_KVO_SLOW_LENGTH": {
           "label": "KVO Slow Length",
           "tooltip": "Klinger Oscillator Slow Length value.",
           "inputType": "string",
           "defaultValue": "55"
-        },
+
         "MG_KVO_SIGNAL_LENGTH": {
           "label": "KVO Signal Length",
           "tooltip": "Klinger Oscillator Signal Length value.",
           "inputType": "string",
           "defaultValue": "39"
-        },
+
         "MG_CMO_LENGTH": {
           "label": "CMO Length",
           "tooltip": "Chande Momentum Oscillator Length value.",
           "inputType": "string",
           "defaultValue": "9"
-        }
+```
 
 
 ***
 
 ## Settings: MVTS Management
 
-      "description": "Override the MVTS.",
-      "parameters": {
+
+```
         "MG_MANUAL_MVTS": {
           "label": "Manual Min Vol To Sell",
           "tooltip": "In case machineGun is not trading as expected, or you got the hint to change 'MG_MANUAL_MVTS', you can manually set it here. This value will override the MIN_VOLUME_TOS_ELL.\n\nTo disable Manual MVTS, set this field to 0.",
           "inputType": "string",
           "defaultValue": "0"
-        }
-      }
+```
 
 ***
 
+
 ## Settings: Automated Internals
 
-     "description": "Internal settings automatically managed.",
-      "parameters": {
+
+```
         "FOREVER_BAGS": {
           "label": "Forever Bags",
           "tooltip": "Hunt Moons!",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "BUY_ENABLED": {
           "label": "Buy Enabled",
           "tooltip": "Accumulate!",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "SELL_ENABLED": {
           "label": "Sell Enabled",
           "tooltip": "Exits Activated!",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "TREND_BASIC": {
           "label": "Trend Basic",
           "tooltip": "Trend Basic",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "TREND_PLUS": {
           "label": "Trend Plus",
           "tooltip": "Trend Plus",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "USE_PSR": {
           "label": "Use PSR",
           "tooltip": "Use PSR",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "AUTO_STEP_SIZE": {
           "label": "Auto Step Size",
           "tooltip": "Auto Step Size",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "AUTO_TREND_ORDERS": {
           "label": "Auto Trend Orders",
           "tooltip": "Auto Trend Orders",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "CUSTOM_TRADING_RANGE_MODE": {
           "label": "Custom Trading Range Mode",
           "tooltip": "Custom Trading Range Mode",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "DYNAMIC_EXIT_LOGIC": {
           "label": "Dynamic Exit Logic",
           "tooltip": "Dynamic Exit Logic",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "DYNAMIC_SL": {
           "label": "Dynamic Step Limits",
           "tooltip": "Dynamic Step Limits",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "ENFORCE_STEP": {
           "label": "Enforce Step Size",
           "tooltip": "Enforce Step Size",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "PARTIAL_SELL_CAP": {
           "label": "Partial Sell Cap",
           "tooltip": "Partial Sell Cap",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "PCT_SELL_TRAILING_RANGE": {
           "label": "Percent Sell Trailing Range",
           "tooltip": "Percent Sell Trailing Range",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "PCT_STEP_SIZE": {
           "label": "Percent Step Size",
           "tooltip": "Percent Step Size",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "PCT_TRAILING_RANGE": {
           "label": "Percent Trailing Range",
           "tooltip": "Percent Trailing Range",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "PULLBACK_MODE": {
           "label": "Pullback Mode",
           "tooltip": "Pullback Mode",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "TA_MODE": {
           "label": "TA Mode",
           "tooltip": "TA Mode",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "TREND_ORDERS": {
           "label": "Trend Orders",
           "tooltip": "Trend Orders",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "TREND_SYNC": {
           "label": "Trend Sync",
           "tooltip": "Trend Sync",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "TREND_TRAILING": {
           "label": "Trend Trailing",
           "tooltip": "Trend Trailing",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "unit_cost": {
           "label": "Unit Cost",
           "tooltip": "Unit Cost",
           "inputType": "boolean",
           "defaultValue": true
-        },
+
         "USE_TLR": {
           "label": "Use TRL",
           "tooltip": "Use TRL",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "VOLATILITY_MODE": {
           "label": "Volatility Mode",
           "tooltip": "Volatility Mode",
           "inputType": "boolean",
           "defaultValue": false
-        },
+
         "PARTIAL_SELL_RATIO": {
           "label": "Partial Sell Ratio",
           "tooltip": "Partial Sell Ratio",
           "inputType": "string",
           "defaultValue": "0"
-        },
+
         "TREND_TRAILING_BEARISH_MULTIPLIER": {
           "label": "Trend Trailing Bearish Multiplier",
           "tooltip": "Trend Trailing Bearish Multiplier",
           "inputType": "string",
           "defaultValue": "10"
-        },
+
         "TREND_TRAILING_MULTIPLIER": {
           "label": "Trend Trailing Multiplier",
           "tooltip": "Trend Trailing Multiplier",
           "inputType": "string",
           "defaultValue": "10"
-        },
+
         "TRAILING_MULTIPLIER": {
           "label": "Trailing Multiplier",
           "tooltip": "Trailing Multiplier",
           "inputType": "string",
           "defaultValue": "10"
-        },
+
         "SELL_STEP_MULTIPLIER": {
           "label": "Sell Step Multiplier",
           "tooltip": "Sell Step Multiplier",
           "inputType": "string",
           "defaultValue": "2"
-        },
+
         "STEP_SIZE": {
           "label": "Step Size",
           "tooltip": "Step Size",
           "inputType": "string",
           "defaultValue": "0.000001"
-        },
+
         "MIN_STEP_PCT": {
           "label": "Minimum Step Percent",
           "tooltip": "Minimum Step Percent",
           "inputType": "string",
           "defaultValue": "0"
-        },
+
         "CUSTOM_TRAILING_RANGE": {
           "label": "Custom Trailing Range",
           "tooltip": "Custom Trailing Range",
           "inputType": "string",
           "defaultValue": "0.01"
-        },
+
         "CUSTOM_SELL_TRAILING_RANGE": {
           "label": "Custom Sell Trailing Range",
           "tooltip": "Custom Sell Trailing Range",
           "inputType": "string",
           "defaultValue": "0.01"
-        },
+
         "MIN_VOLUME_TO_BUY": {
           "label": "Min Vol To Buy",
           "tooltip": "Minimum Volume To Buy",
           "inputType": "string",
           "defaultValue": "0.000001"
-        },
+
         "MIN_VOLUME_TO_SELL": {
           "label": "Min Vol To Sell",
           "tooltip": "Minimum Volume To Sell",
           "inputType": "string",
           "defaultValue": "0.000001"
-        },
+
         "PERIOD": {
           "label": "Period",
           "tooltip": "Period",
           "inputType": "string",
           "defaultValue": "1"
-        },
+
         "GAIN": {
           "label": "Gain",
           "tooltip": "Gain",
           "inputType": "string",
           "defaultValue": "0.01"
-        },
+
         "GAIN_PARTIAL": {
           "label": "Gain Partial",
           "tooltip": "",
           "inputType": "string",
           "defaultValue": "0.01"
-        },
+
         "TRADING_LIMIT": {
           "label": "Trading Limit",
           "tooltip": "Trading Limit",
           "inputType": "string",
           "defaultValue": "0"
-        },
+
         "SMAPERIOD": {
           "label": "SMA Period",
           "tooltip": "Used to calculate support & resistance.",
           "inputType": "string",
           "defaultValue": "30"
-        },
+
         "ATR_PERIOD": {
           "label": "ATR Period",
           "tooltip": "Used to calculate autoStep sizes.",
           "inputType": "string",
           "defaultValue": "1"
-        },
+
         "MAX_BUY_COUNT": {
           "label": "Max Buy Count",
           "tooltip": "Max Buy Count",
           "inputType": "string",
           "defaultValue": "9999999"
-        },
+
         "MAX_INVESTMENT": {
           "label": "Max Investment",
           "tooltip": "Max Investment",
           "inputType": "string",
           "defaultValue": "0"
-        },
+
         "__TIME__": {
           "label": "Last AC Execution",
           "tooltip": "Timestamp when mG5 has bin executed the last time.\n\nThis is just an information and will be overwritten whenever mG5 is running.",
           "inputType": "string"
-        }
+```
 
 
 ***
