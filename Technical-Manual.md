@@ -1538,7 +1538,9 @@ The rest of the settings impact how each technical indicator is calculated and d
 
  You should not need to ever change this value unless you're experiencing a detection issue with the automatic system.
 
- Remember, MVTS = 1 Step / Buy Count when it comes to calculating your Risk Reward Scenario! Please read the [Understanding Risk Reward Scenarios](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-risk-reward-scenarios) & [Understanding Minimum Volume to Sell](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-minimum-volume-to-sell) sections of the manual before changing this.
+ Remember, MVTS = 1 Step / Buy Count when it comes to calculating your Risk Reward Scenario!
+
+ Please read the [Understanding Risk Reward Scenarios](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-risk-reward-scenarios) & [Understanding Minimum Volume to Sell](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-minimum-volume-to-sell) sections of the manual before changing this.
 
 ```
         "MG_MANUAL_MVTS": {
@@ -1553,7 +1555,13 @@ The rest of the settings impact how each technical indicator is calculated and d
 
 ## Settings: Automated Internals
 
+ All of these settings are internally managed by machineGun. Even if you were to change them, they will automatically be changed back.
 
+ You should not ever need to modify these settings. Extreme behavioral changes can result from even small modifications.
+
+ If you still wish to change these, then go up to the top of the settings menu. Inside [Automatic Management](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#settings-automatic-management) there is a toggleable switch called "Auto Setup", which is enabled by default. 
+
+ You'll need to disable this first, so it doesn't control and reset your modifications. Once it's been turned off, you're free to make changes to settings inside the Automated Internals section. Please use caution. 
 
 ```
         "FOREVER_BAGS": {
@@ -1819,6 +1827,5 @@ The rest of the settings impact how each technical indicator is calculated and d
           "tooltip": "Timestamp when mG5 has bin executed the last time.\n\nThis is just an information and will be overwritten whenever mG5 is running.",
           "inputType": "string"
 ```
-
 
 ***
