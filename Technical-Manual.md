@@ -585,7 +585,27 @@ Meaning the final SELL_ENABLED Logic Chain comes out to be:
 
 ## Understanding Technical Analysis Time Frames
 
+Every exchange returns a different amount of candles when you request data from them. Some will give you access to weeks of history, some days, some only hours. This means that when we perform any technical analysis, we have to work within the time frames allowed by the exchange.
 
+Almost every mainstream exchange offers atleast the last 100 candles of data to their customers. So the time we have to study the markets becomes 100 candles. This way the strategy works the same for everybody no matter where they're trading.
+
+Now the underlying stepGridHybrid system we build on top of does it's own technical analysis by looking at these candles across the: 15 minute, 1 hour, and 4 hour periods.
+
+machineGun itself does all it's own technical analysis utilizing the 5 minute period. Though extrapolates multiple protections across various time frames ranging from 5 minutes all the way to 8 hours.
+
+This is because 100 candles x 5 minutes = 500 minutes of historical data = 8.33 hours to examine.
+
+Here are some of our protections and features, with what time frames they use:
+
+```
+8 Hour: [Support & Resistance], [Risk Tuning], [Dip Artillery], [Bull Artillery], [Synthetic VIX], [River], & [Climb]
+
+1 Hour: [Freefall], [UnitCost Antilag], & [KVO Antilag]
+
+5 Minute: [Waterfall], [Flood], [Freefall], [Phase CMO], [Phase SMIE], [SMIIO Buy], [SMIIO Sell], [SIGNAL], [KVO Buy], [KVO Sell], [Wick Sniper], [Bull SMIE], [SR Dip SMIE], & [LR Dip SMIE]
+```
+
+Here you can see our ability to reflect upon longer time frames greatly enhances many of our features.
 
 
 ***
