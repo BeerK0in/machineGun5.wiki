@@ -1245,19 +1245,17 @@ The following are the underlying settings we use for the dip & bull detection ca
 
  The first setting is a simple toggle that enables the feature. The next is how many candles backwards we compare against to run the calculation.
 
- The third is an offset that determines how many candles back from live the calculation uses as a starting point.
-
- Finally ending with the trigger via meeting the last settings requirements.
+ The third is an offset that determines how many candles back from live the calculation uses as a starting point. Finally ending with the trigger via meeting the last settings requirements.
 
  We do this so that if the markets are trending upwards, we can ask for a bit more from the situation.
 
  When Climb is Active, each Mode's required Gain changes:
 
 ```
-Moon    = 0.75%
-DCA     = 0.75%
-Flipper = 0.375%
-Close   = 1.125%
+Moon    0.50 = 0.75%
+DCA     0.50 = 0.75%
+Flipper 0.25 = 0.375%
+Close   0.75 = 1.125%
 ```
 
  It's important not to ask to much during a Climb or it'll become overly restrictive and hinder profits by limiting your agility of exits.
