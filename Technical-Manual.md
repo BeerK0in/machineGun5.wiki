@@ -1249,7 +1249,7 @@ The following are the underlying settings we use for the dip & bull detection ca
 
  We do this so that if the markets are trending upwards, we can ask for a bit more from the situation.
 
- When Climb is Active, each Mode's required Gain increases by 1.5%:
+ When Climb is Active, each Mode's required Gain increases by x 1.5:
 
 ```
 Moon    0.50 + Climb = 0.75%
