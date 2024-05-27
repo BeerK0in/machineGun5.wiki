@@ -582,6 +582,14 @@ Meaning the final SELL_ENABLED Logic Chain comes out to be:
 ***
 
 
+## Understanding Technical Analysis Time Frames
+
+
+
+
+***
+
+
 ## Understanding Minimum Volume to Sell
 
  This is a complex topic so I hope this section helps more people understand why some pairs are expensive to trade while others are literally just above the exchanges minimums. Let's use KuCoin as an example.
