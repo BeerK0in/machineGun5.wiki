@@ -74,7 +74,7 @@ Next is a quick breakdown of the basics, letting you know if the bot is currentl
 
 Buying | Selling | Artillery (active bull or dip)
 
-Most the time these will read a "Red X" meaning No. That's okay, the bot is constantly doing analyst, it's not always buying or selling if conditions aren't perfect. Though when that happens, you'll see a "Green Checkmark" meaning Yes! And that means it's in the process of actively trying to trade.
+Most the time these will read a "Red X" meaning No. That's okay, the bot is constantly doing analysis, it's not always buying or selling if conditions aren't perfect. Though when that happens, you'll see a "Green Checkmark" meaning Yes! And that means it's in the process of actively trying to trade.
 
 Then every once in a while, you'll see that checkmark light up for Artillery meaning it's detecting a Dip or a Bull run situation. In either case you'll see your Trading Limit (to the left) change accordingly depending on which out of three scenarios its detected.
 
@@ -102,11 +102,11 @@ Then if it's currently detecting a Bull or Dip Artillery. Lastly, Climb detectio
 
 Next, in white text, you'll see "Financials" and this is where you can find direct information as to how your investment has been performing. Current profits, volume generated, trading days, then numbers of orders both in total and split into buy / sell differences.
 
-Below this, once again in white, you'll see "Core Overrides" which is the very heart of machineGun. This is telling you exactly what mG is doing, live, at all times.
+Below this, once again in white, you'll see "Core Overrides" which is the very heart of machineGun. This is telling you exactly what machineGun is doing, live, at all times.
 
 You can see "BUY_ENABLED", "SELL_ENABLED", & "FOREVER_BAGS". They'll have either a "Red X" meaning no, or a "Green Checkmark" meaning yes. 
 
-It is okay that all of them are disabled at once, this is common. This just means out of all the analysis its doing, conditions are not favorable for buying or selling, and is in a holding is best situating.
+It is okay that all of them are disabled at once, this is common. This just means out of all the analysis its doing, conditions are not favorable for buying or selling, and is in a holding is best situation.
 
 You can also see when it's transitioning between Modes as Forever Bags will sometimes be on and sometimes be off, depending on what type of exits it's trying to make.
 
@@ -116,9 +116,9 @@ These include the: KVO, SMIIO Signal, SMIIO/SMIEO, Waterfall, Flood, River, Free
 
 If you see a "Green Light", then the live markets are currently passing this form of technical analysis. 
 
-If you see an "Orange Light", then Antilag, another form of protection that double checks other protections is active and overriding the original results. It works the same as a Green Light as to turning BUY_ENABLED true.
+If you see an "Orange Light", then Antilag, another form of protection that double checks other protections is active and overriding the original results. It works the same as a Green Light.
 
-If you see a "Red Crossed Out Circle", then the markets are not passing this analysis, and BUY_ENABLED will stay false.
+If you see a "Red Crossed Out Circle", then the markets are not passing analysis, and BUY_ENABLED will stay false.
 
 To make this drop dead simple, you can look at this section of the UI, and if it's all lights you're good to go and the bot is now actively looking to purchase.
 
@@ -732,11 +732,11 @@ MVTS is extremely important to how machineGun v5 works as we base so much of our
 
 ## Settings: General Management
 
- These are the settings one occasionally needs for pair management. The first "STOP_AFTER_SELL", is a togglable option that will halt trading of the pair once it's returned it's entire hand back at profit. This does not mean it will stop buying and selling.
+ These are the settings one occasionally needs for pair management. The first "STOP_AFTER_SELL", is a togglable option that will halt trading of the pair once it's returned it's entire hand back at profit. This does not mean it will immediately stop buying and selling.
 
- The second, "IGNORE_TRADES_BEFORE", is a timestamp in milliseconds, that represents the cutoff point for Gunbot going back and adding trade history. This is the information you see in your dashboard screen and directly impacts your PNL calculations. 
+ The second, "IGNORE_TRADES_BEFORE", is a timestamp in milliseconds, that represents the cutoff point for Gunbot going back and adding trade history. This reflects the information you see in your dashboard screen and directly impacts your PNL calculations. 
 
- If you've traded a pair before and are returning to the market, then use www.currentmillis.com to generate the proper timestamp. Make sure it's right before you start trading with machineGun so you can see all the correct information across the user interface.
+ If you've traded a pair before and are returning to the market, then use www.currentmillis.com to generate the proper timestamp. Make sure it's right before you start trading with machineGun so you can see all the correct information across the user interface while trading.
 
  Lastly is "KEEP_QUOTE", which is used incase you have previous holdings of a coin that you don't want machineGun to be able to touch. Example, if you put in 4, machineGun will always leave 4 quote in your account. This can be used in conjunction with "IGNORE_TRADES_BEFORE" to run machineGun on top of markets you have both previous history in and current holdings. 
 
@@ -768,7 +768,7 @@ MVTS is extremely important to how machineGun v5 works as we base so much of our
 
  After the automatic setup were we place you in the lowest possible Risk Reward Scenario your combination of; Investment Level, Exchange, & Pair MVTS can afford, we have two ways for the user to further control their Risk Reward Scenario. 
 
- First "MG_RISK_SCENARIO_AGGRESSION_PERCENTAGE", a 100% value representing normal machineGun aggression and behavior. This can be increased to any number over 100% and machineGun will respond accordingly. Meaning if you set it at 200%, machineGun will be twice as risky.
+ First "MG_RISK_SCENARIO_AGGRESSION_PERCENTAGE", by default a value of 100% representing normal machineGun aggression and behavior. This can be increased to any number over 100% and machineGun will respond accordingly. Meaning if you set it at 200%, machineGun will be twice as risky.
 
  Your current Risk Reward Scenario as automatically assigned will be divided in half. This means if you had a default setting of 4500 steps, you would now have a setting of 2250. This moved you from the Conservative 1 Risk Reward Scenario to the Recommended Scenario. 
 
@@ -796,7 +796,9 @@ MVTS is extremely important to how machineGun v5 works as we base so much of our
 ## Settings: Mode Management
 
 
- These settings allow customization across the Operational Modes: including transition timings & the ability to turn them on and off. Here with the first two settings we see what the minimum required Capital Stage is for both DCA and Flipper Mode. If you set them at 1 they will turn on right away when a pair first starts and if you set them at 11 they will never turn on and be disabled.
+ These settings allow customization across the Operational Modes, including transition timings & the ability to turn them on and off.
+
+ Here with the first two settings we see what the minimum required Capital Stage is for both DCA and Flipper Mode. If you set them at 1 they will turn on right away when a pair first starts and if you set them at 11 they will never turn on and be disabled.
 
 ```
         "MG_DCA_MODE_MIN_CAPITAL_STAGE": {
@@ -836,7 +838,7 @@ This would change the exit logic from Unit Cost to Break Even Target. The differ
           "defaultValue": true
 ```
 
- Next, pretty simple settings here, these control each individual modes Gain requirements before an exit can be made.
+ Next, pretty simple settings here, these control each individual Mode's Gain requirements before an exit can be made.
 
 ```
         "MG_GAIN_MOON_MODE": {
@@ -868,8 +870,7 @@ This would change the exit logic from Unit Cost to Break Even Target. The differ
 
  You can see this has it's own line on the charts via our custom UI. If it's above this line, then we're not valuing it as a particularly good deal, because on average, it's not. It doesn't mean we're not interested in continuing the purchase, it just changes how much we're looking to invest.
 
- On the other side of this, if it's below the line, well then that's historically a pretty good deal. Now the same as before, we adjust how much we're willing to spend. These amounts change depending on which mode of operation you're currently in. The values represent multipliers. 
-
+ On the other side of this, if it's below the line, well then that's historically a pretty good deal. Now the same as before, we adjust how much we're willing to spend. These amounts change depending on which Mode of operation you're currently in. The values represent multipliers. 
 
 ```
         "MG_RISK_TUNING_MOON_ABOVE_AVERAGE_MULTIPLIER": {
@@ -967,9 +968,9 @@ Next we have the order multipliers: first for when Bulls are detected, default o
           "defaultValue": "10"
 ```
 
-The difference between Short Range & Long Range dip detections is that they're controlled by difference forms of technical analyst. Short Range is done using "HISTOGRAM" and when inside the required distance from Unit Cost via it's Trigger Lock setting.
+The difference between Short Range & Long Range dip detections is that they're controlled by difference forms of technical analyst. Short Range is done using Moving Average Convergence/Divergence (MACD)'s "HISTOGRAM" data and when inside the required distance from Unit Cost via it's Trigger Lock setting. This is very good at detecting smaller dips across shorter time frames.
 
-Long Range detection isn't hardcoded and the user can choose if they want it done via our MACD, HISTOGRAM, or VIX systems. By default we do Long Range detection via MACD. 
+Long Range detection isn't hardcoded and the user can choose if they want it done via our MACD, HISTOGRAM, or VIX systems. By default we do Long Range detection via Moving Average Convergence/Divergence (MACD). This one is very good at finding dips across long term market trends. These generally represent the lowest point the market is going to be at for it's current cycle so we also spend more on these.
 
 The next two settings control how often you trigger these order multiplications by comparing the live market vs historical averages. Once the market crosses the set multiplier this feature is activated.
 
@@ -1071,7 +1072,7 @@ The following are the underlying settings we use for the dip & bull detection ca
 
 ## Settings: Sniper Management
 
- These settings let you control when to activate the Wick Sniper feature that attempts to exit positions during massive candle wick runs. This picks up where Flood Protection leaves off, transitioning from an exit protection into an exit detector. 
+ These settings let you control when to activate the Wick Sniper feature that attempts to exit positions during massive runs in short time frames. This picks up where Flood Protection leaves off, transitioning from an exit protection into an exit detector. 
 
  The first setting is a simple toggle that enables the feature. The next is how many candles backwards we compare against to run the calculation for trigger via meeting the last settings requirements. 
 
@@ -1222,6 +1223,21 @@ The following are the underlying settings we use for the dip & bull detection ca
 
  Finally ending with the trigger via meeting the last settings requirements.
 
+ We do this so that if the markets are trending upwards, we can ask for a bit more from the situation.
+
+ When Climb is Active, each Mode's required Gain changes:
+
+```
+Moon    = 0.75%
+DCA     = 0.75%
+Flipper = 0.375%
+Close   = 1.125%
+```
+
+ It's important not to ask to much during a Climb or it'll become overly restrictive and hinder profits by limiting your agility of exits.
+
+ The default setting of 1.5x is a good balance between returning extra profits but not limiting exits.
+
 ```
         "MG_CLIMB_GAIN_MODIFIER": {
           "label": "Climb Protection",
@@ -1267,7 +1283,11 @@ The following are the underlying settings we use for the dip & bull detection ca
 
  Ending with the last setting, which controls the lockout time. The live value needs to be below the required minimum percentage for activation before accumulation can resume.
 
- Meaning once detected, accumulation cannot continue until a market recovery and stabilization has occurred. 
+ Meaning once detected, accumulation cannot continue until a market recovery and stabilization has occurred.
+
+ One thing about all of our Protections is that if you dial them in to much, then machineGun doesn't have any room to breath and will miss plays because it's getting to heavily restricted. 
+
+ The default settings are a good balance of allowing room for really good dip hits and normal market riding while still staying safe when trouble is detected. Let these work and study their results before modifying them. 
 
 ```
         "MG_FREEFALL_BUY_PROTECTION": {
@@ -1308,9 +1328,7 @@ The following are the underlying settings we use for the dip & bull detection ca
 
  These settings control the bots behavior on both sides of your investment's Unit Cost. Because of the seriousness of these settings we don't recommend the end user change them. 
 
- The first two represent how far above or below Unit Cost the live market needs to be before protections are enabled.
-
- A setting of 0 means they're enabled as soon as you cross over Unit Cost in either direction. 
+ The first two represent how far above or below Unit Cost the live market needs to be before protections are enabled. A setting of 0 means they're enabled as soon as you cross over Unit Cost in either direction. 
 
 ```
         "MG_UNIT_COST_BUY_PROTECTION_MAX_ROE": {
@@ -1326,11 +1344,11 @@ The following are the underlying settings we use for the dip & bull detection ca
           "defaultValue": "0"
 ```
 
- Next we have the maximum capital stage these protections can be active. We always want Unit Cost Buy Protection enabled, so its maximum is our last stage, number 10.
+ Next we have the maximum Capital Stage these protections can be active. We always want Unit Cost Buy Protection enabled, so its maximum is our last stage, number 10.
 
  Though we only want Unit Cost Sell Protection to be active up until we turn on Flipper Mode, as it needs the ability to make exits below the overall investments Unit Cost line.
 
- This means that once inside Flipper Mode, it is possible to exit enough of your position to reposition yourself back into DCA Mode where Unit Cost will be respected again. This is normal.
+ This means that once inside Flipper Mode, it is possible to exit enough of your position to change back into DCA Mode where Unit Cost will be respected again. This is normal.
 
 ```
         "MG_UNIT_COST_BUY_PROTECTION_MAX_CAPITAL_STAGE": {
@@ -1348,9 +1366,9 @@ The following are the underlying settings we use for the dip & bull detection ca
 
  Now here's a very interesting feature called AntiLag. What we're doing here is checking to make sure our previous Unit Cost Buy Protection was on point and meaningful. 
 
- So we draw an average out for the time period we've spent with Unit Cost Buy Protection active. If after an hour we're still locking buys out, this probably means the markets have stabilized above Unit Cost, but below our exit points. 
+ So we draw an average out for the time period we've spent with Unit Cost Buy Protection active. If after that time period we're still locking buys out, this probably means the markets have stabilized above Unit Cost, but below our exit points. 
 
- Thanks to this, we're actually hindering trading instead of helping it, so we reverse our previous technical analysis and give it the green light instead.
+ Thanks to this, we're actually hindering trading instead of helping it, so we reverse our previous technical analysis and give it the green light instead. This means we can start accumulating ABOVE our overall Unit Cost. This is not done in error and helps us keep profits coming in during these moments were you'd normally be stuck between exiting and accumulating. 
 
  The first setting is how many candles backwards we compare against to run the calculation. The second is an offset that determines how many candles back from live the calculation uses as a starting point. Finally the last setting controls how long via percentage of your previous Length setting you need to be over Unit Cost before activating Antilag. Default is 100%.
 
@@ -1379,11 +1397,13 @@ The following are the underlying settings we use for the dip & bull detection ca
 
 ## Settings: Oscillator Management
 
-This is the real heart of the operation and controls many key decisions the bot is making. The first seven settings are all toggleable switches for turning off and on protection mechanisms.
+This is the real heart of the operation and controls many key decisions the bot is making. The first seven settings are all toggleable switches for turning off and on protection mechanisms. We do not recommend you disable any of these.
 
-We do not recommend you disable any of these. Though you might notice, two of them are disabled by default. These are the Bull and Dip detection systems SMIIO Market Recovery protections. If you enable these, Bull and Dip multiplied orders will not be able to fire unless the markets are currently inside a recovery.
+Though you might notice, two of them are disabled by default. These are the Bull and Dip detection systems SMIIO Market Recovery protections. If you enable these, Bull and Dip multiplied orders will not be able to fire unless the markets are currently inside a recovery.
 
-This can be great for riding down the markets and spending the most money at the very bottom of the drop. Though we found in our testing it was largely to restrictive and hindered profits. We don't need the markets to be inside a recovery to buy the dip properly, nor do we care if we're detecting a bullrun. That's why these are disabled by default.
+This can be great for riding down the markets and spending the most money at the very bottom of the drop.
+
+Though we found in our testing it was largely too restrictive and hindered profits. We don't need the markets to be inside a recovery to buy the dip properly, nor do we care what state the market is in if we're currently detecting a Bull run. That's why these are disabled by default.
 
 ```
         "MG_SMIIO_BUY_PROTECTION": {
@@ -1453,11 +1473,11 @@ Here you can control the minimum required Capital Stage for various protections 
 
  Now here we use the same AntiLag feature from above, but instead of monitoring Unit Cost, we're monitoring the KVO Buy Protection system.
 
- We draw an average out for the time period we've spent with KVO Buy Protection active. Then if after an hour we're still locking buys out, this probably means that the money flow has started to very slowly trinkle on the positive side of the market, instead of actively fluctuating.
+ We draw an average out for the time period we've spent with KVO Buy Protection active. Then if after that length of time we're still locking buys out, this probably means that the money flow has started to very slowly trickle on the positive side of the market, instead of actively fluctuating.
 
  Thanks to this, we're once again hindering trading instead of helping it. So we reverse our previous technical analysis and give it the green light instead.
 
- This is a very interesting indicator because if you're trading the same exact pair but on two different exchanges you can see one's money flow get locked up for hours while the other exchanges is completely normal. Which is why we run an Antilag check on it.
+ This is a very interesting indicator because if you're trading the same exact pair but on two different exchanges you can see one's money flow get locked up for hours while the other exchange is completely normal. Which is why we run an Antilag check on it.
 
  The first setting is how many candles backwards we compare against to run the calculation. The second is an offset that determines how many candles back from live the calculation uses as a starting point. Finally the last setting controls how long via percentage of your previous Length setting you need to be over Unit Cost before activating Antilag. Default is 100%.
 
@@ -1482,7 +1502,7 @@ Here you can control the minimum required Capital Stage for various protections 
         },
 ```
 
-The rest of the settings impact how each technical indicator is calculated and do not require any modification.
+The rest of the settings impact how each technical indicator is calculated and do not require any modification. It is highly advised not to change these.
 
 
 ```
