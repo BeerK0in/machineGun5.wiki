@@ -827,7 +827,7 @@ This would change the exit logic from Unit Cost to Break Even Target. The differ
           "label": "Close Min Distance",
           "tooltip": "Sets minimum distance required from Unit Cost for Close ModeOverride to be possible.\n\nKeep in mind, both Close Min Stage & Close Min Distance must be satisfied.",
           "inputType": "string",
-          "defaultValue": "-1"
+          "defaultValue": "-0.5"
 
         "MG_CLOSE_MODE_OVERRIDE_BASED_ON_UNIT_COST": {
           "label": "Close Mode Based on Unit Cost",
@@ -861,7 +861,7 @@ This would change the exit logic from Unit Cost to Break Even Target. The differ
           "label": "Close Gain",
           "tooltip": "Sets Gain during Close ModeOverride",
           "inputType": "string",
-          "defaultValue": "1"
+          "defaultValue": "0.75"
 ```
 
  The following settings control the Risk Tuning system, not just in itself but it's individual ABOVE / BELOW settings for each Mode. You can think of this system as a good deal bad deal indicator. What we do here is draw an average of the closing prices then compare the current price to it.
@@ -894,7 +894,7 @@ This would change the exit logic from Unit Cost to Break Even Target. The differ
           "label": "DCA Below Average",
           "tooltip": "Sets multiplier for orders below Risk Average in DCA Mode.",
           "inputType": "string",
-          "defaultValue": "2"
+          "defaultValue": "1.5"
 
         "MG_RISK_TUNING_FLIPPER_ABOVE_AVERAGE_MULTIPLIER": {
           "label": "Flipper Above Average",
@@ -918,7 +918,7 @@ This would change the exit logic from Unit Cost to Break Even Target. The differ
           "label": "Risk Average Period",
           "tooltip": "Sets how many candles are used in the average calculation to determine Risk.",
           "inputType": "string",
-          "defaultValue": "90"
+          "defaultValue": "96"
 ```
 
 
@@ -1033,13 +1033,13 @@ The following are the underlying settings we use for the dip & bull detection ca
           "label": "Dip Average Offset",
           "tooltip": "Sets how many candles back in history to ignore before Dip average starts.",
           "inputType": "string",
-          "defaultValue": "10"
+          "defaultValue": "3"
 
         "MG_DIP_ARTILLERY_MACD_AVERAGE_DOWN_LENGTH": {
           "label": "Dip Average Period",
           "tooltip": "Sets how many candles are used in the average calculation to determine Dips.",
           "inputType": "string",
-          "defaultValue": "90"
+          "defaultValue": "96"
 
         "MG_DIP_ARTILLERY_MACD_FAST_LENGTH": {
           "label": "Dip Fast Length",
@@ -1092,7 +1092,7 @@ The following are the underlying settings we use for the dip & bull detection ca
           "label": "Snipe Sensitivity",
           "tooltip": "Percentage required as measured from \"Wick Sniper Distance\" for exit activation while markets are soaring.",
           "inputType": "string",
-          "defaultValue": "1"
+          "defaultValue": "1.5"
 ```
 
 
@@ -1195,13 +1195,13 @@ The following are the underlying settings we use for the dip & bull detection ca
           "label": "River Average Period",
           "tooltip": "Sets how many candles are used in the average calculation to determine Rivers.",
           "inputType": "string",
-          "defaultValue": "10"
+          "defaultValue": "96"
 
         "MG_RIVER_BUY_PROTECTION_OFFSET": {
           "label": "River Average Offset",
           "tooltip": "Sets how many candles back in history to ignore before River average starts.",
           "inputType": "string",
-          "defaultValue": "80"
+          "defaultValue": "3"
 
         "MG_RIVER_BUY_PROTECTION_TRIGGER": {
           "label": "River Distance",
@@ -1233,13 +1233,13 @@ The following are the underlying settings we use for the dip & bull detection ca
           "label": "Climb Average Period",
           "tooltip": "Sets how many candles are used in the average calculation to determine Climbs.",
           "inputType": "string",
-          "defaultValue": "10"
+          "defaultValue": "96"
 
         "MG_CLIMB_GAIN_MODIFIER_OFFSET": {
           "label": "Climb Average Offset",
           "tooltip": "Sets how many candles back in history to ignore before Climb average starts.",
           "inputType": "string",
-          "defaultValue": "80"
+          "defaultValue": "3"
 
         "MG_CLIMB_GAIN_MODIFIER_TRIGGER": {
           "label": "Climb Distance",
@@ -1251,7 +1251,7 @@ The following are the underlying settings we use for the dip & bull detection ca
           "label": "Climb Multiplier",
           "tooltip": "Gain multiplier when Climb Protection is active.",
           "inputType": "string",
-          "defaultValue": "2"
+          "defaultValue": "1.5"
 ```
 
 
@@ -1280,7 +1280,7 @@ The following are the underlying settings we use for the dip & bull detection ca
           "label": "Freefall Average Period",
           "tooltip": "Sets how many candles are used in the calculation to determine Freefalls.",
           "inputType": "string",
-          "defaultValue": "60"
+          "defaultValue": "12"
 
         "MG_FREEFALL_BUY_PROTECTION_OFFSET": {
           "label": "Freefall Average Offset",
@@ -1298,7 +1298,7 @@ The following are the underlying settings we use for the dip & bull detection ca
           "label": "Freefall Requirement",
           "tooltip": "Percentage required of \"Average Period\" time spent in Freefall before protection activation.",
           "inputType": "string",
-          "defaultValue": "5"
+          "defaultValue": "8.33"
 ```
 
 
@@ -1340,7 +1340,7 @@ The following are the underlying settings we use for the dip & bull detection ca
           "label": "Unit Cost Antilag Period",
           "tooltip": "Sets how many candles are used in the Antilag calculation.",
           "inputType": "string",
-          "defaultValue": "30"
+          "defaultValue": "12"
 
         "MG_UNIT_COST_ANTILAG_OFFSET": {
           "label": "Unit Cost Antilag Offset",
@@ -1422,7 +1422,7 @@ The following are the underlying settings we use for the dip & bull detection ca
           "label": "KVO Sell Protection Min Stage",
           "tooltip": "Sets minimum Capital Stage required for activation of KVO Sell Protection.",
           "inputType": "string",
-          "defaultValue": "1"
+          "defaultValue": "6"
 ```
 
 ```
@@ -1430,7 +1430,7 @@ The following are the underlying settings we use for the dip & bull detection ca
           "label": "KVO Antilag Length",
           "tooltip": "Sets how many candles are used in the Antilag calculation.",
           "inputType": "string",
-          "defaultValue": "30"
+          "defaultValue": "12"
         },
         "MG_KVO_ANTILAG_OFFSET": {
           "label": "KVO Antilag Offset",
@@ -1725,7 +1725,7 @@ The following are the underlying settings we use for the dip & bull detection ca
           "label": "Period",
           "tooltip": "Period",
           "inputType": "string",
-          "defaultValue": "1"
+          "defaultValue": "5"
 
         "GAIN": {
           "label": "Gain",
@@ -1749,7 +1749,7 @@ The following are the underlying settings we use for the dip & bull detection ca
           "label": "SMA Period",
           "tooltip": "Used to calculate support & resistance.",
           "inputType": "string",
-          "defaultValue": "30"
+          "defaultValue": "96"
 
         "ATR_PERIOD": {
           "label": "ATR Period",
