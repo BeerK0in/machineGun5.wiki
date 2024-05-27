@@ -402,9 +402,9 @@ It's not a setting for casual users but a lot of fun to play around with in simu
  Each Mode has its own Gain & Risk Tuning settings so you can further modify behavior based on your needs.
 ```
     [Moon Mode] = Gain: 0.5    Risk Tuning Above: 1.0   Risk Tuning Below: 2  
-     [DCA Mode] = Gain: 0.5    Risk Tuning Above: 0.5   Risk Tuning Below: 2 
+     [DCA Mode] = Gain: 0.5    Risk Tuning Above: 0.5   Risk Tuning Below: 1.5 
  [Flipper Mode] = Gain: 0.25   Risk Tuning Above: 0.5   Risk Tuning Below: 1  
-   [Close Mode] = Gain: 1      Distance From Unit Cost: >= -1.0%
+   [Close Mode] = Gain: 0.75   Distance From Unit Cost: >= -0.5%
 ```
  As you move in and out of positions, your Operational Mode will change accordingly.
 
@@ -444,7 +444,7 @@ It's not a setting for casual users but a lot of fun to play around with in simu
 
  This does the exact same thing as DCA mode, it returns your entire investment at profit, and it resets Unit Cost, returning you to Moon Mode.
 
- Given you've probably spent a lot of time and money on that particular trade sequence, we ask more with a default Gain setting of 1%.
+ Given you've probably spent a lot of time and money on that particular trade sequence, we ask more with a default Gain setting of 0.75%.
 
  Though one thing I'd like to discuss that happens when you're closing entire positions in profit thanks to Unit Cost. Fuck Up Trades.
 
