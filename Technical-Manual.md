@@ -10,17 +10,19 @@ You can breathe easy knowing it is constantly analyzing the markets across multi
 
 Here in v5 we automatically manage 142 settings inside Gunbot for you. 94 of those being unique to machineGun. We have spent countless hours back testing & improving the defaults and feel 99% of users should never need to change a thing.
 
-Though if you’re one that loves to tinker then prepare for joy, all of these are completely open to you, for you to change and customize as you see fit!
+Though if you’re one that loves to tinker then prepare for joy, all of these are completely open for you to change and customize as you see fit!
 
-One of the major features in this version is the One & Done Automatic Setup!
+One of the our favorite new features in this version is the One & Done Automatic Setup!
 
 The only thing a user needs to do before they can start trading is go to the settings menu, click Automatic Management, and input how much they’d like to invest, in totality, on the pair inside the “Investment Level” box.
 
-That’s it, you’re done!! Instant high end subpercentage trading that has spent years in development is now ready and at your fingertips! Save your changes and press start trading! 
+That’s it, you’re done!! Instant high-end subpercentage trading that has spent years in development is now ready and at your fingertips!
+
+Save your changes and press start trading! 
 
 Now when you pull up your charts screen, you’ll see our new overlay and if you pull out the right-side menu, you’ll see our entire v5 Custom UI. It contains every bit of information you need to know to determine exactly what the bot is thinking and how your investment is doing.
 
-We literally could not make it any easier for people to operate machineGun v5. Thank you for coming along in this journey with us! We really hope you enjoy the dichotomy of the effortless setup and it's ease of use when compared to the extensive complexity of the underlying algorithm. 
+We literally could not make it any easier for people to operate machineGun. Thank you for coming along on this journey with us! We really hope you enjoy the dichotomy of the effortless setup and it's ease of use when compared to the extensive complexity of the underlying algorithm. 
 
 Here's to guidance, wealth, & success! Welcome to machineGun v5! Keep calm & Gunbot!
 
