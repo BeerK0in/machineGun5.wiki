@@ -605,9 +605,6 @@ Here are some of our protections and features, with what time frames they use:
 5 Minute: [Waterfall], [Flood], [Freefall], [Phase CMO], [Phase SMIE], [SMIIO Buy], [SMIIO Sell], [SIGNAL], [KVO Buy], [KVO Sell], [Wick Sniper], [Bull SMIE], [SR Dip SMIE], & [LR Dip SMIE]
 ```
 
-Here you can see our ability to reflect upon longer time frames greatly enhances many of our features.
-
-
 ***
 
 
