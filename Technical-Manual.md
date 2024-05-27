@@ -1249,13 +1249,13 @@ The following are the underlying settings we use for the dip & bull detection ca
 
  We do this so that if the markets are trending upwards, we can ask for a bit more from the situation.
 
- When Climb is Active, each Mode's required Gain changes:
+ When Climb is Active, each Mode's required Gain increases by 1.5%:
 
 ```
-Moon    0.50 = 0.75%
-DCA     0.50 = 0.75%
-Flipper 0.25 = 0.375%
-Close   0.75 = 1.125%
+Moon    0.50 + Climb = 0.75%
+DCA     0.50 + Climb = 0.75%
+Flipper 0.25 + Climb = 0.375%
+Close   0.75 + Climb = 1.125%
 ```
 
  It's important not to ask to much during a Climb or it'll become overly restrictive and hinder profits by limiting your agility of exits.
