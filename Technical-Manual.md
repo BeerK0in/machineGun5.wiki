@@ -1534,6 +1534,11 @@ The rest of the settings impact how each technical indicator is calculated and d
 
 ## Settings: MVTS Management
 
+ This setting manually overrides our automatic assessment of an exchange + pairs Minimum Volume to Sell.
+
+ You should not need to ever change this value unless you're experiencing a detection issue with the automatic system.
+
+ Remember, MVTS = 1 Step / Buy Count when it comes to calculating your Risk Reward Scenario! Please read the [Understanding Risk Reward Scenarios](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-risk-reward-scenarios) & [Understanding Minimum Volume to Sell](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-minimum-volume-to-sell) sections of the manual before changing this.
 
 ```
         "MG_MANUAL_MVTS": {
@@ -1547,6 +1552,7 @@ The rest of the settings impact how each technical indicator is calculated and d
 
 
 ## Settings: Automated Internals
+
 
 
 ```
