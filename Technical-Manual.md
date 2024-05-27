@@ -1,6 +1,6 @@
 ## Introduction
 
-Welcome to machineGun v5.2!
+Welcome to machineGun v5.3!
 
 A subpercentage trading strategy that focuses on constant accumulation to lower overall Unit Cost. Here in v5 we have over 30 protection mechanisms that help us determine the best times to invest in and exit from markets.
 
@@ -1306,6 +1306,11 @@ The following are the underlying settings we use for the dip & bull detection ca
 
 ## Settings: Unit Cost Management
 
+ These settings control the bots behavior on both sides of your investment's Unit Cost. Because of the seriousness of these settings we don't recommend the end user change them. 
+
+ The first two represent how far above or below Unit Cost the live market needs to be before protections are enabled.
+
+ A setting of 0 means they're enabled as soon as you cross over Unit Cost in either direction. 
 
 ```
         "MG_UNIT_COST_BUY_PROTECTION_MAX_ROE": {
@@ -1321,6 +1326,12 @@ The following are the underlying settings we use for the dip & bull detection ca
           "defaultValue": "0"
 ```
 
+ Next we have the maximum capital stage these protections can be active. We always want Unit Cost Buy Protection enabled, so its maximum is our last stage, number 10.
+
+ Though we only want Unit Cost Sell Protection to be active up until we turn on Flipper Mode, as it needs the ability to make exits below the overall investments Unit Cost line.
+
+ This means that once inside Flipper Mode, it is possible to exit enough of your position to reposition yourself back into DCA Mode where Unit Cost will be respected again. This is normal.
+
 ```
         "MG_UNIT_COST_BUY_PROTECTION_MAX_CAPITAL_STAGE": {
           "label": "Unit Cost Max Buy Protection Stage",
@@ -1334,6 +1345,14 @@ The following are the underlying settings we use for the dip & bull detection ca
           "inputType": "string",
           "defaultValue": "5"
 ```
+
+ Now here's a very interesting feature called AntiLag. What we're doing here is checking to make sure our previous Unit Cost Buy Protection was on point and meaningful. 
+
+ So we draw an average out for the time period we've spent with Unit Cost Buy Protection active. If after an hour we're still locking buys out, this probably means the markets have stabilized above Unit Cost, but below our exit points. 
+
+ Thanks to this, we're actually hindering trading instead of helping it, so we reverse our previous technical analysis and give it the green light instead.
+
+ The first setting is how many candles backwards we compare against to run the calculation. The second is an offset that determines how many candles back from live the calculation uses as a starting point. Finally the last setting controls how long via percentage of your previous Length setting you need to be over Unit Cost before activating Antilag. Default is 100%.
 
 ```
         "MG_UNIT_COST_ANTILAG_LENGTH": {
@@ -1360,6 +1379,11 @@ The following are the underlying settings we use for the dip & bull detection ca
 
 ## Settings: Oscillator Management
 
+This is the real heart of the operation and controls many key decisions the bot is making. The first seven settings are all toggleable switches for turning off and on protection mechanisms.
+
+We do not recommend you disable any of these. Though you might notice, two of them are disabled by default. These are the Bull and Dip detection systems SMIIO Market Recovery protections. If you enable these, Bull and Dip multiplied orders will not be able to fire unless the markets are currently inside a recovery.
+
+This can be great for riding down the markets and spending the most money at the very bottom of the drop. Though we found in our testing it was largely to restrictive and hindered profits. We don't need the markets to be inside a recovery to buy the dip properly, nor do we care if we're detecting a bullrun. That's why these are disabled by default.
 
 ```
         "MG_SMIIO_BUY_PROTECTION": {
@@ -1405,6 +1429,8 @@ The following are the underlying settings we use for the dip & bull detection ca
           "defaultValue": true
 ```
 
+Here you can control the minimum required Capital Stage for various protections to be activated. With the first two being activated as soon as you turn on the bot and the last being activated as you transition into Flipper Mode. (aka: while >= 50% invested)
+
 ```
         "MG_SMIIO_SIGNAL_BUY_PROTECTION_MIN_CAPITAL_STAGE": {
           "label": "SMIIO Signal Buy Protection Min Stage",
@@ -1424,6 +1450,16 @@ The following are the underlying settings we use for the dip & bull detection ca
           "inputType": "string",
           "defaultValue": "6"
 ```
+
+ Now here we use the same AntiLag feature from above, but instead of monitoring Unit Cost, we're monitoring the KVO Buy Protection system.
+
+ We draw an average out for the time period we've spent with KVO Buy Protection active. Then if after an hour we're still locking buys out, this probably means that the money flow has started to very slowly trinkle on the positive side of the market, instead of actively fluctuating.
+
+ Thanks to this, we're once again hindering trading instead of helping it. So we reverse our previous technical analysis and give it the green light instead.
+
+ This is a very interesting indicator because if you're trading the same exact pair but on two different exchanges you can see one's money flow get locked up for hours while the other exchanges is completely normal. Which is why we run an Antilag check on it.
+
+ The first setting is how many candles backwards we compare against to run the calculation. The second is an offset that determines how many candles back from live the calculation uses as a starting point. Finally the last setting controls how long via percentage of your previous Length setting you need to be over Unit Cost before activating Antilag. Default is 100%.
 
 ```
         "MG_KVO_ANTILAG_LENGTH": {
@@ -1445,6 +1481,9 @@ The following are the underlying settings we use for the dip & bull detection ca
           "defaultValue": "100"
         },
 ```
+
+The rest of the settings impact how each technical indicator is calculated and do not require any modification.
+
 
 ```
         "MG_SMIIO_FAST_LENGTH": {
