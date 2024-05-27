@@ -16,9 +16,7 @@ One of the our favorite new features in this version is the One & Done Automatic
 
 The only thing a user needs to do before they can start trading is go to the settings menu, click Automatic Management, and input how much they’d like to invest, in totality, on the pair inside the “Investment Level” box.
 
-That’s it, you’re done!! Instant high-end subpercentage trading that has spent years in development is now ready and at your fingertips!
-
-Save your changes and press start trading! 
+That’s it, you’re done!! Instant high-end subpercentage trading that has spent years in development is now ready and at your fingertips! Save your changes and press start trading! 
 
 Now when you pull up your charts screen, you’ll see our new overlay and if you pull out the right-side menu, you’ll see our entire v5 Custom UI. It contains every bit of information you need to know to determine exactly what the bot is thinking and how your investment is doing.
 
