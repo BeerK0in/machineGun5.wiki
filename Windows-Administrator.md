@@ -67,8 +67,6 @@ https://www.oo-software.com/en/shutup10
 
 This is highly recommended if you're trading in the home environment because it simply removes so much nonsense from your operating system. You'll keep a more stable connection to the internet simply because it's not doing thirty things to spy on you or downloading the newest version of candy crush.
 
-Highly recommended for all Windows based computers, even if you're not trading on them, make sure to run this!
-
 ***
 
 
