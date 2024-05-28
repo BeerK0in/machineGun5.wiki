@@ -83,3 +83,9 @@
 * @benstanley
 * @JMcLaw
 * ChainWorks Industries
+* @latomyou
+* Marcos Alcocer
+* @Wikotikabesa
+* @zafari27
+* @Chernsha
+* @simoom
