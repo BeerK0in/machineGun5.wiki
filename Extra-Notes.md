@@ -11,26 +11,6 @@
 ***
 
 
-## Pair Cycling Times
-
-A user asked the other day in the official machineGun Telegram group if there was any advantage or disadvantage to running 20-30 pairs within a single instance of Gunbot. This is actually a great question and I thought it deserved a place in the manual, so let's talk about pair cycling.
-
-Let's say it takes 8 seconds to get data you requested from an exchange. (that's what I'm generally getting right now on Coinbase) Then you also add your exchange delay value, which for a lot of users is around 2 seconds. (depends on exchange)
-
-This means you have 10 seconds of time invested in a single pair cycle. Afterwards Gunbot will cycle the next pair and so on until it's finished all your pairs, at which it'll start back at the beginning. Meaning you're making it through 6 pairs per minute.
-
-If you had 20 pairs running, this would mean there's a 3+ minute cycle time before you get back to your first pair. This is really anti-machineGun behavior and will cost you greatly in terms of performance. I cannot state enough how terrible this will be for your end results.
-
-To help get around this, you should split your pairs up across multiple instances of the bot. Keep increasing the amount until you get temp banned for hammering your exchange. This will tell you how many pairs you can cycle at the same time simultaneously.
-
-Dial it back down by a client once you've found the limit and after that add additional pairs to each of those clients. Spread them out evenly making sure each gets two pairs before any gets three pairs, etc.
-
-This is the fastest you can possible run Gunbot / machineGun on your exchange with multiple pairs. Hopefully web sockets will help this a lot once it's completely integrated into Gunbot. Though for the time being, this is how you should go about trading multiple pairs.
-
-
-***
-
-
 ## UI Buy/Sell Notifications Spam
 
 
