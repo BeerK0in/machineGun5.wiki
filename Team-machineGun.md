@@ -1,39 +1,10 @@
 
 ## Table Of Contents
 
+1. [Gunbot Resellers](https://github.com/BeerK0in/machineGun5/wiki/Team-machineGun#gunbot-resellers)
+1. [Telegram Group](https://github.com/BeerK0in/machineGun5/wiki/Team-machineGun#telegram-group)
 1. [Team Members](https://github.com/BeerK0in/machineGun5/wiki/Team-machineGun#team-members)
 1. [Official Website](https://github.com/BeerK0in/machineGun5/wiki/Team-machineGun#official-website)
-1. [Telegram Group](https://github.com/BeerK0in/machineGun5/wiki/Team-machineGun#telegram-group)
-1. [Gunbot Resellers](https://github.com/BeerK0in/machineGun5/wiki/Team-machineGun#gunbot-resellers)
-
-
-## Team Members
-
- WhiteGoblin (@TheWhiteGoblin)
- BeerK0in (@BeerK0in) 
-
- Please feel free to contact us on Telegram with comments and questions! 
- 
-
-***
-
-
-## Official Website
-
- This is still a work in progress and not open to the public for the time being.
-
-***
-
-
-## Telegram Group
-
- Please feel free to join us at the Official Team machineGun Telegram Group: 
-
- [https://t.me/+H025tO4fnY0wYzdh](https://t.me/+H025tO4fnY0wYzdh)
-
- Get all the latest updates and news about machineGun, talk directly to us, and hang out with a great community!
-
-***
 
 
 ## Gunbot Resellers
@@ -50,7 +21,38 @@
 * [Upgrade: Professional To Ultimate](https://checkout.gunbot.com/Goblin/promoProToUltimate)
 * [Extra Exchange Slots](https://checkout.gunbot.com/Goblin/extraSlot)
 
- Once you've completed the transaction it goes straight to our email. Afterwards if you're having any difficulties getting machineGun running, feel free to reach out to us and we'll gladly help you get up and trading.
+ Once you've completed the transaction, everything moving forward goes straight to your email.
 
+ Afterwards if you're having any difficulties getting machineGun running, feel free to reach out to us and we'll gladly help you get up and trading!
+
+
+***
+
+
+## Telegram Group
+
+ Please feel free to join us at the Official Team machineGun Telegram Group: 
+
+ [https://t.me/+H025tO4fnY0wYzdh](https://t.me/+H025tO4fnY0wYzdh)
+
+ Get all the latest updates and news about machineGun, talk directly to us, and hang out with a great community!
+
+***
+
+
+## Team Members
+
+ WhiteGoblin (@TheWhiteGoblin)
+ BeerK0in (@BeerK0in) 
+
+ Please feel free to contact us on Telegram with comments and questions! 
+ 
+
+***
+
+
+## Official Website
+
+ This is still a work in progress and not open to the public for the time being.
 
 ***
