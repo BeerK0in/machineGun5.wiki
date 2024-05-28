@@ -584,7 +584,7 @@ Meaning the final SELL_ENABLED Logic Chain comes out to be:
 
 ***
 
-# Understanding Pair Cycling Times
+## Understanding Pair Cycling Times
 
 A user asked the other day in the official machineGun Telegram group if there was any advantage or disadvantage to running 20-30 pairs within a single instance of Gunbot. This is actually a great question and I thought it deserved a place in the manual, so let's talk about pair cycling.
 
