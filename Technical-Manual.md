@@ -434,7 +434,7 @@ It's not a setting for casual users but a lot of fun to play around with in simu
 
  In this fashion, it's extremely hard to become 100% bagged while running machineGun v5. You may work an existing position down over a prolonged period of time, but you're actively making money while doing it.
 
- You can look at this as a subpercentage strategies ability to ride longer market trends that exist over days, weeks, and months, while still making money in the fast paced one-minute time frame catching every up and down. Literally riding the wave 24/7/365.
+ You can look at this as a subpercentage strategies ability to ride longer market trends that exist over days, weeks, and months, while still making money in the fast paced five-minute time frame catching every up and down. Literally riding the wave 24/7/365.
 
  Now the only thing I've not spoken about in detail is the Override, Close Mode. This is a dynamic mode that will override DCA or Flipper Mode, if it's within 1% of Unit Cost for the entire investment. 
 
