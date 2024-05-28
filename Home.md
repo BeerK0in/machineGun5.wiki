@@ -56,10 +56,10 @@
 
 
 ## [Team machineGun](https://github.com/BeerK0in/machineGun5/wiki/Team-machineGun)
+1. [Gunbot Resellers](https://github.com/BeerK0in/machineGun5/wiki/Team-machineGun#gunbot-resellers)
+1. [Telegram Group](https://github.com/BeerK0in/machineGun5/wiki/Team-machineGun#telegram-group)
 1. [Team Members](https://github.com/BeerK0in/machineGun5/wiki/Team-machineGun#team-members)
 1. [Official Website](https://github.com/BeerK0in/machineGun5/wiki/Team-machineGun#official-website)
-1. [Telegram Group](https://github.com/BeerK0in/machineGun5/wiki/Team-machineGun#telegram-group)
-1. [Gunbot Resellers](https://github.com/BeerK0in/machineGun5/wiki/Team-machineGun#gunbot-resellers)
 
 
 ## [Donor Hall Of Fame](https://github.com/BeerK0in/machineGun5/wiki/Donor-Hall-of-Fame)
