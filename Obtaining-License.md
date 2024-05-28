@@ -16,7 +16,7 @@ https://t.me/+H025tO4fnY0wYzdh
 
 ### 2. machineGun5 Lifetime Pricing
 
-For the duration of the live-streamed Gunbot trading competition [streaming here](https://www.youtube.com/@gunthardeniro/streams), we are offering a discount (until the 6th of June 2024):
+For the duration of the live-streamed Gunbot trading competition [streaming here](https://www.youtube.com/@gunthardeniro/streams), we are offering a discount (until the 8th of June 2024):
 
    1. During Competition - Discounted Price:  150 USDT
    1. After Competition  - Full Price:        200 USDT
@@ -25,9 +25,9 @@ For the duration of the live-streamed Gunbot trading competition [streaming here
 
 ### 3. Purchase the License
 
-If you wish to proceed with purchasing machineGun5, all address and chain information are provided in the machineGun Official telegram channel - check the pinned messages. Once payment is made:
+If you wish to proceed with purchasing machineGun5, all address and chain information are provided in the machineGun Official Telegram Group. Check the pinned messages for details. Once payment is made:
 
-    1. **Send the TXID**: Do not share the TXID in channels; please direct message it to @TheWhiteGoblin or @BeerK0in
+    1. **Send the TXID**: Do not share the TXID in public channels; please direct message it to @TheWhiteGoblin or @BeerK0in
     2. **Send Gunbot Wallet Address**: Share the Gunbot wallet address to which you want machineGun5 licensed as well with @TheWhiteGoblin or @BeerK0in
 
 ***
