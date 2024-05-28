@@ -45,6 +45,7 @@ If you'd like to make sure it never negatively interacts with Gunbot, you can sp
 Task Scheduler is the Chess Master to putting a shortcut in the startup folder. If you want to schedule something to happen inside Windows, this is how you properly do it.
 
  See: https://www.windowscentral.com/how-create-automated-task-using-task-scheduler-windows-10
+
  See: https://docs.microsoft.com/en-us/windows/win32/taskschd/task-scheduler-start-page
      
  There are plenty of YouTube Tutorial videos on how to use this as well.
@@ -95,8 +96,10 @@ https://www.oo-software.com/en/shutup10
  Outside of their traditional DNS services, they also have two additional DNS servers you can use. One is anti-malware / zero day, it does not filter any results it just blocks active mal / spy / viral / zerodays. (like command and control servers, etc.) The other is a family friendly DNS server that automatically blocks "adult" content as well active mal/spy/viral/zerodays.
      
  See: https://www.cloudflare.com/learning/dns/what-is-1.1.1.1/
+
  See: https://www.cloudflare.com/dns/
      
+
  "What's CloudFlare? I want to use Google Everything"
      
  See: https://en.wikipedia.org/wiki/Google_Public_DNS
