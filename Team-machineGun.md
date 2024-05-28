@@ -43,8 +43,8 @@
 
 ## Team Members
 
- WhiteGoblin (@TheWhiteGoblin)
- BeerK0in (@BeerK0in) 
+*  WhiteGoblin (@TheWhiteGoblin)
+*  BeerK0in (@BeerK0in) 
 
  Please feel free to contact us on Telegram with comments and questions! 
  
@@ -54,6 +54,6 @@
 
 ## Official Website
 
- This is still a work in progress and not open to the public for the time being.
+ Is still a work in progress and not open to the public for the time being.
 
 ***
