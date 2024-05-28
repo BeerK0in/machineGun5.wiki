@@ -1,6 +1,6 @@
 ## Setting Up machineGun5
 
-Setting up Gunbot to run machineGun v5.2 involves a few straightforward steps:
+Setting up Gunbot to run machineGun involves a few straightforward steps:
 
 
 ### 1.) Enable AutoConfig:
@@ -9,16 +9,19 @@ Navigate to "AutoConfig" in the Gunbot user interface via clicking the three ver
 
 Once there, make sure you have enabled the use of AutoConfigs. 
 
+***
 
 ### 2.) Add Trading Pairs:
 
 Navigate to "Trading Settings" in the Gunbot user interface and select the exchange and the trading pair you wish to trade.
 
+***
 
 ### 3.) Configure Strategies:
 
 Click on the strategy dropdown and select “machineGun”.
 
+***
 
 ### 4.) The “One & Done” Automated Configuration:
 
@@ -28,6 +31,7 @@ All you need to do is set “Investment Level” to the total amount in Base cur
 
 Afterwards, click on the "Add Pair" button. Don’t forget to save your changes.
 
+***
 
 ### 5.) Start Trading:
 
