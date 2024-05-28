@@ -598,7 +598,7 @@ This is because 100 candles x 5 minutes = 500 minutes of historical data = 8.33 
 Here are some of our protections and features, with what time frames they review:
 
 ```
-     8 Hour: [Support], [Resistance], [Risk Tuning], [Dip MACD], [Dip Histogram], [Synthetic VIX], [River], & [Climb]
+     8 Hour: [Support], [Resistance], [Risk Tuning], [River], [Climb], [Dip MACD], [Dip Histogram], & [Dip Synthetic VIX]
  
    2-4 Hour: [KVO Buy] & [KVO Sell]
 
