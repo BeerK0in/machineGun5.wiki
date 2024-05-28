@@ -2,6 +2,7 @@
 
 Setting up Gunbot to run machineGun involves a few straightforward steps:
 
+***
 
 ### 1.) Enable AutoConfig:
 
