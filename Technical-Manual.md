@@ -595,14 +595,16 @@ machineGun itself does all it's own technical analysis utilizing the 5 minute pe
 
 This is because 100 candles x 5 minutes = 500 minutes of historical data = 8.33 hours to examine.
 
-Here are some of our protections and features, with what time frames they use:
+Here are some of our protections and features, with what time frames they review:
 
 ```
-8 Hour: [Support & Resistance], [Risk Tuning], [Dip Artillery], [Bull Artillery], [Synthetic VIX], [River], & [Climb]
+     8 Hour: [Support], [Resistance], [Risk Tuning], [Dip Artillery], [Synthetic VIX], [River], & [Climb]
+ 
+   2-4 Hour: [KVO Buy] & [KVO Sell]
 
-1 Hour: [Freefall], [UnitCost Antilag], & [KVO Antilag]
+   1-2 Hour: [UnitCost Antilag], [KVO Antilag], [SMIIO Buy], [SMIIO Sell], [Phase SMIE], [Bull SMIE], [SR Dip SMIE], & [LR Dip SMIE]
 
-5 Minute: [Waterfall], [Flood], [Freefall], [Phase CMO], [Phase SMIE], [SMIIO Buy], [SMIIO Sell], [SIGNAL], [KVO Buy], [KVO Sell], [Wick Sniper], [Bull SMIE], [SR Dip SMIE], & [LR Dip SMIE]
+5-60 Minute: [Waterfall], [Flood], [Freefall], [Phase CMO], [SIGNAL], [Wick Sniper], & [Bull Artillery]
 ```
 
 ***
@@ -1090,7 +1092,7 @@ The following are the underlying settings we use for the dip & bull detection ca
           "label": "Dip VIX Lowest Length",
           "tooltip": "Represents VIX Lowest Length value",
           "inputType": "string",
-          "defaultValue": "100"
+          "defaultValue": "96"
 ```
 
 ***
