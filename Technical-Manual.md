@@ -35,7 +35,7 @@ Here's to guidance, wealth, & success! Welcome to machineGun v5! Keep calm & Gun
 1. [Understanding Buy Chain Logic](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-buy-chain-logic)
 1. [Understanding Sell Chain Logic](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-sell-chain-logic)
 1. [Understanding Pair Cycling Times](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-pair-cycling-times)
-1. [Understanding Technical Analyst Periods](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-technical-analyst-periods)
+1. [Understanding Technical Analysis Periods](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-technical-analysis-periods)
 1. [Understanding Minimum Volume to Sell](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-minimum-volume-to-sell)
 1. [Understanding the Settings Menu](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-the-settings-menu)
 1. [Settings: Automatic Management](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#settings-automatic-management)
@@ -603,7 +603,7 @@ This is the fastest you can possible run Gunbot / machineGun on your exchange wi
 
 ***
 
-## Understanding Technical Analyst Periods
+## Understanding Technical Analysis Periods
 
 Every exchange returns a different amount of candles when you request data from them. Some will give you access to weeks of history, some days, some only hours. This means that when we perform any technical analysis, we have to work within the time frames allowed by the exchange.
 
