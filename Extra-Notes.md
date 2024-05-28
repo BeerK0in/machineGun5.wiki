@@ -12,11 +12,33 @@
 
 ## UI Buy/Sell Notifications Spam
 
+A couple of users have reported that their machineGuns are broken as it's constantly spamming them with notifications in the bottom right hand of the screen.
+
+This turns out to be normal operation and what you're seeing is the underlying system changing, as it's suppose to, as new data comes in. Though I understand it can be annoying to get notifications constantly.
+
+If you don't want to see any notifications at all, then you can go to the "bot" section of your config.js file, and turn:
+
+"SHOW_ORDER_NOTIFICATIONS": true, to false. 
+
+Please note, this will turn off buy & sell notifications as well! Not just the extra notifications generated from the underlying mechanics changing.
+
 
 ***
 
 
 ## Close Mode Fuck Up Trades
+
+ If you happened to miss this part of the Technical Manual, then give [Understanding Operation Modes](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-operation-modes) a read through. Here's a snippet from the end of the chapter:
+
+ One thing I'd like to discuss that happens when you're closing entire positions in profit thanks to Unit Cost... Fuck Up Trades.
+
+ Yes. I said it. The big bad Fuck Up. When you close a prolonged position that has travelled increasingly long distances across the markets, you're going to have positions you acquired way at the top and some way at the bottom. 
+
+ Now you're never going to close at a loss, we don't do that, but the way your Dashboard and trade logs will show this is actually pretty interesting. You'll see multiple trades will be listed, all from the same exact second and transaction.
+
+ Here it'll show all the trades that closed in profit and all the trades that closed out of position at a loss. Add it up and the profit will always outweigh the loss or we wouldn't have done it.
+
+ This is the power of Unit Cost; we can work a position down until we're returning our entire investment at profit. Though in your stats screen, you will now see a Fuck Up trade listed for the sum of the out of position units just traded during the return.
 
 
 ***
@@ -24,6 +46,33 @@
 
 ## Changing Exchange Fees
 
+So here's a really interesting situation with Gunbot. The entire dashboard is calculated using what you've entered in for "TRADING_FEES". So if you change that number, all the information in your dashboard and trade history will change as well.
+
+This is particularly difficult for users on exchanges like Coinbase because they generally change fee tiers quite regularly. Though I want to stress this process actually has a more serious consequence if done incorrectly then most users expect.
+
+If you're currently inside the middle of an investment when the fee tier changes, then you have orders that you paid the older higher amount on, still left in your orderbook.
+
+If you changed to the new lower amount before returning your entire hand, then it would miscalculate how much it cost you to trade them in the first place. Meaning you could very easily sell the entire position at a loss.
+
+So, a couple of things need to happen before you update the "TRADING_FEES" setting.
+
+1.) You need to turn "STOP_AFTER_SELL" true. This can be found in the [General Management](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#settings-general-management) section of the trade settings menu. Make sure you stop trading before making any changes. Also make sure to save changes after making them.
+
+2.) Wait for the entire position to be closed at profit. It will stop cycling the pair once it's properly exited and finished.
+
+3.) If you need to log any information the dashboard screen has to offer you then this is the time to do it. It's the last time you'll see those stats.
+
+4.) Change your "TRADING_FEES" to your new tier value. If you have two different ones, always use the highest one. Save changes.
+
+5.) Return to the [General Management](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#settings-general-management) section of the trade settings menu. If Stop After Sell is still activated, disable it. Save changes.
+
+6.) Now we'll need to add a new timestamp to the "IGNORE_TRADES_BEFORE" setting. This is a timestamp in milliseconds, that represents the cutoff point for Gunbot going back and adding trade history. This reflects the information you see in your dashboard screen and directly impacts your PNL calculations.
+
+Since we're returning to the market, we want to make sure the timestamp is right before you start trading with the new "TRADING_FEES" set. Use [www.currentmillis.com](http://www.currentmillis.com/) to generate the proper timestamp. Save changes.
+
+7.) Finally we can press the Start Trading button and return to the markets with a new exchange fee set. Your dashboard will now be reset but all data moving forward will be correct. 
+
+Repeat this process for each time you need to change your exchange fee to ensure not just proper bot operation but proper data handling and accuracy.
 
 ***
 
