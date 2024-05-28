@@ -63,7 +63,7 @@ This is a free piece of security software that in one click can limit all of the
 
 It's privacy centered and fully customizable. Even if you just run their Recommended Settings and look at nothing else you'll be in much better shape.
 
-https://www.oo-software.com/en/shutup10
+See: https://www.oo-software.com/en/shutup10
 
 This is highly recommended if you're trading in the home environment because it simply removes so much nonsense from your operating system. You'll keep a more stable connection to the internet simply because it's not doing thirty things to spy on you or downloading the newest version of candy crush.
 
@@ -80,9 +80,7 @@ This is highly recommended if you're trading in the home environment because it 
 
  I'd like to recommend that you never trade in anything but Windows Server environments. Here you can still manually turn on and off updates indefinitely. They're also much more secure and robust given they're not designed for anything but server related activities.
 
- This is exactly what you need for your trade bot. Low overhead, no nonsense, no thrills, just the OS and Gunbot. Nobody touches it for anything else.
-
- Recommended!
+ This is exactly what you need for your trade bot. Low overhead, no nonsense, no thrills, just the OS and Gunbot. Nobody touches it for anything else. Recommended!
 
 ***
 
