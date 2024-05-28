@@ -59,11 +59,15 @@ Task Scheduler is the Chess Master to putting a shortcut in the startup folder. 
 
 ## O&O ShutUp10++
 
-This is a free piece of security software that in one click can limit all of the spying and remove the advertising inside Windows 10 / 11 operation systems. It's privacy centered and fully customizable. Even if you just run their Recommended Settings and look at nothing else you'll be in much better shape.
+This is a free piece of security software that in one click can limit all of the spying / telemetry inside the Windows 10 / 11 operation systems. Not to mention all of the advertising and automatic installs of bloatware.
+
+It's privacy centered and fully customizable. Even if you just run their Recommended Settings and look at nothing else you'll be in much better shape.
 
 https://www.oo-software.com/en/shutup10
 
+This is highly recommended if you're trading in the home environment because it simply removes so much nonsense from your operating system. You'll keep a more stable connection to the internet simply because it's not doing thirty things to spy on you or downloading the newest version of candy crush.
 
+Highly recommended for all Windows based computers, even if you're not trading on them, make sure to run this!
 
 ***
 
