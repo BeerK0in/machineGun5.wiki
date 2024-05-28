@@ -24,7 +24,7 @@
 
  Once you've completed the transaction, everything moving forward goes straight to your email.
 
- Afterwards if you're having any difficulties getting machineGun running, feel free to reach out to us and we'll gladly help you get up and trading!
+ Afterwards if you're having any difficulties getting machineGun running, feel free to reach out to us!
 
 
 ***
