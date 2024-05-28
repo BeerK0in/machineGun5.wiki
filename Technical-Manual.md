@@ -34,7 +34,7 @@ Here's to guidance, wealth, & success! Welcome to machineGun v5! Keep calm & Gun
 1. [Understanding Operation Modes](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-operation-modes)
 1. [Understanding Buy Chain Logic](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-buy-chain-logic)
 1. [Understanding Sell Chain Logic](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-sell-chain-logic)
-1. [Understanding Understanding Pair Cycling Times](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-pair-cycling-times)
+1. [Understanding Pair Cycling Times](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-pair-cycling-times)
 1. [Understanding Technical Analyst Periods](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-technical-analyst-periods)
 1. [Understanding Minimum Volume to Sell](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-minimum-volume-to-sell)
 1. [Understanding the Settings Menu](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-the-settings-menu)
@@ -584,7 +584,6 @@ Meaning the final SELL_ENABLED Logic Chain comes out to be:
 
 ***
 
-
 # Understanding Pair Cycling Times
 
 A user asked the other day in the official machineGun Telegram group if there was any advantage or disadvantage to running 20-30 pairs within a single instance of Gunbot. This is actually a great question and I thought it deserved a place in the manual, so let's talk about pair cycling.
@@ -604,12 +603,11 @@ This is the fastest you can possible run Gunbot / machineGun on your exchange wi
 
 ***
 
-
 ## Understanding Technical Analyst Periods
 
 Every exchange returns a different amount of candles when you request data from them. Some will give you access to weeks of history, some days, some only hours. This means that when we perform any technical analysis, we have to work within the time frames allowed by the exchange.
 
-Almost every mainstream exchange offers atleast the last 100 candles of data to their customers. So the time we have to study the markets becomes 100 candles. This way the strategy works the same for everybody no matter where they're trading.
+Almost every mainstream exchange offers at least the last 100 candles of data to their customers. So the time we have to study the markets becomes 100 candles. This way the strategy works the same for everybody no matter where they're trading.
 
 Now the underlying stepGridHybrid system we build on top of does it's own technical analysis by looking at these candles across the: 15 minute, 1 hour, and 4 hour periods.
 
