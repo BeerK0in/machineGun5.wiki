@@ -436,7 +436,7 @@ It's not a setting for casual users but a lot of fun to play around with in simu
 
  You can look at this as a subpercentage strategies ability to ride longer market trends that exist over days, weeks, and months, while still making money in the fast paced five-minute time frame catching every up and down. Literally riding the wave 24/7/365.
 
- Now the only thing I've not spoken about in detail is the Override, Close Mode. This is a dynamic mode that will override DCA or Flipper Mode, if it's within 1% of Unit Cost for the entire investment. 
+ Now the only thing I've not spoken about in detail is the Override, Close Mode. This is a dynamic mode that will override DCA or Flipper Mode, if it's within 0.5% of Unit Cost for the entire investment. 
 
  Here its only concern is closing the entire hand out and as listed above, you can control it's Gain level independent of any other Mode.
 
