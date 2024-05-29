@@ -1,12 +1,13 @@
 
 ## Table Of Contents
 
-1. []()
-1. []()
-1. []()
-1. []()
-1. []()
-
+1. [What exchanges are currently supported?]()
+1. [What types of currency pairs can machineGun run?]()
+1. [Why is machineGun Market Order only?]()
+1. [How was I in profit yesterday, though I'm out today?]()
+1. [When do I extract profits? How Often?]()
+1. [Does each pair need it's own funding?]()
+1. [Can I deposit additional Base if bagged?]()
 
 ***
 
@@ -32,7 +33,7 @@ This configuration is built on top of stepGridHybrid, which only allows Market O
 
 ***
 
-## How was I in profit yesterday, though I'm out today? (ELI5 profits)
+## How was I in profit yesterday, though I'm out today?
 
 There is a number of ways in which you could view profits and when you're in profit. Every time you make a sell closing a position, you've made money. This returns investments + profits after fees. Every time you make a purchase, you're exchanging your Base Currency for a Crypto Currency and paying a small fee for so.
 
@@ -51,7 +52,7 @@ At that point, everything would work out to where you'd just break even across y
 ***
 
 
-## How do I extract my profits? When do I extract my profits?
+## When do I extract profits? How Often?
 
 You can withdraw profits anytime your "Balances" + "Bag in Base" number is greater than "INVESTMENT_LEVEL".
      See the question directly above this one if you have questions about this process.
@@ -75,10 +76,12 @@ You can withdraw profits anytime your "Balances" + "Bag in Base" number is great
 
 
 ***
-## What happens if I run more pairs then I have proper funding for?
+## Does each pair need it's own funding?
+
 ***
-## What happens when I deposit additional Base if bagged?   
+## Can I deposit additional Base if bagged?   
+
 ***
-##
+
 
 
