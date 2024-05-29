@@ -42,6 +42,16 @@
 1. [Manual Config.js Interactions](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#manual-configjs-interactions)
 
 
+## [Frequently Asked Questions](https://github.com/BeerK0in/machineGun5/wiki/Frequently-Asked-Questions)
+1. [What exchanges are currently supported?](https://github.com/BeerK0in/machineGun5/wiki/Frequently-Asked-Questions#what-exchanges-are-currently-supported)
+1. [What types of currency pairs can machineGun run?](https://github.com/BeerK0in/machineGun5/wiki/Frequently-Asked-Questions#what-types-of-currency-pairs-can-machinegun-run)
+1. [Why is machineGun Market Order only?](https://github.com/BeerK0in/machineGun5/wiki/Frequently-Asked-Questions#why-is-machinegun-market-order-only)
+1. [How was I in profit yesterday, though I'm out today?](https://github.com/BeerK0in/machineGun5/wiki/Frequently-Asked-Questions#how-was-i-in-profit-yesterday-though-im-out-today)
+1. [When do I extract profits? How Often?](https://github.com/BeerK0in/machineGun5/wiki/Frequently-Asked-Questions#when-do-i-extract-profits-how-often)
+1. [Does each pair need it's own funding?](https://github.com/BeerK0in/machineGun5/wiki/Frequently-Asked-Questions#does-each-pair-need-its-own-funding)
+1. [Can I deposit additional Base if bagged?](https://github.com/BeerK0in/machineGun5/wiki/Frequently-Asked-Questions#can-i-deposit-additional-base-if-bagged)
+
+
 ## [Windows Administrator](https://github.com/BeerK0in/machineGun5/wiki/Windows-Administrator)
 1. [NetTime](https://github.com/BeerK0in/machineGun5/wiki/Windows-Administrator#nettime)
 1. [Process Lasso](https://github.com/BeerK0in/machineGun5/wiki/Windows-Administrator#process-lasso)
