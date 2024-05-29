@@ -16,7 +16,7 @@
 
 Every Spot exchange supported by Gunbot is supported by machineGun.
      
-Complete List: https://www.gunbot.com/support/docs/about/supported-exchanges/
+See: https://www.gunbot.com/support/docs/about/supported-exchanges/
 
 
 ***
