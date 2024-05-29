@@ -1,6 +1,6 @@
 ## Introduction
 
-Welcome to machineGun v5.2!
+Welcome to machineGun v5.3!
 
 A subpercentage trading strategy that focuses on constant accumulation to lower overall Unit Cost. Here in v5 we have over 30 protection mechanisms that help us determine the best times to invest in and exit from markets.
 
