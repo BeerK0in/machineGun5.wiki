@@ -16,10 +16,7 @@ https://t.me/+H025tO4fnY0wYzdh
 
 ### 2. machineGun5 Lifetime Pricing
 
-For the duration of the live-streamed Gunbot trading competition [streaming here](https://www.youtube.com/@gunthardeniro/streams), we are offering a discount (until the 8th of June 2024):
-
-   1. During Competition - Discounted Price:  150 USDT
-   1. After Competition  - Full Price:        200 USDT
+The price for the lifetime license for machineGun5 is 200 USDT.
 
 ***
 
