@@ -24,8 +24,8 @@ The price for the lifetime license for machineGun5 is 200 USDT.
 
 If you wish to proceed with purchasing machineGun5, all address and chain information are provided in the machineGun Official Telegram Group. Check the pinned messages for details. Once payment is made:
 
-    1. **Send the TXID**: Do not share the TXID in public channels; please direct message it to @TheWhiteGoblin or @BeerK0in
-    2. **Send Gunbot Wallet Address**: Share the Gunbot wallet address to which you want machineGun5 licensed to as well to @TheWhiteGoblin or @BeerK0in
+    1. Send the TXID: Do not share the TXID in public channels; please direct message it to @TheWhiteGoblin or @BeerK0in
+    2. Send Gunbot Wallet Address: Share the Gunbot wallet address to which you want machineGun5 licensed to as well to @TheWhiteGoblin or @BeerK0in
 
 ***
 
