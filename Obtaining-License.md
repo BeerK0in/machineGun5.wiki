@@ -5,7 +5,7 @@ Before you can start using machineGun5, make sure you have
 - a machineGun5 licence
 
 
-### 1. Purchase licence on gunbot.com
+### 1.) Purchase licence on gunbot.com
 
 Pricing details along with additional information, a demo site and purchasing option:
 
@@ -13,7 +13,7 @@ Pricing details along with additional information, a demo site and purchasing op
 
 After Purchasing the Licence, it will be automatically activated for you Gunbot account - All details will be included in the purchase email confirmation. 
 
-### 2. Setting Up machineGun5
+### 2.) Setting Up machineGun5
 
 Head over to the [Quick-Start-Guide](https://github.com/BeerK0in/machineGun5/wiki/Quick-Start-Guide) to get machineGun5 up and running.
 
