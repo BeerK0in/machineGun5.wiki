@@ -1,37 +1,31 @@
 ## Obtaining a License
 
-To get started, you'll first need to obtain a license. At the moment we have a manual process.
+Before you can start using machineGun5, make sure you have 
+- a Gunbot running and connected to a supported crypto-exchange
+- a machineGun5 licence
 
-Follow these steps to secure your license:
+
+### 1. Purchase licence on gunbot.com
+
+Pricing details along with additional information, a demo site and purchasing option:
+
+[Visit machineGun5 on gunbot.com](https://www.gunbot.com/devcommunity/machinegun/)
+
+After Purchasing the Licence, it will be automatically activated for you Gunbot account - All details will be included in the purchase email confirmation. 
+
+### 2. Setting Up machineGun5
+
+Head over to the [Quick-Start-Guide](https://github.com/BeerK0in/machineGun5/wiki/Quick-Start-Guide) to get machineGun5 up and running.
 
 ***
 
-### 1. Visit the Official Team machineGun Telegram Group
+### Visit the Official Team machineGun Telegram Group
 
 Here you can find detailed information about the product and engage with other traders already running machineGun5!
 
 https://t.me/+H025tO4fnY0wYzdh
 
-***
-
-### 2. machineGun5 Lifetime Pricing
-
-The price for the lifetime license for machineGun5 is 200 USDT.
-
-***
-
-### 3. Purchase the License
-
-If you wish to proceed with purchasing machineGun5, all address and chain information are provided in the machineGun Official Telegram Group. Check the pinned messages for details. Once payment is made:
-
-    1. Send the TXID: Do not share the TXID in public channels; please direct message it to @TheWhiteGoblin or @BeerK0in
-    2. Send Gunbot Wallet Address: Share the Gunbot wallet address to which you want machineGun5 licensed to as well to @TheWhiteGoblin or @BeerK0in
-
-***
-
-### 4. Using Your License
-
-Once your license is active, you will have lifetime access to machineGun5. Thank you so much for your support!
 
 
-***
+
+
