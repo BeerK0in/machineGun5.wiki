@@ -14,13 +14,13 @@
 
  Please feel free to use the links below and become an official Team machineGun customer!
 
-* [Gunbot Standard License](https://checkout.gunbot.com/Goblin/promoStandard)
-* [Gunbot Professional License](https://checkout.gunbot.com/Goblin/promoPro)
-* [Gunbot Ultimate License](https://checkout.gunbot.com/Goblin/ultimate)
-* [Upgrade: Standard To Professional](https://checkout.gunbot.com/Goblin/promoStandardTopromoPro)
-* [Upgrade: Standard To Ultimate](https://checkout.gunbot.com/Goblin/promoStandardToUltimate)
-* [Upgrade: Professional To Ultimate](https://checkout.gunbot.com/Goblin/promoProToUltimate)
-* [Extra Exchange Slots](https://checkout.gunbot.com/Goblin/extraSlot)
+* [Gunbot Standard License](https://checkout.gunbot.com/goblin/promoStandard)
+* [Gunbot Professional License](https://checkout.gunbot.com/goblin/promoPro)
+* [Gunbot Ultimate License](https://checkout.gunbot.com/goblin/ultimate)
+* [Upgrade: Standard To Professional](https://checkout.gunbot.com/goblin/promoStandardTopromoPro)
+* [Upgrade: Standard To Ultimate](https://checkout.gunbot.com/goblin/promoStandardToUltimate)
+* [Upgrade: Professional To Ultimate](https://checkout.gunbot.com/goblin/promoProToUltimate)
+* [Extra Exchange Slots](https://checkout.gunbot.com/goblin/extraSlot)
 
  Once you've completed the transaction, everything moving forward goes straight to your email.
 
