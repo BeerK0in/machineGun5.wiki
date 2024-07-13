@@ -5,7 +5,7 @@
 1. [What types of currency pairs can machineGun run?](https://github.com/BeerK0in/machineGun5/wiki/Frequently-Asked-Questions#what-types-of-currency-pairs-can-machinegun-run)
 1. [Why is machineGun Market Order only?](https://github.com/BeerK0in/machineGun5/wiki/Frequently-Asked-Questions#why-is-machinegun-market-order-only)
 1. [How was I in profit yesterday, though I'm out today?](https://github.com/BeerK0in/machineGun5/wiki/Frequently-Asked-Questions#how-was-i-in-profit-yesterday-though-im-out-today)
-1. [When do I extract profits? How Often?](https://github.com/BeerK0in/machineGun5/wiki/Frequently-Asked-Questions#when-do-i-extract-profits-how-often)
+1. [How do I extract profits? How Often?](https://github.com/BeerK0in/machineGun5/wiki/Frequently-Asked-Questions#when-do-i-extract-profits-how-often)
 1. [Does each pair need it's own funding?](https://github.com/BeerK0in/machineGun5/wiki/Frequently-Asked-Questions#does-each-pair-need-its-own-funding)
 1. [Can I deposit additional Base if bagged?](https://github.com/BeerK0in/machineGun5/wiki/Frequently-Asked-Questions#can-i-deposit-additional-base-if-bagged)
 
@@ -56,7 +56,7 @@ Though it's considered best practice to wait until you're above your overall "MG
 
 ***
 
-## When do I extract profits? How Often?
+## How do I extract profits? How Often?
 
 You can safely withdrawal profits anytime your "Balance in Base" + "Bag in Base" number is greater than your "MG_INVESTMENT_LEVEL". See the question directly above this one if you have questions about this.
     
