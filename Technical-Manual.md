@@ -58,6 +58,14 @@ Here's to guidance, wealth, & success! Welcome to machineGun v5! Keep calm & Gun
 ***
 
 
+## Documentation Version & Status
+
+7/13/24: WIP note. 
+
+
+***
+
+
 ## Understanding the User Interface
 
 machineGun's custom user interface is split into two parts. The chart screen overlay and the right-side pullout menu.
