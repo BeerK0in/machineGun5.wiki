@@ -28,7 +28,7 @@ Here's to guidance, wealth, & success! Welcome to machineGun v5! Keep calm & Gun
 
 
 ## Table Of Contents
-1. [Documentation Version & Status](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#documentation-version--status)
+1. [Documentation Version](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#documentation-version)
 1. [Understanding the User Interface](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-the-user-interface)
 1. [Understanding Stage & Phase Logic](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-stage--phase-logic)
 1. [Understanding Risk Reward Scenarios](https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-risk-reward-scenarios)
@@ -59,7 +59,7 @@ Here's to guidance, wealth, & success! Welcome to machineGun v5! Keep calm & Gun
 ***
 
 
-## Documentation Version & Status
+## Documentation Version
 
 7/13/24: WIP note. 
 
