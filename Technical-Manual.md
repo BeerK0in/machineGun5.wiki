@@ -1,14 +1,14 @@
 ## Introduction
 
-Welcome to machineGun v5.3!
+Welcome to machineGun!
 
-A subpercentage trading strategy that focuses on constant accumulation to lower overall Unit Cost. Here in v5 we have over 30 protection mechanisms that help us determine the best times to invest in and exit from markets.
+A subpercentage trading strategy that focuses on constant accumulation to lower overall Unit Cost. Here in v5 we now have over 35 protection mechanisms that help us determine the best times to invest in and exit from markets.
 
 Compared to previous versions, this is a monumental leap, and v5 considers a plethora of market data before it does anything. At times it might not buy or sell, because all the conditions for either of these situations haven't been met.
 
 You can breathe easy knowing it is constantly analyzing the markets across multiple time frames and changing its behavior, expectations, and risk tolerances with every update from your exchange.
 
-Here in v5 we automatically manage 142 settings inside Gunbot for you. 94 of those being unique to machineGun. We have spent countless hours back testing & improving the defaults and feel 99% of users should never need to change a thing.
+Here in v5 we automatically manage over 150 settings inside Gunbot for you, with 100+ of those being unique to machineGun. We have spent countless hours back testing & improving the defaults and feel 99% of users should never need to change a thing.
 
 Though if you’re one that loves to tinker then prepare for joy, all of these are completely open for you to change and customize as you see fit!
 
@@ -18,11 +18,11 @@ The only thing a user needs to do before they can start trading is go to the set
 
 That’s it, you’re done!! Instant high-end subpercentage trading that has spent years in development is now ready and at your fingertips! Save your changes and press start trading! 
 
-Now when you pull up your charts screen, you’ll see our new overlay and if you pull out the right-side menu, you’ll see our entire v5 Custom UI. It contains every bit of information you need to know to determine exactly what the bot is thinking and how your investment is doing.
+Now when you pull up your charts screen, you’ll see our new overlay and if you pull out the right-side menu, you’ll see our entire custom user interface. It contains every bit of information you need to know to determine exactly what the bot is thinking and how your investment is doing.
 
 We literally could not make it any easier for people to operate machineGun. Thank you for coming along on this journey with us! We really hope you enjoy the dichotomy of the effortless setup and it's ease of use when compared to the extensive complexity of the underlying algorithm. 
 
-Here's to guidance, wealth, & success! Welcome to machineGun v5! Keep calm & Gunbot!
+Here's to guidance, wealth, & success! Welcome to machineGun! Keep calm & Gunbot!
 
 ***
 
@@ -61,7 +61,13 @@ Here's to guidance, wealth, & success! Welcome to machineGun v5! Keep calm & Gun
 
 ## Documentation Version
 
-7/13/24: WIP note. 
+
+ **Current machineGun Version:** 5.3.7
+ **Technical Manual Version:** 5.3.X
+
+ **Status:** Out Of Date
+ 
+ **Update Note:** As of 7/14/2024 @ 1:30PM (MST) this is actively being worked on and should be completed shortly. Thanks for your patience.  
 
 
 ***
