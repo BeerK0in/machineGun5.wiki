@@ -62,12 +62,11 @@ Here's to guidance, wealth, & success! Welcome to machineGun! Keep calm & Gunbot
 ## Documentation Version
 
 
- **Current machineGun Version:** 5.3.7
- **Technical Manual Version:** 5.3.X
+*  Current machineGun Version: **5.3.7**
+*  Technical Manual Version: **5.3.X**
+*  Status: **Out Of Date**
 
- **Status:** Out Of Date
- 
- **Update Note:** As of 7/14/2024 @ 1:30PM (MST) this is actively being worked on and should be completed shortly. Thanks for your patience.  
+**Update Note:** As of 7/14/2024 @ 1:30PM (MST) this is actively being worked on and should be completed shortly. Thanks for your patience.  
 
 
 ***
