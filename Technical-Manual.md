@@ -66,7 +66,9 @@ Here's to guidance, wealth, & success! Welcome to machineGun! Keep calm & Gunbot
 *  Technical Manual Version: **5.3.X**
 *  Status: **Out Of Date**
 
-**Update Note:** As of 7/14/2024 @ 1:30PM (MST) this is actively being worked on and should be completed shortly. Thanks for your patience.  
+**Update Note:** As of 7/14/2024 @ 1:30PM (MST) this is actively being worked on and should be completed shortly.
+
+Thanks for your patience.  
 
 
 ***
@@ -92,13 +94,9 @@ Buying | Selling | Artillery (active bull or dip)
 
 Most the time these will read a "Red X" meaning No. That's okay, the bot is constantly doing analysis, it's not always buying or selling if conditions aren't perfect. Though when that happens, you'll see a "Green Checkmark" meaning Yes! And that means it's in the process of actively trying to trade.
 
-Then every once in a while, you'll see that checkmark light up for Artillery meaning it's detecting a Dip or a Bull run situation. In either case you'll see your Trading Limit (to the left) change accordingly depending on which out of three scenarios its detected.
+Then every once in a while, you'll see that checkmark light up for Artillery meaning it's detecting a Dip or a Bull run situation. In either case you'll see your Trading Limit (to the left) change accordingly depending on which out of three scenarios its detected. Don't panic if it's making large trades during these times, it's picking up really good profit while it can.
 
-Don't panic if it's making exceedingly large trades during these rare times, it's picking up really good profit while it can.
-
-Next on the screen is a line we generate that will read "Risk Avg". This is a form of technical analyst we do on closing prices with the line representing the average price relevant to recent history.
-
-You can use this information in many different ways, as we do throughout the strategy. Though it's nice to be able to glance at the screen and see what the average is verse the live market.
+Next on the screen is a line we generate that will read "Risk Avg". This is a form of technical analyst we do on closing prices with the line representing the average price relevant to recent history. You can use this information in many different ways, as we do throughout the strategy. Though it's nice to be able to glance at the screen and see what the average is verse the live market.
 
 The green line you see on your screen marks Unit Cost, this is very important to understand because this is the line at which when you add everything you've purchased together, including trading fees, that you'd cross into profits.
 
@@ -110,13 +108,11 @@ Now if you look on the bottom right side of your chart screen, you'll see a blue
 
 This will start with the pair you're trading, your current distance from Unit Cost (ROE), exactly what Unit Cost is, and your current bag value in Base.
 
-If you continue down, you'll see "Machine Gun" and what version you're running, both in white text. After that is a block containing a lot of data, some the same from the overlay UI we discussed above.
+If you continue down, you'll see "Machine Gun" and what version you're running, both in white text. Below this is a basic overview of the pairs financial information. How much profit it's earned, volume generated, number of trading days, as well how many orders it's fired. Not just overall but split into buys and sells as well.
 
-What mode the bot is currently in, which: Capital Stage, Trade Phase, Risk Reward Scenario, Risk Average, Risk Tuning Multiplier, Trading Limit, Artillery Status, & Artillery Trading Limit.
+Next you'll see another white text section header called "Overview". This is a block containing a lot of data, some the same from the overlay UI we discussed above. These include what mode the bot is currently in, if a Climb has been found, and which; Capital Stage, Trade Phase, & Risk Reward Scenario the bot is currently in.
 
-Then if it's currently detecting a Bull or Dip Artillery. Lastly, Climb detection, letting you know if required gains have been multiplied thanks to the markets running. Further information on all of these settings can be found below so don't panic if you just started out.
-
-Next, in white text, you'll see "Financials" and this is where you can find direct information as to how your investment has been performing. Current profits, volume generated, trading days, then numbers of orders both in total and split into buy / sell differences.
+You can also find the current: Risk Average, Risk Tuning, Trading Limit, Artillery Status, & Artillery Trading Limit values here. Further information on all of these settings can be found below so don't panic if you just started out.
 
 Below this, once again in white, you'll see "Core Overrides" which is the very heart of machineGun. This is telling you exactly what machineGun is doing, live, at all times.
 
@@ -126,11 +122,11 @@ It is okay that all of them are disabled at once, this is common. This just mean
 
 You can also see when it's transitioning between Modes as Forever Bags will sometimes be on and sometimes be off, depending on what type of exits it's trying to make.
 
-Below this, we have another section, labelled in white, "Buy Conditions". Now this is very important, below this are nine different conditions that need to be met before BUY_ENABLED can be set true.
+Below this, we have another section, labelled in white, "Buy Conditions". Now this is very important, below this are twelve different conditions that need to be met before BUY_ENABLED can be set true.
 
-These include the: KVO, SMIIO Signal, SMIIO/SMIEO, Waterfall, Flood, River, Freefall, UnitCost, & Cash Protection mechanisms.
+These include the: KVO, CMO, SMIIO Signal, SMIIO/SMIEO, Waterfall, Flood, River, Freefall, UnitCost, Cash, Cooldown, & Last Order protection mechanisms.
 
-If you see a "Green Light", then the live markets are currently passing this form of technical analysis. 
+If you see a "Green Light", then the live markets are currently passing this form of technical analysis.
 
 If you see an "Orange Light", then Antilag, another form of protection that double checks other protections is active and overriding the original results. It works the same as a Green Light.
 
@@ -140,13 +136,13 @@ To make this drop dead simple, you can look at this section of the UI, and if it
 
 Below this, once again labelled in white, "Sell Conditions". These work exactly the same as the above, just for exiting the market.
 
-These include the: SMIIO/SMIEO, KVO, UnitCost, Waterfall, Flood, Bull Artillery, & Wick Sniper Protection mechanisms.
+These include the: SMIIO/SMIEO, CMO, KVO, UnitCost, Waterfall, Flood, Bull Artillery, Wick Sniper, & Last Order protection mechanisms.
 
-The only difference this time being a special case for the Wick Sniper feature. When it turns on, SELL_ENABLED will be true regardless of the other six protections.
+The only difference this time being a special case for the Wick Sniper feature. When it turns on, SELL_ENABLED will be true regardless of every other protection except Unit Cost & Gain.
 
-This does not influence the ability to turn "SELL_ENABLED" on when it comes to the other six protections. If they're all Green Lights then you're good to go regardless of Wick Sniper's status.
+This does not influence the ability to turn "SELL_ENABLED" on when it comes to the other protections. If they're all Green Lights then you're good to go regardless of Wick Sniper's status.
 
-Below this, the final section, as always, marked in white text, "Indicators". This section is the raw data from six different indicators we're using at different points in our technical analysis.
+Below this, the final section, as always, marked in white text, "Indicators". This section is the raw data from different indicators we're using at different points in our technical analysis.
 
 They're mainly for us while developing but we thought all the data should be in the hands of the user. So, we've included them at the bottom in case anyone wants to investigate bot behavior on their own.
 
@@ -178,9 +174,12 @@ Also, just a quick note on closing. Sometimes stepGridHybrid will generate anoth
 
  This works the same way with Quote Stage outside of the fact that the bot will see and react accordingly to manual sells if you were to make them. Meaning the only thing we're really discussing here is if you were to withdrawal quote by transferring it out while the bot is live.
 
- The same thing will happen with your Quote Stage automatically changing, machineGun can handle this. Though the underlying PNL system inside Gunbot will become very confused. You absolutely do not want to mess up your orderbooks inside Gunbot. So overall this practice should be avoided at all costs.
+ The same thing will happen with your Quote Stage automatically changing, machineGun can handle this. Though the underlying PNL & Orderbook systems inside Gunbot will become very confused. You absolutely do not want to mess up your orderbooks inside Gunbot. So overall this practice should be avoided at all costs.
 
- Moving Base currency around while live trading is not a problem, but moving Quote around can lead to plenty of them. Be advised!
+ So let's review real quick:
+
+ * moving Base around while live trading is not a problem, things keep working.
+ * moving Quote around while live trading is a problem, things stop working.
 
  Now let's move onto understanding Phases because they're just as important as and work directly with the Capital Stage.
 
@@ -196,13 +195,15 @@ Also, just a quick note on closing. Sometimes stepGridHybrid will generate anoth
 
  Phase 10 Max Buy Count = Phase 1 Max Buy Count / 10
 
- Phase 1 representing the maximum possible number of steps you could ever make.
- Phase 10 representing the fewest possible steps you could ever make.  
+ Phase 1 representing the theoretical maximum possible number of steps you could ever make.
+ Phase 10 representing the theoretical fewest possible steps you could ever make before additional order manipulation.
 
- After Phase 1, each continual Phase represents an additional 10% reduction in maximum steps.
+ After Phase 1, each continual Phase represents an additional 10% reduction in maximum steps when compared to Phase 1.
  This translates into an additional 10% increase to your Risk : Reward ratio as measured from Phase 1.
 
- This means that Phase 10 orders will always be worth 10x that of Phase 1 orders.
+ This concept can be confusing as it's 10% of the starting number of steps, not the current number of steps.
+
+ An easy way to think about this, is that Phase 10 orders will always be worth 10x that of Phase 1 orders.
 
 
  Example 1: (Investment Level: 2500, Minimum Volume to Sell: 1.25)
@@ -251,11 +252,11 @@ Also, just a quick note on closing. Sometimes stepGridHybrid will generate anoth
 
  Meaning since their Risk Reward Scenarios are all the same, the bot will act the same with each pair in terms of aggression and risk acceptance / tolerance. This is something we'll discuss a lot more in the section below this one. 
 
- Okay so now you understand how we derive Capital Stage & Phase. Now here's where things get neat! 
+ Okay so now you understand how we derive Capital Stage & Phase, here's where things get neat! 
 
  We assign each Phase to a Capital Stage. This allows us to start with and return to high-risk high reward behavior when the markets are great, we're not bagged, we can afford to ride Unit Cost just printing money.
 
- Though as our bags start to fill, buying dips, riding downward trends, we slowly decrease how risky we're willing to be by 10% steps.
+ Though as our bags start to fill, buying dips, riding downward trends, we slowly decrease how risky we're willing to be by the same 10% steps from before.
 ```
  [Capital Stage 1]  = [Phase 10]
  [Capital Stage 2]  = [Phase 9]
@@ -287,37 +288,27 @@ Also, just a quick note on closing. Sometimes stepGridHybrid will generate anoth
 
  This means that when the markets are hot, you're utilizing your investment level to the max, making great returns, though the very moment things start to slow down, so do we. 
 
- Look at the radical jump in Trading Limit from [Capital Stage 1] / [Phase 10] to [Capital Stage 2] / [Phase 9]. That's cutting things in half just because we're 10% bagged. 
+ Look at the radical jump in Trading Limit from [Capital Stage 1] / [Phase 10] ($62.50) to [Capital Stage 2] / [Phase 9] ($31.25). That's cutting things in half just because we're 10% bagged. 
 
  This gives us a really good grasp on reality in the subpercentage markets and allows us to protect your Investment Level as we transition the strategy into different modes of operation.
 
- Now, that's a lot to take in. But wait, there's more!  (lolol)
+ Now, that's a lot to take in. But wait, there's more! (lolol) So, what we do next is technical analysis via the Chande Momentum Oscillator.
 
- So, what we do next is technical analysis via the Chande Momentum Oscillator.
+ This allows us to make all 10 Phases selectable any given moment. It's no longer a downward stepping staircase of risk. Meaning with every update of data from the exchange, we now select a phase to push forward in the logic of the bot as appropriately for the current markets.
 
- Which allows us to make all 10 Phases selectable any given moment. It's no longer a downward stepping staircase of risk.
+ This means you could be at [Capital Stage 1] but [Phase 3]. Meaning we didn't value the current markets at [Phase 10] or anything else above [Phase 3]. If we were going to purchase at this moment, it's only worth $7.8125 to us, not $62.50, as it would have previously been before CMO analysis.
 
- Meaning with every update of data from the exchange, we now select a phase to push forward in the logic of the bot as appropriately for the current markets.
-
- This means you could be at [Capital Stage 1] but [Phase 3]. Meaning we didn't value the current markets at [Phase 10], or anything above [Phase 3]. If we were going to purchase at this moment, it's only worth $7.8125 to us, not $62.50, as it would have previously been before CMO analysis.
-
- This means that every couple of seconds, as the market changes, our analysis changes with it, and your Trading Limits / Phases will be constantly moving around.
+ This means that every couple of seconds, as the market changes, our analysis changes with it, and your Trading Limits / Phases will be constantly moving around. This is normal!
 
  It is extremely difficult to trigger a [Phase 10] order, because if you're going to be spending 10x the money, it better be for a really good reason. Most the time, you will generally accumulate around the middle of the Phases you still have unlocked via Capital Stage.
 
  The technical analyst done through CMO actually spreads out risk evenly as you lock out Phases via growing Stages. Meaning if you have six phases left, it will treat [Phase 6] as if it was [Phase 10], the previous points of distinction from before have all be evenly distributed amongst the remaining Phases.
 
- Meaning no matter how many Phases you have left, we're still spending the proper amount at any given time, making sure to capitalize on opportunities as they show up.
+ Meaning no matter how many Phases you have left, we're still spending the proper amount at any given time, making sure to capitalize on opportunities as they show up. This means that it's impossible to determine how many actual buys / steps you'll make across your Investment Level, because it's always generated dynamically depending on the live markets.
 
- This means that it's impossible to determine how many actual buys / steps you'll make across your Investment Level, because it's always generated live dynamically depending on the markets.
+ Though this is a good thing because now you're spending less when it's not a great deal and you're spending more when it is. This helps lower Unit Cost SIGNIFICANTLY. Meaning we can pull your Unit Cost on investments down much faster than ever before. I cannot express how big of a deal this part of our strategy is alone in increasing profits.
 
- Though this is a good thing because now you're spending less when it's not a great deal and you're spending more when it is. This helps lower Unit Cost SIGNIFICANTLY.
-
- Meaning we can pull your Unit Cost on investments down much faster than ever before. I cannot express how big of a deal this step of our strategy is alone in increasing profits.
-
- Now, that's a lot to take in. But wait, there's more!  (rofl)
-
- Next, we do another round of technical analysis, this time via the SMI Ergodic Indicator.
+ Now, that's a lot to take in. But wait, there's even more!  (rofl) Next, we do another round of technical analysis, this time via the SMI Ergodic Indicator.
 
  What we're looking to determine here is when there's a recovery after a dip or bear in the market. Then we assign the highest three Phases you still have access to via Capital Stage, to only be enabled if the markets are actively recovering. 
 
@@ -330,6 +321,7 @@ Also, just a quick note on closing. Sometimes stepGridHybrid will generate anoth
  It's in this manner that machineGun v5 handles your Investment Level. Capital Stage + Phase + Chande Momentum Oscillator + SMI Ergodic Indicator = Current Risk Acceptance & Trading Limit. Updated every 5 seconds.
 
  Now before I end this section, I want to point out, there is even more going on past this that will determine your final Trading Limit value. Though this is how we interact with it up to this point in the logic.
+
 
 ***
 
