@@ -66,7 +66,7 @@ Here's to guidance, wealth, & success! Welcome to machineGun! Keep calm & Gunbot
 *  Technical Manual Version: **5.3.X**
 *  Status: **Out Of Date**
 
-**Update Note:** As of 7/18/2024 @ 11:30AM (MST) this is actively being worked on. Thank you for your patience! :D  
+**Update Note:** As of 7/18/2024 @ 6:00PM (MST) this is actively being worked on. Thank you for your patience! :D  
 
 
 ***
@@ -332,7 +332,7 @@ These are measured via the Max Buy Count (steps) available at Minimum Volume To 
 
 You can always check to see what you're currently running by placing your cursor over the "Risk Scenario" section of the right-side pull-out menu interface. The tool tip that pops up will contain not only your Risk Score but all of the relevant information as to how we calculated it.
 ```
-   [- Risk Score -]   [- Risk Scenario -]  [- Risk Assessment -]
+    [-Risk Score-]    [-Risk Scenario-]    [-Risk Assessment-]
 
     [ 0000 - 1000 ] = [ Aggressive     ] = [ Highest Risk ]
     [ 1000 - 2000 ] = [ Moderate       ] = [ Higher Risk  ]
@@ -373,9 +373,7 @@ There are ten settings in the Risk Management part of the settings menu. One is 
 
 If you have a Risk Score of 5500 and wanted more reward by raising your risk acceptance, then you could put Automated Aggression at 200. Now you would have a Risk Score of 2750. You moved from a Risk Scenario of Conservative 2 to Recommended.
 
-Is this the right move? That's up to you personally and how you feel about investing. Any lower than that, I personally am not comfortable with, even though you could set it at 300 and get a Risk Score of 1833, I wouldn't do it. That's just not enough runtime.
-
-But that's the beauty of machineGun, it's fully customizable and you can trade with whatever Risk Scenario you're comfortable with.
+Is this the right move? That's up to you personally and how you feel about investing. Any lower than that, I personally am not comfortable with, even though you could set it at 300 and get a Risk Score of 1833, I wouldn't do it. That's just not enough runtime. But that's the beauty of machineGun, it's fully customizable and you can trade with whatever Risk Scenario you're comfortable with.
 
 Also, inside the Risk Management section is a "Custom Risk" setting where you can enter in the exact Risk Score you're looking for. This is done so if you run the math yourself and know exactly what tolerance you have to risk, you can have machineGun respect it.
 
