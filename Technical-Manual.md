@@ -328,58 +328,59 @@ Also, just a quick note on closing. Sometimes stepGridHybrid will generate anoth
 
 machineGun v5 comes with six preset scenarios that let you know roughly, in our opinion, where your investment current lands on the risk : reward ratio scale.
 
-These are measured via Max Buy Count (steps) and you can check to see what you're currently running by placing your cursor over the "Risk Scenario" section of the right-side pull-out menu interface. The tool tip that pops up will contain this value.
+These are measured via the Max Buy Count (steps) available at Minimum Volume To Sell (MVTS) for your particular combination of: Exchange, Pair, & Investment Level. To make this easier for everybody we've converted this into a "Risk Score" system.
+
+You can always check to see what you're currently running by placing your cursor over the "Risk Scenario" section of the right-side pull-out menu interface. The tool tip that pops up will contain not only your Risk Score but all of the relevant information as to how we calculated it.
 ```
-[- Max Buy Count -]   [- Risk Scenario -]
+   [- Risk Score -]   [- Risk Scenario -]  [- Risk Assessment -]
 
-    [ 0000 - 1000 ] = [Aggressive] 
-    [ 1000 - 2000 ] = [Moderate]
-    [ 2000 - 3000 ] = [Recommended]
-    [ 3000 - 5000 ] = [Conservative 1]
-    [ 5000 - 7500 ] = [Conservative 2]
-    [      > 7500 ] = [Conservative 3]
+    [ 0000 - 1000 ] = [ Aggressive     ] = [ Highest Risk ]
+    [ 1000 - 2000 ] = [ Moderate       ] = [ Higher Risk  ]
+    [ 2000 - 3000 ] = [ Recommended    ] = [ Standard     ]
+    [ 3000 - 5000 ] = [ Conservative 1 ] = [ Low Risk     ]
+    [ 5000 - 7500 ] = [ Conservative 2 ] = [ Lower Risk   ]
+    [      > 7500 ] = [ Conservative 3 ] = [ Lowest Risk  ]
 ```
-1x Buy Count (step) = Minimum Volume to Sell, meaning your pair's current number in reference to the above is:
+Risk Point = 1x Buy Count (step) @ Minimum Volume to Sell, meaning your pair's current score in reference to the above is:
+```
+Investment Level / Minimum Volume to Sell = Risk Score
+```
+As titled, we recommend people generally start with a score of around 2000-3000. This is because if you have less then this, you are moving into increasingly risky behavior from the bot that is not typically advised. 
 
-Investment Level / Minimum Volume to Sell = Max Buy Count (max steps)
+What does this mean in a practical sense? This means that you're going to spend your investment level much faster and more aggressively the higher in risk you go. Because of this, profits in the short term will be higher because you're swinging much larger trades.
 
-As titled, we recommend people generally stay around 2000-3000. If you have less than 2000 steps possible with your particular match of; exchange, pair, and investment level, then you are moving into increasingly risky behavior from the bot that's not typically advised. 
+Though your ability to "ride the market" or "ride the wave" is seriously compromised the lower you go with how many steps you're asking to be spread across your investment level. General rule of thumb, lower is not always better. Meaning, high(er) risk reward scenarios != higher profits.
 
-What does this mean in a practical sense? This means that you're going to spend your investment level much faster and more aggressively. Because of this, profits in the short term will be higher because you're swinging much larger trades.
+Think about it like your ability to catch longer term market dips. If the market slowly winds down over the span of a week, you want to be able to buy every bit of that dip, because it'll constantly be lowering your overall unit cost.
 
-Though your ability to "ride the market" or "ride the wave" is seriously compromised the lower you go with how many steps you're asking to be spread across your investment level. General rule of thumb, lower is not always better.
-
-Think about it like your ability to catch longer term market dips, if the market slowly winds down over the span of a week, you want to be able to buy every bit of that dip, because it'll constantly be lowering your overall unit cost.
-
-Then when the markets pop back up, you'll have heavy bags for big profits, and be so much closer to unit cost then you were at the beginning of your accumulation.
+Then when the markets pop back up, you'll have heavy bags ready for big profits, and be so much closer to unit cost then you were at the beginning of your accumulation.
 
 To do this, you need larger step counts, meaning not trying to make casino money every day is actually the key to better long-term profits as you'll be able to capitalize on longer term market opportunities and trends. 
 
-If you're trying to trade in anything but the day to day, super high risk, super high reward mindset, then lowering your risk will almost always yield better sustained profits.
+If you're trying to trade in anything but the day to day, super high risk, super high reward mindset, then lowering your risk will always yield better sustained profits. I cannot stress enough how the lower the risk scenario you can afford to run, generally the better off you will be.
 
 So, unless there's a reason you want to gamble, like it's easier to do this then go to a casino for you, it's important you listen to what we're saying with these risk reward scenario settings.
 
-If you are a whale, you're still going to see returns that blow your mind, while running conservative+ risk scenarios.
+If you are a whale, you're still going to see returns that blow your mind, while running conservative+ risk scenarios. Because of the size of your investment level, the amount you're throwing down at any given time is enough to more than surpass any traditional investment vehicle while accepting amongst the lowest risks you could ask of the day trading crypto industry.
 
-Because of the size of your investment level, the amount you're throwing down at any given time is enough to more than surpass any traditional investment vehicle while accepting amongst the lowest risks you could ask of the day trading crypto industry.
+Though if you're a traditional investor, like myself, who works another job, and doesn't have six+ figures to drop on trading, then we've got you covered too. This is exactly why we automatically place the user in the lowest possible risk they can handle between their; exchange, pair, and investment level.
 
-Though if you're a traditional investor, like myself, who works another job, and doesn't have six figures to drop on trading, then we've got you covered too. This is exactly why we automatically place the user in the lowest possible risk they can handle between their; exchange, pair, and investment level.
+The idea being, if you turn on a new pair and have say a Risk Score of 1350, then that's the best possible place you can be right now. Is it 2000-3000 as recommended? No, but working with what we have, this is how we can protect you the most while also keeping profits rolling in.
 
-The idea being, if you turn on a new pair and have say a Max Buy Count (steps) of 1350, then that's the best possible place you can be right now. Is it 2000-3000 as recommended? No, but working with what we have, this is how we can protect you the most while also keeping profits rolling in.
+Overtime, with its earnings, you can build the pair up by letting it automatically reinvest profits until you're at a much safer risk scenario. After that you can either continue to lower risk, start taking profits, or open another market by starting an additional pair.
 
-Overtime, with its earnings, you can build the pair up by letting it reinvest profits until you're at a much safer risk level. After that you can either continue to lower risk, take profits, or open another market by starting an additional pair.
+There are ten settings in the Risk Management part of the settings menu. One is Automated Aggression with a default of 100. This is percentage based and anything over 100 can be entered to increase how aggressive and risky the bot is.
 
-There are two settings in the Risk Management part of the settings menu. One is Automated Aggression with a default of 100. This is percentage based and anything over 100 can be entered to increase how aggressive and risky the bot is.
+If you have a Risk Score of 5500 and wanted more reward by raising your risk acceptance, then you could put Automated Aggression at 200. Now you would have a Risk Score of 2750. You moved from a Risk Scenario of Conservative 2 to Recommended.
 
-If you have a Max Buy Count (steps) of 5500 and wanted more reward by raising your risk acceptance, then you could put Automated Aggression at 200. Now you would have a Max Buy Count of 2750. You moved from a Risk Scenario of Conservative 2 to Recommended.
+Is this the right move? That's up to you personally and how you feel about investing. Any lower than that, I personally am not comfortable with, even though you could set it at 300 and get a Risk Score of 1833, I wouldn't do it. That's just not enough runtime.
 
-Is this the right move? That's up to you personally and how you feel about investing. Any lower than that, I personally am not comfortable with, even though you could set it at 300 and get a Max Buy Count (steps) of 1833, I wouldn't do it.
+But that's the beauty of machineGun, it's fully customizable and you can trade with whatever Risk Scenario you're comfortable with.
 
-But that's the beauty of machineGun, it's fully customizable and you can trade with whatever Risk level you're comfortable with.
-
-Also, inside the Risk Management section is a "Custom Risk" setting where you can enter in the exact amount of Max Buy Count (steps) you're looking for. This is done so if you run the math yourself and know exactly what tolerance you have to risk, you can have machineGun respect it.
+Also, inside the Risk Management section is a "Custom Risk" setting where you can enter in the exact Risk Score you're looking for. This is done so if you run the math yourself and know exactly what tolerance you have to risk, you can have machineGun respect it.
 
 It's not a setting for casual users but a lot of fun to play around with in simulator mode if you have access to it. 99% of users will not need to ever use this option and can simply stick with the automatic system between initial placement and modification via Automatic Aggression.
+
 
 ***
 
