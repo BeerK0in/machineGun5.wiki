@@ -66,7 +66,7 @@ Here's to guidance, wealth, & success! Welcome to machineGun! Keep calm & Gunbot
 *  Technical Manual Version: **5.3.X**
 *  Status: **Out Of Date**
 
-**Update Note:** As of 7/18/2024 @ 6:00PM (MST) this is actively being worked on. Thank you for your patience! :D  
+**Update Note:** This is actively being worked on, thank you for your patience! :D  
 
 
 ***
