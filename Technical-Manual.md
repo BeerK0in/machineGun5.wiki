@@ -393,9 +393,9 @@ It's not a setting for casual users but a lot of fun to play around with in simu
 
  By default, the bot changes Mode depending on which Capital Stage it's currently in.
 ```
- [Capital Stages 1 - 2]  = Moon Mode
- [Capital Stages 3 - 5]  = DCA Mode
- [Capital Stages 6 - 10] = Flipper Mode
+ [Capital Stages 1 - 3]  = Moon Mode
+ [Capital Stages 4 - 6]  = DCA Mode
+ [Capital Stages 7 - 10] = Flipper Mode
 ```
  The only difference is the Override, Close Mode. This occurs whenever we're not in Moon Mode & within X distance of Unit Cost.
 ```
