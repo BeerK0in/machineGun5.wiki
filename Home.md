@@ -38,6 +38,7 @@
 
 ## [Extra Notes](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes)
 1. [UI Buy/Sell Notifications Spam](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#ui-buysell-notifications-spam)
+1. [Utilizing Multiple AutoConfig Files](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#utilizing-multiple-autoconfig-files)
 1. [Close Mode Fuck Up Trades](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#close-mode-fuck-up-trades)
 1. [Changing Exchange Fees](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#changing-exchange-fees)
 1. [Manual Config.js Interactions](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#manual-configjs-interactions)
