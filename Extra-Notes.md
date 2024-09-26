@@ -51,11 +51,11 @@ Now let’s talk about debugging a current install if you’ve already tried to 
 
 What you’ll find if you scroll down to the “strategies” section is probably something like this:
 
-![image](https://github.com/user-attachments/assets/b3abec06-1290-4a91-b5ab-dcd52c8c5425)
+![image](https://github.com/user-attachments/assets/14531341-af5a-47dc-8e74-a8ab526373c0)
 
 This is what is breaking your installation and we simply need to clean it up to where only machineGun is the remaining AutoConfig utilizing strategy. By removing the others, it should end up looking like this:
 
-![image](https://github.com/user-attachments/assets/318c7450-4171-45f5-9b6c-ddcdc5e90af0)
+![image](https://github.com/user-attachments/assets/4d0a9a2a-5f6a-4f21-8df8-57e5296517bc)
 
 Make sure you save the changes you’ve made. Now your bot is fixed and you can proceed with setting up multiple instances as outlined above. After you’ve done this, you can get back to trading!
 
