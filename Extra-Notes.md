@@ -2,7 +2,7 @@
 ## Table Of Contents
 
 1. [UI Buy/Sell Notifications Spam](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#ui-buysell-notifications-spam)
-1. [Utilizing Multiple AutoConfig Files Simultaneously](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#utilizing-multiple-autoconfig-files-simultaneously)
+1. [Utilizing Multiple AutoConfig Files](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#utilizing-multiple-autoconfig-files)
 1. [Close Mode Fuck Up Trades](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#close-mode-fuck-up-trades)
 1. [Changing Exchange Fees](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#changing-exchange-fees)
 1. [Manual Config.js Interactions](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#manual-configjs-interactions)
@@ -27,7 +27,7 @@ Please note, this will turn off buy & sell notifications as well! Not just the e
 ***
 
 
-## Utilizing Multiple AutoConfig Files Simultaneously
+## Utilizing Multiple AutoConfig Files
 
 Hey everybody, been a couple users who have fallen into rough times while trying to utilize multiple AutoConfig strategies inside the same installation of Gunbot. This is happening because Gunbot can only run one AutoConfig file at a time.
 
