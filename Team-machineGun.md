@@ -14,6 +14,7 @@
 
  Please feel free to use the links below and become an official Team machineGun customer!
 
+* [machineGun Lifetime License](https://www.gunbot.com/devcommunity/machinegun/)
 * [Gunbot Standard License](https://checkout.gunbot.com/goblin/promoStandard)
 * [Gunbot Professional License](https://checkout.gunbot.com/goblin/promoPro)
 * [Gunbot Ultimate License](https://checkout.gunbot.com/goblin/ultimate)
