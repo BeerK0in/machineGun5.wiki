@@ -2,6 +2,7 @@
 ## Table Of Contents
 
 1. [UI Buy/Sell Notifications Spam](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#ui-buysell-notifications-spam)
+1. [Utilizing Multiple AutoConfig Files Simultaneously]()
 1. [Close Mode Fuck Up Trades](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#close-mode-fuck-up-trades)
 1. [Changing Exchange Fees](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#changing-exchange-fees)
 1. [Manual Config.js Interactions](https://github.com/BeerK0in/machineGun5/wiki/Extra-Notes#manual-configjs-interactions)
@@ -21,6 +22,48 @@ If you don't want to see any notifications at all, then you can go to the "bot" 
 "SHOW_ORDER_NOTIFICATIONS": true, to false. 
 
 Please note, this will turn off buy & sell notifications as well! Not just the extra notifications generated from the underlying mechanics changing.
+
+
+***
+
+
+## Utilizing Multiple AutoConfig Files Simultaneously
+
+Hey everybody, been a couple users who have fallen into rough times while trying to utilize multiple AutoConfig strategies inside the same installation of Gunbot. This is happening because Gunbot can only run one AutoConfig file at a time.
+
+In order to properly run both machineGun and say GTrend, or any other AutoConfig you like, simultaneously, then you’ll need to run multiple instances of Gunbot. This is covered inside the official Gunbot documentation here:
+
+https://www.gunbot.com/support/guides/advanced-features/multiple-instances/
+
+In short, what you’re doing is creating new installations of the bot, for each separate AutoConfig file you want to run. Inside each instance will be the pairs you’re trading with that AutoConfig and only that AutoConfig.
+
+In the next will be the pairs you’re trading with a different AutoConfig file and so on. This is important because it allows each AutoConfig file to operate independently and prevents collision from occurring.
+
+To make the management of multiple clients easier, the Gunbot staff has recently released a Monitoring tool you can use to watch all your different instances at once from a single location. You can check it out here: 
+
+https://www.gunbot.com/blog/gunbot-monitor-for-power-users/ 
+
+And if you want to support Team machineGun you can grab a copy using our OTC link here:
+
+https://checkout.gunbot.com/goblin/monit
+
+Now let’s talk about debugging a current install if you’ve already tried to double AutoConfig and currently have a broken bot. This is going to require you to edit your config.js file found inside your Gunbot installation directly. You can do this with a normal text editor, it does not require anything special.
+
+What you’ll find if you scroll down to the “strategies” section is probably something like this:
+
+![image](https://github.com/user-attachments/assets/b3abec06-1290-4a91-b5ab-dcd52c8c5425)
+
+This is what is breaking your installation and we simply need to clean it up to where only machineGun is the remaining AutoConfig utilizing strategy. By removing the others, it should end up looking like this:
+
+![image](https://github.com/user-attachments/assets/318c7450-4171-45f5-9b6c-ddcdc5e90af0)
+
+Make sure you save the changes you’ve made. Now your bot is fixed and you can proceed with setting up multiple instances as outlined above. After you’ve done this, you can get back to trading!
+
+Extra notes about pair cycling times and temp bans from hammering your exchange via multiple clients can be found on our Wiki here:
+
+https://github.com/BeerK0in/machineGun5/wiki/Technical-Manual#understanding-pair-cycling-times
+
+It’s not a long chapter and I can recommend giving it a read so you can better understand how to configure delay times across the exchanges you’re using. 
 
 
 ***
