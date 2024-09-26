@@ -17,6 +17,7 @@
 * [Gunbot Standard License](https://checkout.gunbot.com/goblin/promoStandard)
 * [Gunbot Professional License](https://checkout.gunbot.com/goblin/promoPro)
 * [Gunbot Ultimate License](https://checkout.gunbot.com/goblin/ultimate)
+* [Gunbot Monitor](https://checkout.gunbot.com/goblin/monit)
 * [Upgrade: Standard To Professional](https://checkout.gunbot.com/goblin/promoStandardTopromoPro)
 * [Upgrade: Standard To Ultimate](https://checkout.gunbot.com/goblin/promoStandardToUltimate)
 * [Upgrade: Professional To Ultimate](https://checkout.gunbot.com/goblin/promoProToUltimate)
