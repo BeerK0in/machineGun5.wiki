@@ -7,7 +7,6 @@
 * @LeeWilkes
 * James Roth
 * Thomas King
-* Yves SPIELMANN
 * @tdbruijn
 * @Mvip52020
 * Robert H Ashmore
