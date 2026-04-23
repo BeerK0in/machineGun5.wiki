@@ -1,3 +1,3 @@
-## We've recently moved to our new home and can be found at:
+## We've recently moved to our new home and can now be found at:
 
-# **https://www.machineguntrading.com/**
+# **https://www.machineguntrading.com**
